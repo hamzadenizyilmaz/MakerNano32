@@ -1,0 +1,27 @@
+# KiCad
+*.kicad_prl
+*.kicad_pcb-bak
+*.kicad_sch-bak
+*-backups/
+*.bak
+*.lck
+~*.lck
+_autosave-*
+fp-info-cache
+.history/
+
+# Python
+__pycache__/
+*.pyc
+
+# Arduino
+build/
+
+# Editör ve sistem
+.vs/
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store
+.env
+.env.*

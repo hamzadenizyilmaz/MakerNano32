@@ -1,0 +1,3 @@
+# python.exe -X utf8 build_carrier.py _c MakerNano32.kicad_pcb
+# 2026-12-29T14:28:51 cikis 0
+tasiyici uyum 36/36

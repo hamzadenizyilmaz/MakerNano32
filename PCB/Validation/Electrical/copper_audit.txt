@@ -1,0 +1,32 @@
+# python.exe -X utf8 audit.py MakerNano32.kicad_pcb Electrical
+# 2026-12-29T14:27:35 cikis 0
+GECTI farkli_netler_arasi_temas 0 
+GECTI fiziksel_kopuk_net 0 
+GECTI padsiz_dolgu_adasi 0 
+GECTI GND_pad_bagli 70/70 
+BILGI GND_pad_sayisi 70 
+BILGI GND_alan_yuzdesi {'F.Cu': 62.2, 'B.Cu': 65.8, 'In1.Cu': 82.4} 
+GECTI tam_yarim_WROOM_eslesme 36/36 
+GECTI farkli_GPIO 31 
+GECTI USB_D-_pad13 True 
+GECTI USB_D+_pad14 True 
+GECTI net_adi_sozlesmesi 0 
+GECTI U1_pad21_22_bilincli_NC 0 
+GECTI U1_pad_1_41_tam True 
+GECTI CC1_CC2_ayri True 
+GECTI baslikta_farkli_bakir_agi 35 
+GECTI pil_yolu_J4_Q1_Q2_U3 True 
+GECTI guc_yolu_D7_Q2_U2_RGB True 
+GECTI RGB_GPIO21 True 
+GECTI pil_kutup_yazisi [True, True] 
+GECTI bakirsiz_en_buyuk_alan_mm2_F.Cu 0.29 
+BILGI bakirsiz_toplam_mm2_F.Cu 1.42 
+GECTI bakirsiz_en_buyuk_alan_mm2_B.Cu 0.11 
+BILGI bakirsiz_toplam_mm2_B.Cu 0.22 
+BILGI gecis_sayilari {'GND dikis': 46, 'U2/C7 GND': 2, 'donus (USB ESD)': 1, 'guc': 39, 'sinyal': 39, 'EPAD termal': 12, 'CAD via toplami': 127} 
+GECTI gerekcesiz_sinyal_gecisi 0 
+GECTI USB_hat_gecisi 0 
+GECTI acik_iz_ucu 0 
+GECTI USB_altinda_GND_boslugu_mm2 0.0 
+GECTI USB_katmani ['F.Cu'] 
+BILGI USB_uzunluk {'Dn': 38.47, 'Dp': 35.84, 'fark': 2.63} 

@@ -1,0 +1,3 @@
+# python.exe -X utf8 check_fp.py
+# 2026-12-29T14:28:16 cikis 0
+81 olcu, 0 fark

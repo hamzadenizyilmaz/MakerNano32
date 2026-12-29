@@ -1,0 +1,90 @@
+{
+ "ad": "MakerNano32",
+ "revizyon": "rev1.2",
+ "tarih": "2026-12-29",
+ "tasarimci": "Hamza Deniz Yılmaz",
+ "sponsor": "Vega PCB",
+ "durum": {
+  "tr": "Tasarım tamamlandı, üretim dosyaları hazır. Fiziksel prototip henüz üretilmedi, laboratuvar testi yapılmadı.",
+  "en": "Design complete, production files ready. No physical prototype has been built or lab-tested yet."
+ },
+ "islemci": {
+  "modul": "ESP32-S3-WROOM-1-N16",
+  "cekirdek": "çift çekirdek Xtensa LX7, 240 MHz",
+  "flash_MB": 16,
+  "psram": false,
+  "kablosuz": "Wi-Fi 802.11 b/g/n 2,4 GHz, Bluetooth 5 (LE)"
+ },
+ "pcb": {
+  "genislik_mm": 28.54,
+  "uzunluk_mm": 50.8,
+  "kalinlik_mm": 1.0,
+  "katman": 4,
+  "yuzey": "ENIG",
+  "maske": "siyah",
+  "anten_dahil_uzunluk_mm": 57.05,
+  "header_sira_araligi_mm": 25.4,
+  "adim_mm": 2.54
+ },
+ "baglanti": {
+  "temas": 36,
+  "gpio": 31,
+  "tam_delik": 36,
+  "yarim_delik": 36,
+  "usb": "1 x USB-C, yerleşik USB Serial/JTAG (GPIO19/20), harici UART köprüsü yok",
+  "pil": "arka yüzde 2 pin XH2.54 SMD, 90 derece"
+ },
+ "guc": {
+  "regulator": "TPS629210, 3,3 V buck",
+  "usb_koruma": [
+   "PTC sigorta",
+   "USBLC6-2SC6 (veri hattı ESD)",
+   "TSD05 (VBUS)"
+  ],
+  "pin_5V": "USB varken çıkış ≈4,5 V; yokken giriş 4,75–5,5 V; yalnız pilde 0 V",
+  "pin_3V3": "yalnız çıkış"
+ },
+ "pil": {
+  "sarj_entegresi": "TP4056 (SOP-8)",
+  "sarj_akimi_mA_hesap": 308,
+  "tur": "tek hücreli 3,7 V Li-Po, koruma devreli, en az 400 mAh",
+  "ters_pil_korumasi": "var (MOSFET), test edilmedi",
+  "sarj_kosulu": "yalnız USB takılıyken",
+  "eksikler": [
+   "pil sıcaklığı izlenmez",
+   "güvenlik zamanlayıcısı yok",
+   "açma/kapama anahtarı yok"
+  ]
+ },
+ "kart_ustu": {
+  "rgb": "WS2812B uyumlu 5050, GPIO21",
+  "ledler": {
+   "USR": "GPIO4",
+   "PWR": "3,3 V göstergesi",
+   "CHG": "şarj göstergesi"
+  },
+  "usr_led_seviyesi": "aktif-yüksek",
+  "butonlar": [
+   "RST",
+   "BOOT (GPIO0)"
+  ]
+ },
+ "baglantilar": {
+  "site": "https://makernano.hamzadenizyilmaz.com.tr/",
+  "kisisel": "https://www.hamzadenizyilmaz.com.tr/",
+  "github": "https://github.com/hamzadenizyilmaz"
+ },
+ "eski_degerler_silinecek": [
+  "AMS1117-3.3",
+  "RCLAMP0504S",
+  "48 × 48 mm",
+  "rev0.1-concept",
+  "Octal PSRAM kısıtı"
+ ],
+ "yasak_ifadeler": [
+  "test edildi",
+  "sertifikalı",
+  "satışta",
+  "stokta"
+ ]
+}

@@ -1,0 +1,140 @@
+﻿Net;Sinif;X mm;Y mm;Pad mm;Delik mm;Sinyal gecisi gerekcesi
+GND;GND dikis;12.5;38.5;0.5;0.3;
+GND;GND dikis;-6.0;9.0;0.5;0.3;
+GND;GND dikis;11.5;3.0;0.5;0.3;
+GND;U2/C7 GND;-2.85;31.9;0.5;0.3;
+GND;GND dikis;-12.5;43.5;0.5;0.3;
+GND;GND dikis;-5.0;0.75;0.5;0.3;
+GND;GND dikis;12.5;8.0;0.5;0.3;
+GND;GND dikis;1.95;40.7;0.5;0.3;
+GND;GND dikis;-10.5;23.0;0.5;0.3;
+GND;GND dikis;3.0;42.55;0.5;0.3;
+GND;GND dikis;13.5;13.0;0.5;0.3;
+GND;GND dikis;0.0;5.0;0.5;0.3;
+GND;GND dikis;-11.0;18.0;0.5;0.3;
+GND;GND dikis;-12.5;8.0;0.5;0.3;
+GND;GND dikis;-4.9;38.05;0.5;0.3;
+GND;GND dikis;-3.9;38.05;0.5;0.3;
+GND;GND dikis;7.45;1.24;0.5;0.3;
+GND;GND dikis;-8.1;33.25;0.5;0.3;
+GND;GND dikis;-12.45;48.3;0.5;0.3;
+GND;GND dikis;2.7;24.75;0.5;0.3;
+GND;GND dikis;-6.5;16.0;0.5;0.3;
+GND;GND dikis;-11.75;2.87;0.5;0.3;
+GND;GND dikis;0.0;11.5;0.5;0.3;
+GND;GND dikis;12.5;43.5;0.5;0.3;
+GND;GND dikis;2.5;0.75;0.5;0.3;
+GND;donus (USB ESD);0.0;41.6;0.5;0.3;
+GND;GND dikis;4.5;5.0;0.5;0.3;
+GND;GND dikis;-12.5;38.5;0.5;0.3;
+GND;GND dikis;-2.5;17.5;0.5;0.3;
+GND;GND dikis;-7.45;1.24;0.5;0.3;
+GND;GND dikis;10.5;18.0;0.5;0.3;
+GND;GND dikis;4.85;32.75;0.5;0.3;
+GND;U2/C7 GND;-4.01;31.95;0.5;0.3;
+GND;GND dikis;0.0;0.75;0.5;0.3;
+GND;GND dikis;-13.5;13.0;0.5;0.3;
+GND;GND dikis;-1.55;32.9;0.5;0.3;
+GND;GND dikis;-1.55;44.45;0.5;0.3;
+GND;GND dikis;13.4;33.35;0.5;0.3;
+GND;GND dikis;2.5;17.5;0.5;0.3;
+GND;GND dikis;-7.55;45.0;0.5;0.3;
+GND;GND dikis;0.0;48.5;0.5;0.3;
+GND;GND dikis;-4.5;5.0;0.5;0.3;
+GND;GND dikis;-3.1;40.2;0.5;0.3;
+GND;GND dikis;-2.5;0.75;0.5;0.3;
+GND;GND dikis;6.0;9.0;0.5;0.3;
+GND;GND dikis;13.5;49.5;0.5;0.3;
+GND;GND dikis;-8.5;40.5;0.5;0.3;
+GND;GND dikis;5.0;0.75;0.5;0.3;
+GND;GND dikis;6.7;24.75;0.5;0.3;
+SYS_5V;guc;0.0;37.15;0.5;0.3;
+SYS_5V;guc;6.35;44.75;0.5;0.3;
+SYS_5V;guc;8.94;33.1;0.5;0.3;
+SYS_5V;guc;-8.78;46.0;0.5;0.3;
+SYS_5V;guc;8.5;40.8;0.5;0.3;
+SYS_5V;guc;-9.45;46.0;0.5;0.3;
+SYS_5V;guc;5.55;44.75;0.5;0.3;
+SYS_5V;guc;-8.11;46.0;0.5;0.3;
+SYS_5V;guc;13.5;46.245;0.5;0.3;
+/VSYS;guc;7.7;29.45;0.5;0.3;
+/VSYS;guc;8.5;29.45;0.5;0.3;
+/VSYS;guc;-0.17;33.4;0.5;0.3;
+/VSYS;guc;-1.97;28.9;0.5;0.3;
+/VSYS;guc;6.9;29.45;0.5;0.3;
+/VSYS;guc;-0.37;28.9;0.5;0.3;
+/VSYS;guc;-1.17;28.9;0.5;0.3;
++3V3;guc;1.75;27.5;0.5;0.3;
++3V3;guc;-8.8;29.35;0.5;0.3;
++3V3;guc;5.75;40.9;0.5;0.3;
++3V3;guc;-8.8;28.45;0.5;0.3;
++3V3;guc;-6.8;27.62;0.5;0.3;
++3V3;guc;-7.6;27.62;0.5;0.3;
++3V3;guc;-6.6;40.3;0.5;0.3;
++3V3;guc;-7.45;2.51;0.5;0.3;
++3V3;guc;-5.0;27.62;0.5;0.3;
++3V3;guc;-6.6;2.51;0.5;0.3;
++3V3;guc;-2.1;28.0;0.5;0.3;
++3V3;guc;-4.2;27.62;0.5;0.3;
++3V3;guc;6.45;27.5;0.5;0.3;
+/GPIO0;sinyal;7.25;17.75;0.5;0.3;SW2/R6 ile J2-15 arasi L3
+/VBUS_F;guc;-7.67;50.15;0.5;0.3;
+/VBUS_F;guc;-7.67;49.4;0.5;0.3;
+/VBUS_F;guc;4.6;50.15;0.5;0.3;
+/VBUS_F;guc;3.8;50.15;0.5;0.3;
+/VBAT;guc;8.95;50.2;0.5;0.3;
+/VBAT;guc;6.4;30.5;0.5;0.3;
+/VBAT;guc;5.95;31.25;0.5;0.3;
+/VBAT;guc;10.25;50.2;0.5;0.3;
+/BAT_IN;guc;3.2;32.2;0.5;0.3;
+/BAT_IN;guc;2.45;32.2;0.5;0.3;
+/EN;sinyal;-7.45;3.78;0.5;0.3;J1-02 ile R5/C5/SW1 arasi L3
+/EN;sinyal;3.73;25.0;0.5;0.3;J1-02 ile R5/C5/SW1 arasi L3
+/GPIO4;sinyal;-7.45;5.05;0.5;0.3;J1-03 ile R8/D3 arasi L3
+/GPIO4;sinyal;2.53;39.1;0.5;0.3;J1-03 ile R8/D3 arasi L3
+/GPIO5;sinyal;-7.45;6.32;0.5;0.3;"modul-baslik kanali 2.45 mm ve pin adlari orada; bu sinyal L3 ic katmanda, on ve arka yuz GND kalir"
+/GPIO6;sinyal;-7.45;7.59;0.5;0.3;"modul-baslik kanali 2.45 mm ve pin adlari orada; bu sinyal L3 ic katmanda, on ve arka yuz GND kalir"
+/GPIO7;sinyal;-7.45;8.86;0.5;0.3;"modul-baslik kanali 2.45 mm ve pin adlari orada; bu sinyal L3 ic katmanda, on ve arka yuz GND kalir"
+/GPIO15;sinyal;-7.45;10.13;0.5;0.3;"modul-baslik kanali 2.45 mm ve pin adlari orada; bu sinyal L3 ic katmanda, on ve arka yuz GND kalir"
+/GPIO16;sinyal;-7.45;11.4;0.5;0.3;"modul-baslik kanali 2.45 mm ve pin adlari orada; bu sinyal L3 ic katmanda, on ve arka yuz GND kalir"
+/GPIO17;sinyal;-7.45;12.67;0.5;0.3;"modul-baslik kanali 2.45 mm ve pin adlari orada; bu sinyal L3 ic katmanda, on ve arka yuz GND kalir"
+/GPIO18;sinyal;-7.45;13.94;0.5;0.3;"modul-baslik kanali 2.45 mm ve pin adlari orada; bu sinyal L3 ic katmanda, on ve arka yuz GND kalir"
+/GPIO8;sinyal;-7.45;15.21;0.5;0.3;"modul-baslik kanali 2.45 mm ve pin adlari orada; bu sinyal L3 ic katmanda, on ve arka yuz GND kalir"
+/GPIO3;sinyal;-6.985;20.5;0.5;0.3;"modul-baslik kanali 2.45 mm ve pin adlari orada; bu sinyal L3 ic katmanda, on ve arka yuz GND kalir"
+/GPIO46;sinyal;-5.715;20.5;0.5;0.3;"modul-baslik kanali 2.45 mm ve pin adlari orada; bu sinyal L3 ic katmanda, on ve arka yuz GND kalir"
+/GPIO9;sinyal;-4.445;20.5;0.5;0.3;"modul-baslik kanali 2.45 mm ve pin adlari orada; bu sinyal L3 ic katmanda, on ve arka yuz GND kalir"
+/GPIO10;sinyal;-3.175;20.5;0.5;0.3;"modul-baslik kanali 2.45 mm ve pin adlari orada; bu sinyal L3 ic katmanda, on ve arka yuz GND kalir"
+/GPIO11;sinyal;-1.905;20.5;0.5;0.3;"modul-baslik kanali 2.45 mm ve pin adlari orada; bu sinyal L3 ic katmanda, on ve arka yuz GND kalir"
+/GPIO12;sinyal;-0.635;20.5;0.5;0.3;"modul-baslik kanali 2.45 mm ve pin adlari orada; bu sinyal L3 ic katmanda, on ve arka yuz GND kalir"
+/GPIO21;sinyal;3.175;20.5;0.5;0.3;RGB verisi: modul pad 23 -> R13, L3
+/GPIO21;sinyal;-2.47;33.1;0.5;0.3;RGB verisi: modul pad 23 -> R13, L3
+/CHG;sinyal;5.83;45.6;0.5;0.3;U3 -> D6, L3
+/CHG;sinyal;5.83;41.6;0.5;0.3;U3 -> D6, L3
+/CHG;sinyal;13.53;47.5;0.5;0.3;U3 -> D6, L3
+/CHG;sinyal;8.93;45.1;0.5;0.3;U3 -> D6, L3
+/GPIO47;sinyal;4.445;20.5;0.5;0.3;"modul-baslik kanali 2.45 mm ve pin adlari orada; bu sinyal L3 ic katmanda, on ve arka yuz GND kalir"
+/GPIO48;sinyal;5.715;20.5;0.5;0.3;"modul-baslik kanali 2.45 mm ve pin adlari orada; bu sinyal L3 ic katmanda, on ve arka yuz GND kalir"
+/GPIO45;sinyal;6.985;20.5;0.5;0.3;"modul-baslik kanali 2.45 mm ve pin adlari orada; bu sinyal L3 ic katmanda, on ve arka yuz GND kalir"
+/GPIO35;sinyal;7.25;16.48;0.5;0.3;"modul-baslik kanali 2.45 mm ve pin adlari orada; bu sinyal L3 ic katmanda, on ve arka yuz GND kalir"
+/GPIO36;sinyal;7.25;15.21;0.5;0.3;"modul-baslik kanali 2.45 mm ve pin adlari orada; bu sinyal L3 ic katmanda, on ve arka yuz GND kalir"
+/GPIO36;sinyal;10.23;25.8;0.5;0.3;"modul-baslik kanali 2.45 mm ve pin adlari orada; bu sinyal L3 ic katmanda, on ve arka yuz GND kalir"
+/GPIO37;sinyal;7.25;13.94;0.5;0.3;"modul-baslik kanali 2.45 mm ve pin adlari orada; bu sinyal L3 ic katmanda, on ve arka yuz GND kalir"
+/GPIO38;sinyal;7.25;12.67;0.5;0.3;"modul-baslik kanali 2.45 mm ve pin adlari orada; bu sinyal L3 ic katmanda, on ve arka yuz GND kalir"
+/GPIO39;sinyal;7.25;11.4;0.5;0.3;"modul-baslik kanali 2.45 mm ve pin adlari orada; bu sinyal L3 ic katmanda, on ve arka yuz GND kalir"
+/GPIO40;sinyal;7.25;10.13;0.5;0.3;"modul-baslik kanali 2.45 mm ve pin adlari orada; bu sinyal L3 ic katmanda, on ve arka yuz GND kalir"
+/GPIO41;sinyal;7.25;8.86;0.5;0.3;"modul-baslik kanali 2.45 mm ve pin adlari orada; bu sinyal L3 ic katmanda, on ve arka yuz GND kalir"
+/GPIO42;sinyal;7.25;7.59;0.5;0.3;"modul-baslik kanali 2.45 mm ve pin adlari orada; bu sinyal L3 ic katmanda, on ve arka yuz GND kalir"
+/GPIO2;sinyal;7.25;3.78;0.5;0.3;"modul-baslik kanali 2.45 mm ve pin adlari orada; bu sinyal L3 ic katmanda, on ve arka yuz GND kalir"
+/GPIO1;sinyal;7.25;2.51;0.5;0.3;"modul-baslik kanali 2.45 mm ve pin adlari orada; bu sinyal L3 ic katmanda, on ve arka yuz GND kalir"
+GND;EPAD termal (footprint delikli pad);-2.9;8.26;0.6;0.3;
+GND;EPAD termal (footprint delikli pad);-2.9;9.66;0.6;0.3;
+GND;EPAD termal (footprint delikli pad);-2.2;7.56;0.6;0.3;
+GND;EPAD termal (footprint delikli pad);-2.2;8.96;0.6;0.3;
+GND;EPAD termal (footprint delikli pad);-2.2;10.36;0.6;0.3;
+GND;EPAD termal (footprint delikli pad);-1.5;8.26;0.6;0.3;
+GND;EPAD termal (footprint delikli pad);-1.5;9.66;0.6;0.3;
+GND;EPAD termal (footprint delikli pad);-0.8;7.56;0.6;0.3;
+GND;EPAD termal (footprint delikli pad);-0.8;8.96;0.6;0.3;
+GND;EPAD termal (footprint delikli pad);-0.8;10.36;0.6;0.3;
+GND;EPAD termal (footprint delikli pad);-0.1;8.26;0.6;0.3;
+GND;EPAD termal (footprint delikli pad);-0.1;9.66;0.6;0.3;

@@ -1,0 +1,7086 @@
+(export
+	(version "E")
+	(design
+		(source "MakerNano32.kicad_sch")
+		(date "2026-12-29T14:26:42")
+		(tool "Eeschema 10.0.8")
+		(sheet
+			(number "1")
+			(name "/")
+			(tstamps "/")
+			(title_block
+				(title "MakerNano32 - ESP32-S3 Geliştirme Kartı")
+				(company "Hamza Deniz Yılmaz")
+				(rev "rev1.2")
+				(date "2026-12-29")
+				(source "MakerNano32.kicad_sch")
+				(comment
+					(number "1")
+					(value "Design By: Hamza Deniz Yılmaz")
+				)
+				(comment
+					(number "2")
+					(value "www.hamzadenizyilmaz.com.tr")
+				)
+				(comment
+					(number "3")
+					(value "Sponsor By: Vega PCB")
+				)
+				(comment
+					(number "4")
+					(value "4 katman, 28,54 x 50,8 x 1,0 mm, ENIG, siyah maske")
+				)
+				(comment
+					(number "5")
+					(value "")
+				)
+				(comment
+					(number "6")
+					(value "")
+				)
+				(comment
+					(number "7")
+					(value "")
+				)
+				(comment
+					(number "8")
+					(value "")
+				)
+				(comment
+					(number "9")
+					(value "")
+				)
+			)
+		)
+	)
+	(components
+		(comp
+			(ref "C1")
+			(value "10uF 25V")
+			(footprint "MakerNano32:C_0805_2012Metric")
+			(datasheet "https://product.samsungsem.com/mlcc/CL21A106KAYNNN.do")
+			(description "U2 girisi (VSYS)")
+			(fields
+				(field
+					(name "MPN") "CL21A106KAYNNNE")
+				(field
+					(name "Manufacturer") "Samsung")
+				(field
+					(name "Mount") "SMD")
+				(field
+					(name "Vendor") "Ozdisan")
+				(field
+					(name "VendorSKU") "453566")
+				(field
+					(name "VendorURL") "https://www.ozdisan.com/p/smt-smd-ve-mlcc-kapasitorler-184/samsung-cl21a106kaynnne-453566")
+				(field
+					(name "Footprint") "MakerNano32:C_0805_2012Metric")
+				(field
+					(name "Datasheet") "https://product.samsungsem.com/mlcc/CL21A106KAYNNN.do")
+				(field
+					(name "Description") "U2 girisi (VSYS)")
+			)
+			(libsource
+				(lib "MakerNano32")
+				(part "C")
+				(description "Unpolarized capacitor")
+			)
+			(property
+				(name "MPN")
+				(value "CL21A106KAYNNNE")
+			)
+			(property
+				(name "Manufacturer")
+				(value "Samsung")
+			)
+			(property
+				(name "Mount")
+				(value "SMD")
+			)
+			(property
+				(name "Vendor")
+				(value "Ozdisan")
+			)
+			(property
+				(name "VendorSKU")
+				(value "453566")
+			)
+			(property
+				(name "VendorURL")
+				(value "https://www.ozdisan.com/p/smt-smd-ve-mlcc-kapasitorler-184/samsung-cl21a106kaynnne-453566")
+			)
+			(property
+				(name "Sheetname")
+				(value "MakerNano32")
+			)
+			(property
+				(name "Sheetfile")
+				(value "MakerNano32.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "cap capacitor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "C_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "91cc1798-b243-5e31-a6bc-c4bace27b3c7")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C2")
+			(value "22uF")
+			(footprint "MakerNano32:C_0805_2012Metric")
+			(datasheet "https://product.samsungsem.com/mlcc/CL21A226MQQNNN.do")
+			(description "U2 cikis / 3V3 bulk")
+			(fields
+				(field
+					(name "MPN") "CL21A226MQQNNNE")
+				(field
+					(name "Manufacturer") "Samsung")
+				(field
+					(name "Mount") "SMD")
+				(field
+					(name "Vendor") "Ozdisan")
+				(field
+					(name "VendorSKU") "399392")
+				(field
+					(name "VendorURL") "https://www.ozdisan.com/p/smt-smd-ve-mlcc-kapasitorler-184/samsung-cl21a226mqqnnne-399392")
+				(field
+					(name "Footprint") "MakerNano32:C_0805_2012Metric")
+				(field
+					(name "Datasheet") "https://product.samsungsem.com/mlcc/CL21A226MQQNNN.do")
+				(field
+					(name "Description") "U2 cikis / 3V3 bulk")
+			)
+			(libsource
+				(lib "MakerNano32")
+				(part "C")
+				(description "Unpolarized capacitor")
+			)
+			(property
+				(name "MPN")
+				(value "CL21A226MQQNNNE")
+			)
+			(property
+				(name "Manufacturer")
+				(value "Samsung")
+			)
+			(property
+				(name "Mount")
+				(value "SMD")
+			)
+			(property
+				(name "Vendor")
+				(value "Ozdisan")
+			)
+			(property
+				(name "VendorSKU")
+				(value "399392")
+			)
+			(property
+				(name "VendorURL")
+				(value "https://www.ozdisan.com/p/smt-smd-ve-mlcc-kapasitorler-184/samsung-cl21a226mqqnnne-399392")
+			)
+			(property
+				(name "Sheetname")
+				(value "MakerNano32")
+			)
+			(property
+				(name "Sheetfile")
+				(value "MakerNano32.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "cap capacitor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "C_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "30620310-b526-5a73-b227-77e1f961f689")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C3")
+			(value "22uF")
+			(footprint "MakerNano32:C_0805_2012Metric")
+			(datasheet "https://product.samsungsem.com/mlcc/CL21A226MQQNNN.do")
+			(description "U2 cikis / 3V3 bulk")
+			(fields
+				(field
+					(name "MPN") "CL21A226MQQNNNE")
+				(field
+					(name "Manufacturer") "Samsung")
+				(field
+					(name "Mount") "SMD")
+				(field
+					(name "Vendor") "Ozdisan")
+				(field
+					(name "VendorSKU") "399392")
+				(field
+					(name "VendorURL") "https://www.ozdisan.com/p/smt-smd-ve-mlcc-kapasitorler-184/samsung-cl21a226mqqnnne-399392")
+				(field
+					(name "Footprint") "MakerNano32:C_0805_2012Metric")
+				(field
+					(name "Datasheet") "https://product.samsungsem.com/mlcc/CL21A226MQQNNN.do")
+				(field
+					(name "Description") "U2 cikis / 3V3 bulk")
+			)
+			(libsource
+				(lib "MakerNano32")
+				(part "C")
+				(description "Unpolarized capacitor")
+			)
+			(property
+				(name "MPN")
+				(value "CL21A226MQQNNNE")
+			)
+			(property
+				(name "Manufacturer")
+				(value "Samsung")
+			)
+			(property
+				(name "Mount")
+				(value "SMD")
+			)
+			(property
+				(name "Vendor")
+				(value "Ozdisan")
+			)
+			(property
+				(name "VendorSKU")
+				(value "399392")
+			)
+			(property
+				(name "VendorURL")
+				(value "https://www.ozdisan.com/p/smt-smd-ve-mlcc-kapasitorler-184/samsung-cl21a226mqqnnne-399392")
+			)
+			(property
+				(name "Sheetname")
+				(value "MakerNano32")
+			)
+			(property
+				(name "Sheetfile")
+				(value "MakerNano32.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "cap capacitor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "C_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "ed4eeb32-b05c-5c7d-a43a-c6bdcd8fd2e7")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C4")
+			(value "10uF 10V")
+			(footprint "MakerNano32:C_0402_1005Metric")
+			(datasheet "https://www.ozdisan.com/p/smt-smd-ve-mlcc-kapasitorler-184/samsung-cl05a106mp5nunc-457532")
+			(description "C4: modul 3V3 padi; C8: U3 VCC; C9: VBAT")
+			(fields
+				(field
+					(name "MPN") "CL05A106MP5NUNC")
+				(field
+					(name "Manufacturer") "Samsung")
+				(field
+					(name "Mount") "SMD")
+				(field
+					(name "Vendor") "Ozdisan")
+				(field
+					(name "VendorSKU") "457532")
+				(field
+					(name "VendorURL") "https://www.ozdisan.com/p/smt-smd-ve-mlcc-kapasitorler-184/samsung-cl05a106mp5nunc-457532")
+				(field
+					(name "Footprint") "MakerNano32:C_0402_1005Metric")
+				(field
+					(name "Datasheet") "https://www.ozdisan.com/p/smt-smd-ve-mlcc-kapasitorler-184/samsung-cl05a106mp5nunc-457532")
+				(field
+					(name "Description") "C4: modul 3V3 padi; C8: U3 VCC; C9: VBAT")
+			)
+			(libsource
+				(lib "MakerNano32")
+				(part "C")
+				(description "Unpolarized capacitor")
+			)
+			(property
+				(name "MPN")
+				(value "CL05A106MP5NUNC")
+			)
+			(property
+				(name "Manufacturer")
+				(value "Samsung")
+			)
+			(property
+				(name "Mount")
+				(value "SMD")
+			)
+			(property
+				(name "Vendor")
+				(value "Ozdisan")
+			)
+			(property
+				(name "VendorSKU")
+				(value "457532")
+			)
+			(property
+				(name "VendorURL")
+				(value "https://www.ozdisan.com/p/smt-smd-ve-mlcc-kapasitorler-184/samsung-cl05a106mp5nunc-457532")
+			)
+			(property
+				(name "Sheetname")
+				(value "MakerNano32")
+			)
+			(property
+				(name "Sheetfile")
+				(value "MakerNano32.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "cap capacitor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "C_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "8293baab-f136-5a90-a280-5b866fb825e7")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C5")
+			(value "1uF 25V")
+			(footprint "MakerNano32:C_0402_1005Metric")
+			(datasheet "https://www.e-komponent.com/ceramic-capacitors-16800")
+			(description "C5: EN gecikmesi 10k x 1uF; C10: SYS_5V")
+			(fields
+				(field
+					(name "MPN") "GRM155R61E105KA12D")
+				(field
+					(name "Manufacturer") "Murata")
+				(field
+					(name "Mount") "SMD")
+				(field
+					(name "Vendor") "EKOM (e-komponent.com)")
+				(field
+					(name "VendorSKU") "T16800")
+				(field
+					(name "VendorURL") "https://www.e-komponent.com/ceramic-capacitors-16800")
+				(field
+					(name "Footprint") "MakerNano32:C_0402_1005Metric")
+				(field
+					(name "Datasheet") "https://www.e-komponent.com/ceramic-capacitors-16800")
+				(field
+					(name "Description") "C5: EN gecikmesi 10k x 1uF; C10: SYS_5V")
+			)
+			(libsource
+				(lib "MakerNano32")
+				(part "C")
+				(description "Unpolarized capacitor")
+			)
+			(property
+				(name "MPN")
+				(value "GRM155R61E105KA12D")
+			)
+			(property
+				(name "Manufacturer")
+				(value "Murata")
+			)
+			(property
+				(name "Mount")
+				(value "SMD")
+			)
+			(property
+				(name "Vendor")
+				(value "EKOM (e-komponent.com)")
+			)
+			(property
+				(name "VendorSKU")
+				(value "T16800")
+			)
+			(property
+				(name "VendorURL")
+				(value "https://www.e-komponent.com/ceramic-capacitors-16800")
+			)
+			(property
+				(name "Sheetname")
+				(value "MakerNano32")
+			)
+			(property
+				(name "Sheetfile")
+				(value "MakerNano32.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "cap capacitor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "C_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "c4e9f1bb-dccf-55f7-bd9d-42619b55ccbb")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C6")
+			(value "100nF 50V")
+			(footprint "MakerNano32:C_0402_1005Metric")
+			(datasheet "https://www.e-komponent.com/ceramic-capacitors-14375")
+			(description "C6: VBUS; C7: U2 VIN; C11: RGB")
+			(fields
+				(field
+					(name "MPN") "CL05B104KB54PNC")
+				(field
+					(name "Manufacturer") "Samsung")
+				(field
+					(name "Mount") "SMD")
+				(field
+					(name "Vendor") "EKOM (e-komponent.com)")
+				(field
+					(name "VendorSKU") "T14375")
+				(field
+					(name "VendorURL") "https://www.e-komponent.com/ceramic-capacitors-14375")
+				(field
+					(name "Footprint") "MakerNano32:C_0402_1005Metric")
+				(field
+					(name "Datasheet") "https://www.e-komponent.com/ceramic-capacitors-14375")
+				(field
+					(name "Description") "C6: VBUS; C7: U2 VIN; C11: RGB")
+			)
+			(libsource
+				(lib "MakerNano32")
+				(part "C")
+				(description "Unpolarized capacitor")
+			)
+			(property
+				(name "MPN")
+				(value "CL05B104KB54PNC")
+			)
+			(property
+				(name "Manufacturer")
+				(value "Samsung")
+			)
+			(property
+				(name "Mount")
+				(value "SMD")
+			)
+			(property
+				(name "Vendor")
+				(value "EKOM (e-komponent.com)")
+			)
+			(property
+				(name "VendorSKU")
+				(value "T14375")
+			)
+			(property
+				(name "VendorURL")
+				(value "https://www.e-komponent.com/ceramic-capacitors-14375")
+			)
+			(property
+				(name "Sheetname")
+				(value "MakerNano32")
+			)
+			(property
+				(name "Sheetfile")
+				(value "MakerNano32.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "cap capacitor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "C_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "15649467-fbcf-581d-910e-f8bc9a9778b0")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C7")
+			(value "100nF 50V")
+			(footprint "MakerNano32:C_0402_1005Metric")
+			(datasheet "https://www.e-komponent.com/ceramic-capacitors-14375")
+			(description "C6: VBUS; C7: U2 VIN; C11: RGB")
+			(fields
+				(field
+					(name "MPN") "CL05B104KB54PNC")
+				(field
+					(name "Manufacturer") "Samsung")
+				(field
+					(name "Mount") "SMD")
+				(field
+					(name "Vendor") "EKOM (e-komponent.com)")
+				(field
+					(name "VendorSKU") "T14375")
+				(field
+					(name "VendorURL") "https://www.e-komponent.com/ceramic-capacitors-14375")
+				(field
+					(name "Footprint") "MakerNano32:C_0402_1005Metric")
+				(field
+					(name "Datasheet") "https://www.e-komponent.com/ceramic-capacitors-14375")
+				(field
+					(name "Description") "C6: VBUS; C7: U2 VIN; C11: RGB")
+			)
+			(libsource
+				(lib "MakerNano32")
+				(part "C")
+				(description "Unpolarized capacitor")
+			)
+			(property
+				(name "MPN")
+				(value "CL05B104KB54PNC")
+			)
+			(property
+				(name "Manufacturer")
+				(value "Samsung")
+			)
+			(property
+				(name "Mount")
+				(value "SMD")
+			)
+			(property
+				(name "Vendor")
+				(value "EKOM (e-komponent.com)")
+			)
+			(property
+				(name "VendorSKU")
+				(value "T14375")
+			)
+			(property
+				(name "VendorURL")
+				(value "https://www.e-komponent.com/ceramic-capacitors-14375")
+			)
+			(property
+				(name "Sheetname")
+				(value "MakerNano32")
+			)
+			(property
+				(name "Sheetfile")
+				(value "MakerNano32.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "cap capacitor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "C_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "91f29b10-d4af-5928-b170-d7a9fefd5d74")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C8")
+			(value "10uF 10V")
+			(footprint "MakerNano32:C_0402_1005Metric")
+			(datasheet "https://www.ozdisan.com/p/smt-smd-ve-mlcc-kapasitorler-184/samsung-cl05a106mp5nunc-457532")
+			(description "C4: modul 3V3 padi; C8: U3 VCC; C9: VBAT")
+			(fields
+				(field
+					(name "MPN") "CL05A106MP5NUNC")
+				(field
+					(name "Manufacturer") "Samsung")
+				(field
+					(name "Mount") "SMD")
+				(field
+					(name "Vendor") "Ozdisan")
+				(field
+					(name "VendorSKU") "457532")
+				(field
+					(name "VendorURL") "https://www.ozdisan.com/p/smt-smd-ve-mlcc-kapasitorler-184/samsung-cl05a106mp5nunc-457532")
+				(field
+					(name "Footprint") "MakerNano32:C_0402_1005Metric")
+				(field
+					(name "Datasheet") "https://www.ozdisan.com/p/smt-smd-ve-mlcc-kapasitorler-184/samsung-cl05a106mp5nunc-457532")
+				(field
+					(name "Description") "C4: modul 3V3 padi; C8: U3 VCC; C9: VBAT")
+			)
+			(libsource
+				(lib "MakerNano32")
+				(part "C")
+				(description "Unpolarized capacitor")
+			)
+			(property
+				(name "MPN")
+				(value "CL05A106MP5NUNC")
+			)
+			(property
+				(name "Manufacturer")
+				(value "Samsung")
+			)
+			(property
+				(name "Mount")
+				(value "SMD")
+			)
+			(property
+				(name "Vendor")
+				(value "Ozdisan")
+			)
+			(property
+				(name "VendorSKU")
+				(value "457532")
+			)
+			(property
+				(name "VendorURL")
+				(value "https://www.ozdisan.com/p/smt-smd-ve-mlcc-kapasitorler-184/samsung-cl05a106mp5nunc-457532")
+			)
+			(property
+				(name "Sheetname")
+				(value "MakerNano32")
+			)
+			(property
+				(name "Sheetfile")
+				(value "MakerNano32.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "cap capacitor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "C_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "8def4d58-f76b-5bb7-906c-d7d5d6061124")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C9")
+			(value "10uF 10V")
+			(footprint "MakerNano32:C_0402_1005Metric")
+			(datasheet "https://www.ozdisan.com/p/smt-smd-ve-mlcc-kapasitorler-184/samsung-cl05a106mp5nunc-457532")
+			(description "C4: modul 3V3 padi; C8: U3 VCC; C9: VBAT")
+			(fields
+				(field
+					(name "MPN") "CL05A106MP5NUNC")
+				(field
+					(name "Manufacturer") "Samsung")
+				(field
+					(name "Mount") "SMD")
+				(field
+					(name "Vendor") "Ozdisan")
+				(field
+					(name "VendorSKU") "457532")
+				(field
+					(name "VendorURL") "https://www.ozdisan.com/p/smt-smd-ve-mlcc-kapasitorler-184/samsung-cl05a106mp5nunc-457532")
+				(field
+					(name "Footprint") "MakerNano32:C_0402_1005Metric")
+				(field
+					(name "Datasheet") "https://www.ozdisan.com/p/smt-smd-ve-mlcc-kapasitorler-184/samsung-cl05a106mp5nunc-457532")
+				(field
+					(name "Description") "C4: modul 3V3 padi; C8: U3 VCC; C9: VBAT")
+			)
+			(libsource
+				(lib "MakerNano32")
+				(part "C")
+				(description "Unpolarized capacitor")
+			)
+			(property
+				(name "MPN")
+				(value "CL05A106MP5NUNC")
+			)
+			(property
+				(name "Manufacturer")
+				(value "Samsung")
+			)
+			(property
+				(name "Mount")
+				(value "SMD")
+			)
+			(property
+				(name "Vendor")
+				(value "Ozdisan")
+			)
+			(property
+				(name "VendorSKU")
+				(value "457532")
+			)
+			(property
+				(name "VendorURL")
+				(value "https://www.ozdisan.com/p/smt-smd-ve-mlcc-kapasitorler-184/samsung-cl05a106mp5nunc-457532")
+			)
+			(property
+				(name "Sheetname")
+				(value "MakerNano32")
+			)
+			(property
+				(name "Sheetfile")
+				(value "MakerNano32.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "cap capacitor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "C_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "881fd936-1237-564c-be2f-8cce5be03eee")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C10")
+			(value "1uF 25V")
+			(footprint "MakerNano32:C_0402_1005Metric")
+			(datasheet "https://www.e-komponent.com/ceramic-capacitors-16800")
+			(description "C5: EN gecikmesi 10k x 1uF; C10: SYS_5V")
+			(fields
+				(field
+					(name "MPN") "GRM155R61E105KA12D")
+				(field
+					(name "Manufacturer") "Murata")
+				(field
+					(name "Mount") "SMD")
+				(field
+					(name "Vendor") "EKOM (e-komponent.com)")
+				(field
+					(name "VendorSKU") "T16800")
+				(field
+					(name "VendorURL") "https://www.e-komponent.com/ceramic-capacitors-16800")
+				(field
+					(name "Footprint") "MakerNano32:C_0402_1005Metric")
+				(field
+					(name "Datasheet") "https://www.e-komponent.com/ceramic-capacitors-16800")
+				(field
+					(name "Description") "C5: EN gecikmesi 10k x 1uF; C10: SYS_5V")
+			)
+			(libsource
+				(lib "MakerNano32")
+				(part "C")
+				(description "Unpolarized capacitor")
+			)
+			(property
+				(name "MPN")
+				(value "GRM155R61E105KA12D")
+			)
+			(property
+				(name "Manufacturer")
+				(value "Murata")
+			)
+			(property
+				(name "Mount")
+				(value "SMD")
+			)
+			(property
+				(name "Vendor")
+				(value "EKOM (e-komponent.com)")
+			)
+			(property
+				(name "VendorSKU")
+				(value "T16800")
+			)
+			(property
+				(name "VendorURL")
+				(value "https://www.e-komponent.com/ceramic-capacitors-16800")
+			)
+			(property
+				(name "Sheetname")
+				(value "MakerNano32")
+			)
+			(property
+				(name "Sheetfile")
+				(value "MakerNano32.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "cap capacitor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "C_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "02f3e2e7-ea2d-5a55-80f9-155587db269c")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C11")
+			(value "100nF 50V")
+			(footprint "MakerNano32:C_0402_1005Metric")
+			(datasheet "https://www.e-komponent.com/ceramic-capacitors-14375")
+			(description "C6: VBUS; C7: U2 VIN; C11: RGB")
+			(fields
+				(field
+					(name "MPN") "CL05B104KB54PNC")
+				(field
+					(name "Manufacturer") "Samsung")
+				(field
+					(name "Mount") "SMD")
+				(field
+					(name "Vendor") "EKOM (e-komponent.com)")
+				(field
+					(name "VendorSKU") "T14375")
+				(field
+					(name "VendorURL") "https://www.e-komponent.com/ceramic-capacitors-14375")
+				(field
+					(name "Footprint") "MakerNano32:C_0402_1005Metric")
+				(field
+					(name "Datasheet") "https://www.e-komponent.com/ceramic-capacitors-14375")
+				(field
+					(name "Description") "C6: VBUS; C7: U2 VIN; C11: RGB")
+			)
+			(libsource
+				(lib "MakerNano32")
+				(part "C")
+				(description "Unpolarized capacitor")
+			)
+			(property
+				(name "MPN")
+				(value "CL05B104KB54PNC")
+			)
+			(property
+				(name "Manufacturer")
+				(value "Samsung")
+			)
+			(property
+				(name "Mount")
+				(value "SMD")
+			)
+			(property
+				(name "Vendor")
+				(value "EKOM (e-komponent.com)")
+			)
+			(property
+				(name "VendorSKU")
+				(value "T14375")
+			)
+			(property
+				(name "VendorURL")
+				(value "https://www.e-komponent.com/ceramic-capacitors-14375")
+			)
+			(property
+				(name "Sheetname")
+				(value "MakerNano32")
+			)
+			(property
+				(name "Sheetfile")
+				(value "MakerNano32.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "cap capacitor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "C_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "49df9ca2-4e7f-58f1-a3ee-1805afc4facf")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "D1")
+			(value "USBLC6-2SC6")
+			(footprint "MakerNano32:SOT-23-6")
+			(datasheet "https://www.st.com/resource/en/datasheet/usblc6-2.pdf")
+			(description "USB D+/D- ve VBUS ESD; 3.5 pF/hat")
+			(fields
+				(field
+					(name "MPN") "USBLC6-2SC6")
+				(field
+					(name "Manufacturer") "STMicroelectronics")
+				(field
+					(name "Mount") "SMD")
+				(field
+					(name "Vendor") "EKOM (e-komponent.com)")
+				(field
+					(name "VendorSKU") "T52865")
+				(field
+					(name "VendorURL") "https://www.e-komponent.com/ipp-tvs-diode-surface-mount-usblc6-2sc6")
+				(field
+					(name "Footprint") "MakerNano32:SOT-23-6")
+				(field
+					(name "Datasheet") "https://www.st.com/resource/en/datasheet/usblc6-2.pdf")
+				(field
+					(name "Description") "USB D+/D- ve VBUS ESD; 3.5 pF/hat")
+			)
+			(libsource
+				(lib "MakerNano32")
+				(part "USBLC6-2SC6")
+				(description "Very low capacitance ESD protection diode, 2 data-line, SOT-23-6")
+			)
+			(property
+				(name "MPN")
+				(value "USBLC6-2SC6")
+			)
+			(property
+				(name "Manufacturer")
+				(value "STMicroelectronics")
+			)
+			(property
+				(name "Mount")
+				(value "SMD")
+			)
+			(property
+				(name "Vendor")
+				(value "EKOM (e-komponent.com)")
+			)
+			(property
+				(name "VendorSKU")
+				(value "T52865")
+			)
+			(property
+				(name "VendorURL")
+				(value "https://www.e-komponent.com/ipp-tvs-diode-surface-mount-usblc6-2sc6")
+			)
+			(property
+				(name "Sheetname")
+				(value "MakerNano32")
+			)
+			(property
+				(name "Sheetfile")
+				(value "MakerNano32.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "usb ethernet video")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "SOT?23*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "847ae937-6689-570d-ab0f-84ac32679231")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "3")
+						)
+						(pin
+							(num "5")
+						)
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "6")
+						)
+						(pin
+							(num "4")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "D2")
+			(value "PWR yesil")
+			(footprint "MakerNano32:LED_0603_1608Metric")
+			(datasheet "https://www.ozdisan.com/p/sinyal-ledler-tek-renkli-361/liteon-ltst-c190kgkt-358986")
+			(description "3V3 guc gostergesi")
+			(fields
+				(field
+					(name "MPN") "LTST-C190KGKT")
+				(field
+					(name "Manufacturer") "Lite-On")
+				(field
+					(name "Mount") "SMD")
+				(field
+					(name "Vendor") "Ozdisan")
+				(field
+					(name "VendorSKU") "358986")
+				(field
+					(name "VendorURL") "https://www.ozdisan.com/p/sinyal-ledler-tek-renkli-361/liteon-ltst-c190kgkt-358986")
+				(field
+					(name "Footprint") "MakerNano32:LED_0603_1608Metric")
+				(field
+					(name "Datasheet") "https://www.ozdisan.com/p/sinyal-ledler-tek-renkli-361/liteon-ltst-c190kgkt-358986")
+				(field
+					(name "Description") "3V3 guc gostergesi")
+			)
+			(libsource
+				(lib "MakerNano32")
+				(part "LED")
+				(description "Light emitting diode")
+			)
+			(property
+				(name "MPN")
+				(value "LTST-C190KGKT")
+			)
+			(property
+				(name "Manufacturer")
+				(value "Lite-On")
+			)
+			(property
+				(name "Mount")
+				(value "SMD")
+			)
+			(property
+				(name "Vendor")
+				(value "Ozdisan")
+			)
+			(property
+				(name "VendorSKU")
+				(value "358986")
+			)
+			(property
+				(name "VendorURL")
+				(value "https://www.ozdisan.com/p/sinyal-ledler-tek-renkli-361/liteon-ltst-c190kgkt-358986")
+			)
+			(property
+				(name "Sheetname")
+				(value "MakerNano32")
+			)
+			(property
+				(name "Sheetfile")
+				(value "MakerNano32.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "LED diode")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "LED* LED_SMD:* LED_THT:*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "12e10f90-86ec-5765-9f86-bf9cd95fc6dc")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "D3")
+			(value "USR kirmizi")
+			(footprint "MakerNano32:LED_0603_1608Metric")
+			(datasheet "https://www.ozdisan.com/p/sinyal-ledler-tek-renkli-361/liteon-ltst-c190krkt-456428")
+			(description "GPIO4 kullanici LED")
+			(fields
+				(field
+					(name "MPN") "LTST-C190KRKT")
+				(field
+					(name "Manufacturer") "Lite-On")
+				(field
+					(name "Mount") "SMD")
+				(field
+					(name "Vendor") "Ozdisan")
+				(field
+					(name "VendorSKU") "456428")
+				(field
+					(name "VendorURL") "https://www.ozdisan.com/p/sinyal-ledler-tek-renkli-361/liteon-ltst-c190krkt-456428")
+				(field
+					(name "Footprint") "MakerNano32:LED_0603_1608Metric")
+				(field
+					(name "Datasheet") "https://www.ozdisan.com/p/sinyal-ledler-tek-renkli-361/liteon-ltst-c190krkt-456428")
+				(field
+					(name "Description") "GPIO4 kullanici LED")
+			)
+			(libsource
+				(lib "MakerNano32")
+				(part "LED")
+				(description "Light emitting diode")
+			)
+			(property
+				(name "MPN")
+				(value "LTST-C190KRKT")
+			)
+			(property
+				(name "Manufacturer")
+				(value "Lite-On")
+			)
+			(property
+				(name "Mount")
+				(value "SMD")
+			)
+			(property
+				(name "Vendor")
+				(value "Ozdisan")
+			)
+			(property
+				(name "VendorSKU")
+				(value "456428")
+			)
+			(property
+				(name "VendorURL")
+				(value "https://www.ozdisan.com/p/sinyal-ledler-tek-renkli-361/liteon-ltst-c190krkt-456428")
+			)
+			(property
+				(name "Sheetname")
+				(value "MakerNano32")
+			)
+			(property
+				(name "Sheetfile")
+				(value "MakerNano32.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "LED diode")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "LED* LED_SMD:* LED_THT:*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "221715a5-1317-57ab-8ff7-ab9179595f9e")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "D4")
+			(value "DFLS240L")
+			(footprint "MakerNano32:D_PowerDI-123")
+			(datasheet "https://www.diodes.com/assets/Datasheets/DFLS240L.pdf")
+			(description "D4: 5V pininden USB yonune akimi keser; D7: SYS_5V -> VSYS")
+			(fields
+				(field
+					(name "MPN") "DFLS240L-7")
+				(field
+					(name "Manufacturer") "Diodes Incorporated")
+				(field
+					(name "Mount") "SMD")
+				(field
+					(name "Vendor") "Ozdisan")
+				(field
+					(name "VendorSKU") "434954")
+				(field
+					(name "VendorURL") "https://www.ozdisan.com/p/schottky-diyotlar-385/diodes-dfls240l-7-434954")
+				(field
+					(name "Footprint") "MakerNano32:D_PowerDI-123")
+				(field
+					(name "Datasheet") "https://www.diodes.com/assets/Datasheets/DFLS240L.pdf")
+				(field
+					(name "Description") "D4: 5V pininden USB yonune akimi keser; D7: SYS_5V -> VSYS")
+			)
+			(libsource
+				(lib "MakerNano32")
+				(part "D_Schottky")
+				(description "Schottky diode")
+			)
+			(property
+				(name "MPN")
+				(value "DFLS240L-7")
+			)
+			(property
+				(name "Manufacturer")
+				(value "Diodes Incorporated")
+			)
+			(property
+				(name "Mount")
+				(value "SMD")
+			)
+			(property
+				(name "Vendor")
+				(value "Ozdisan")
+			)
+			(property
+				(name "VendorSKU")
+				(value "434954")
+			)
+			(property
+				(name "VendorURL")
+				(value "https://www.ozdisan.com/p/schottky-diyotlar-385/diodes-dfls240l-7-434954")
+			)
+			(property
+				(name "Sheetname")
+				(value "MakerNano32")
+			)
+			(property
+				(name "Sheetfile")
+				(value "MakerNano32.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "diode Schottky")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "TO-???* *_Diode_* *SingleDiode* D_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "61bee67a-c389-560a-8d84-486d794fed70")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "D5")
+			(value "TSD05")
+			(footprint "MakerNano32:D_SOD-323_TI_DYF")
+			(datasheet "https://www.ti.com/lit/ds/symlink/tsd05.pdf")
+			(description "VBUS TVS: VRWM 5.5 V, VBR min 6 V, 11.5 V @24 A")
+			(fields
+				(field
+					(name "MPN") "TSD05DYFR")
+				(field
+					(name "Manufacturer") "Texas Instruments")
+				(field
+					(name "Mount") "SMD")
+				(field
+					(name "Vendor") "EKOM (e-komponent.com)")
+				(field
+					(name "VendorSKU") "T46088")
+				(field
+					(name "VendorURL") "https://www.e-komponent.com/ipp-tvs-diode-tsd05dyfr")
+				(field
+					(name "Footprint") "MakerNano32:D_SOD-323_TI_DYF")
+				(field
+					(name "Datasheet") "https://www.ti.com/lit/ds/symlink/tsd05.pdf")
+				(field
+					(name "Description") "VBUS TVS: VRWM 5.5 V, VBR min 6 V, 11.5 V @24 A")
+			)
+			(libsource
+				(lib "MakerNano32")
+				(part "D_Zener")
+				(description "Zener diode")
+			)
+			(property
+				(name "MPN")
+				(value "TSD05DYFR")
+			)
+			(property
+				(name "Manufacturer")
+				(value "Texas Instruments")
+			)
+			(property
+				(name "Mount")
+				(value "SMD")
+			)
+			(property
+				(name "Vendor")
+				(value "EKOM (e-komponent.com)")
+			)
+			(property
+				(name "VendorSKU")
+				(value "T46088")
+			)
+			(property
+				(name "VendorURL")
+				(value "https://www.e-komponent.com/ipp-tvs-diode-tsd05dyfr")
+			)
+			(property
+				(name "Sheetname")
+				(value "MakerNano32")
+			)
+			(property
+				(name "Sheetfile")
+				(value "MakerNano32.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "diode")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "TO-???* *_Diode_* *SingleDiode* D_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "fcaf3f25-6279-5ab3-a9c0-193f00310e11")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "D6")
+			(value "CHG sari")
+			(footprint "MakerNano32:LED_0603_1608Metric")
+			(datasheet "https://www.e-komponent.com/ltst-c190kskt-lite-on-led-gosterge-ayrik")
+			(description "Sarj gostergesi")
+			(fields
+				(field
+					(name "MPN") "LTST-C190KSKT")
+				(field
+					(name "Manufacturer") "Lite-On")
+				(field
+					(name "Mount") "SMD")
+				(field
+					(name "Vendor") "EKOM (e-komponent.com)")
+				(field
+					(name "VendorSKU") "T23093")
+				(field
+					(name "VendorURL") "https://www.e-komponent.com/ltst-c190kskt-lite-on-led-gosterge-ayrik")
+				(field
+					(name "Footprint") "MakerNano32:LED_0603_1608Metric")
+				(field
+					(name "Datasheet") "https://www.e-komponent.com/ltst-c190kskt-lite-on-led-gosterge-ayrik")
+				(field
+					(name "Description") "Sarj gostergesi")
+			)
+			(libsource
+				(lib "MakerNano32")
+				(part "LED")
+				(description "Light emitting diode")
+			)
+			(property
+				(name "MPN")
+				(value "LTST-C190KSKT")
+			)
+			(property
+				(name "Manufacturer")
+				(value "Lite-On")
+			)
+			(property
+				(name "Mount")
+				(value "SMD")
+			)
+			(property
+				(name "Vendor")
+				(value "EKOM (e-komponent.com)")
+			)
+			(property
+				(name "VendorSKU")
+				(value "T23093")
+			)
+			(property
+				(name "VendorURL")
+				(value "https://www.e-komponent.com/ltst-c190kskt-lite-on-led-gosterge-ayrik")
+			)
+			(property
+				(name "Sheetname")
+				(value "MakerNano32")
+			)
+			(property
+				(name "Sheetfile")
+				(value "MakerNano32.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "LED diode")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "LED* LED_SMD:* LED_THT:*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "1ec5229b-6280-5fca-b116-e8cfff9db567")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "D7")
+			(value "DFLS240L")
+			(footprint "MakerNano32:D_PowerDI-123")
+			(datasheet "https://www.diodes.com/assets/Datasheets/DFLS240L.pdf")
+			(description "D4: 5V pininden USB yonune akimi keser; D7: SYS_5V -> VSYS")
+			(fields
+				(field
+					(name "MPN") "DFLS240L-7")
+				(field
+					(name "Manufacturer") "Diodes Incorporated")
+				(field
+					(name "Mount") "SMD")
+				(field
+					(name "Vendor") "Ozdisan")
+				(field
+					(name "VendorSKU") "434954")
+				(field
+					(name "VendorURL") "https://www.ozdisan.com/p/schottky-diyotlar-385/diodes-dfls240l-7-434954")
+				(field
+					(name "Footprint") "MakerNano32:D_PowerDI-123")
+				(field
+					(name "Datasheet") "https://www.diodes.com/assets/Datasheets/DFLS240L.pdf")
+				(field
+					(name "Description") "D4: 5V pininden USB yonune akimi keser; D7: SYS_5V -> VSYS")
+			)
+			(libsource
+				(lib "MakerNano32")
+				(part "D_Schottky")
+				(description "Schottky diode")
+			)
+			(property
+				(name "MPN")
+				(value "DFLS240L-7")
+			)
+			(property
+				(name "Manufacturer")
+				(value "Diodes Incorporated")
+			)
+			(property
+				(name "Mount")
+				(value "SMD")
+			)
+			(property
+				(name "Vendor")
+				(value "Ozdisan")
+			)
+			(property
+				(name "VendorSKU")
+				(value "434954")
+			)
+			(property
+				(name "VendorURL")
+				(value "https://www.ozdisan.com/p/schottky-diyotlar-385/diodes-dfls240l-7-434954")
+			)
+			(property
+				(name "Sheetname")
+				(value "MakerNano32")
+			)
+			(property
+				(name "Sheetfile")
+				(value "MakerNano32.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "diode Schottky")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "TO-???* *_Diode_* *SingleDiode* D_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "390009cd-a0ff-5b91-8ec4-2908b8a0b2cc")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "D8")
+			(value "RGB 5050 (WS2812B)")
+			(footprint "MakerNano32:LED_WS2812B_PLCC4_5.0x5.0mm_P3.2mm")
+			(datasheet "https://www.inolux-corp.com/datasheet/SMDLED/Addressable%20LED/IN-PI55TAT(X)R(X)G(X)B_v1.1.pdf")
+			(description "WS2812B ile ayni bacak ve protokol; GPIO21")
+			(fields
+				(field
+					(name "MPN") "IN-PI55TATPRPGPB")
+				(field
+					(name "Manufacturer") "Inolux")
+				(field
+					(name "Mount") "SMD")
+				(field
+					(name "Vendor") "EKOM (e-komponent.com)")
+				(field
+					(name "VendorSKU") "T24699")
+				(field
+					(name "VendorURL") "https://www.e-komponent.com/in-pi55tatprpgpb-inolux-adreslenebilir-led")
+				(field
+					(name "Footprint") "MakerNano32:LED_WS2812B_PLCC4_5.0x5.0mm_P3.2mm")
+				(field
+					(name "Datasheet") "https://www.inolux-corp.com/datasheet/SMDLED/Addressable%20LED/IN-PI55TAT(X)R(X)G(X)B_v1.1.pdf")
+				(field
+					(name "Description") "WS2812B ile ayni bacak ve protokol; GPIO21")
+			)
+			(libsource
+				(lib "MakerNano32")
+				(part "WS2812B")
+				(description "RGB LED with integrated controller")
+			)
+			(property
+				(name "MPN")
+				(value "IN-PI55TATPRPGPB")
+			)
+			(property
+				(name "Manufacturer")
+				(value "Inolux")
+			)
+			(property
+				(name "Mount")
+				(value "SMD")
+			)
+			(property
+				(name "Vendor")
+				(value "EKOM (e-komponent.com)")
+			)
+			(property
+				(name "VendorSKU")
+				(value "T24699")
+			)
+			(property
+				(name "VendorURL")
+				(value "https://www.e-komponent.com/in-pi55tatprpgpb-inolux-adreslenebilir-led")
+			)
+			(property
+				(name "Sheetname")
+				(value "MakerNano32")
+			)
+			(property
+				(name "Sheetfile")
+				(value "MakerNano32.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "RGB LED NeoPixel addressable")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "LED*WS2812*PLCC*5.0x5.0mm*P3.2mm*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "b5d8099f-d2a2-527d-8401-486a330fad0d")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "4")
+						)
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "3")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "F1")
+			(value "PTC 1.1A")
+			(footprint "MakerNano32:Fuse_1206_3216Metric")
+			(datasheet "https://cdn.ozdisan.com/public/product/assets/KMC_THINKING.pdf")
+			(description "USB giris asiri akim; 1.1 A tutma 23 C")
+			(fields
+				(field
+					(name "MPN") "KMC3S110RY")
+				(field
+					(name "Manufacturer") "Thinking Electronic")
+				(field
+					(name "Mount") "SMD")
+				(field
+					(name "Vendor") "Ozdisan")
+				(field
+					(name "VendorSKU") "645193")
+				(field
+					(name "VendorURL") "https://www.ozdisan.com/p/ptc-sigortalar-845/thinking-kmc3s110ry-645193")
+				(field
+					(name "Footprint") "MakerNano32:Fuse_1206_3216Metric")
+				(field
+					(name "Datasheet") "https://cdn.ozdisan.com/public/product/assets/KMC_THINKING.pdf")
+				(field
+					(name "Description") "USB giris asiri akim; 1.1 A tutma 23 C")
+			)
+			(libsource
+				(lib "MakerNano32")
+				(part "Polyfuse")
+				(description "Resettable fuse, polymeric positive temperature coefficient")
+			)
+			(property
+				(name "MPN")
+				(value "KMC3S110RY")
+			)
+			(property
+				(name "Manufacturer")
+				(value "Thinking Electronic")
+			)
+			(property
+				(name "Mount")
+				(value "SMD")
+			)
+			(property
+				(name "Vendor")
+				(value "Ozdisan")
+			)
+			(property
+				(name "VendorSKU")
+				(value "645193")
+			)
+			(property
+				(name "VendorURL")
+				(value "https://www.ozdisan.com/p/ptc-sigortalar-845/thinking-kmc3s110ry-645193")
+			)
+			(property
+				(name "Sheetname")
+				(value "MakerNano32")
+			)
+			(property
+				(name "Sheetfile")
+				(value "MakerNano32.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "resettable fuse PTC PPTC polyfuse polyswitch")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "*polyfuse* *PTC* *Fuse*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "e28c1701-dca9-5d3d-b5c9-641b1ff5b00e")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "J1")
+			(value "1x18 PTH + yarim delik")
+			(footprint "MakerNano32:MakerNano32_Edge_1x18_J1")
+			(datasheet "https://cdn.ozdisan.com/public/product/assets/DS1021-revizyon.pdf")
+			(description "2x 1x18 baslik; tek 1x40 seritten kesilir")
+			(fields
+				(field
+					(name "MPN") "DS1021-1X40SF11-B")
+				(field
+					(name "Manufacturer") "Connfly")
+				(field
+					(name "Mount") "THT")
+				(field
+					(name "Vendor") "Ozdisan")
+				(field
+					(name "VendorSKU") "346538")
+				(field
+					(name "VendorURL") "https://www.ozdisan.com/p/pin-headerlar-293/connfly-ds1021-1x40sf11-b-346538")
+				(field
+					(name "Footprint") "MakerNano32:MakerNano32_Edge_1x18_J1")
+				(field
+					(name "Datasheet") "https://cdn.ozdisan.com/public/product/assets/DS1021-revizyon.pdf")
+				(field
+					(name "Description") "2x 1x18 baslik; tek 1x40 seritten kesilir")
+			)
+			(libsource
+				(lib "MakerNano32")
+				(part "HDR_J1")
+				(description "MakerNano32 J1: 1x18 baslik + kenar yarim delikleri")
+			)
+			(property
+				(name "MPN")
+				(value "DS1021-1X40SF11-B")
+			)
+			(property
+				(name "Manufacturer")
+				(value "Connfly")
+			)
+			(property
+				(name "Mount")
+				(value "THT")
+			)
+			(property
+				(name "Vendor")
+				(value "Ozdisan")
+			)
+			(property
+				(name "VendorSKU")
+				(value "346538")
+			)
+			(property
+				(name "VendorURL")
+				(value "https://www.ozdisan.com/p/pin-headerlar-293/connfly-ds1021-1x40sf11-b-346538")
+			)
+			(property
+				(name "Sheetname")
+				(value "MakerNano32")
+			)
+			(property
+				(name "Sheetfile")
+				(value "MakerNano32.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "2eadfc2a-f9da-5ad4-b8fb-c5eedb8002ce")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "3")
+						)
+						(pin
+							(num "4")
+						)
+						(pin
+							(num "5")
+						)
+						(pin
+							(num "6")
+						)
+						(pin
+							(num "7")
+						)
+						(pin
+							(num "8")
+						)
+						(pin
+							(num "9")
+						)
+						(pin
+							(num "10")
+						)
+						(pin
+							(num "11")
+						)
+						(pin
+							(num "12")
+						)
+						(pin
+							(num "13")
+						)
+						(pin
+							(num "14")
+						)
+						(pin
+							(num "15")
+						)
+						(pin
+							(num "16")
+						)
+						(pin
+							(num "17")
+						)
+						(pin
+							(num "18")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "J2")
+			(value "1x18 PTH + yarim delik")
+			(footprint "MakerNano32:MakerNano32_Edge_1x18_J2")
+			(datasheet "https://cdn.ozdisan.com/public/product/assets/DS1021-revizyon.pdf")
+			(description "2x 1x18 baslik; tek 1x40 seritten kesilir")
+			(fields
+				(field
+					(name "MPN") "DS1021-1X40SF11-B")
+				(field
+					(name "Manufacturer") "Connfly")
+				(field
+					(name "Mount") "THT")
+				(field
+					(name "Vendor") "Ozdisan")
+				(field
+					(name "VendorSKU") "346538")
+				(field
+					(name "VendorURL") "https://www.ozdisan.com/p/pin-headerlar-293/connfly-ds1021-1x40sf11-b-346538")
+				(field
+					(name "Footprint") "MakerNano32:MakerNano32_Edge_1x18_J2")
+				(field
+					(name "Datasheet") "https://cdn.ozdisan.com/public/product/assets/DS1021-revizyon.pdf")
+				(field
+					(name "Description") "2x 1x18 baslik; tek 1x40 seritten kesilir")
+			)
+			(libsource
+				(lib "MakerNano32")
+				(part "HDR_J2")
+				(description "MakerNano32 J2: 1x18 baslik + kenar yarim delikleri")
+			)
+			(property
+				(name "MPN")
+				(value "DS1021-1X40SF11-B")
+			)
+			(property
+				(name "Manufacturer")
+				(value "Connfly")
+			)
+			(property
+				(name "Mount")
+				(value "THT")
+			)
+			(property
+				(name "Vendor")
+				(value "Ozdisan")
+			)
+			(property
+				(name "VendorSKU")
+				(value "346538")
+			)
+			(property
+				(name "VendorURL")
+				(value "https://www.ozdisan.com/p/pin-headerlar-293/connfly-ds1021-1x40sf11-b-346538")
+			)
+			(property
+				(name "Sheetname")
+				(value "MakerNano32")
+			)
+			(property
+				(name "Sheetfile")
+				(value "MakerNano32.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "0223fd64-42fb-562c-8de9-c2b3e44ca07c")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "3")
+						)
+						(pin
+							(num "4")
+						)
+						(pin
+							(num "5")
+						)
+						(pin
+							(num "6")
+						)
+						(pin
+							(num "7")
+						)
+						(pin
+							(num "8")
+						)
+						(pin
+							(num "9")
+						)
+						(pin
+							(num "10")
+						)
+						(pin
+							(num "11")
+						)
+						(pin
+							(num "12")
+						)
+						(pin
+							(num "13")
+						)
+						(pin
+							(num "14")
+						)
+						(pin
+							(num "15")
+						)
+						(pin
+							(num "16")
+						)
+						(pin
+							(num "17")
+						)
+						(pin
+							(num "18")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "J3")
+			(value "USB-C 2.0")
+			(footprint "MakerNano32:USB_C_Receptacle_GCT_USB4105-xx-A_16P_TopMnt_Horizontal")
+			(datasheet "https://gct.co/files/drawings/usb4105.pdf")
+			(description "Tek USB-C; 0.60 mm ayak 1.0 mm PCB altindan cikmaz")
+			(fields
+				(field
+					(name "MPN") "USB4105-GF-A-060")
+				(field
+					(name "Manufacturer") "GCT")
+				(field
+					(name "Mount") "SMD")
+				(field
+					(name "Vendor") "EKOM (e-komponent.com)")
+				(field
+					(name "VendorSKU") "T31119")
+				(field
+					(name "VendorURL") "https://www.e-komponent.com/usb4105-gf-a-060-gct-usb-type-c-konnektor")
+				(field
+					(name "Footprint") "MakerNano32:USB_C_Receptacle_GCT_USB4105-xx-A_16P_TopMnt_Horizontal")
+				(field
+					(name "Datasheet") "https://gct.co/files/drawings/usb4105.pdf")
+				(field
+					(name "Description") "Tek USB-C; 0.60 mm ayak 1.0 mm PCB altindan cikmaz")
+			)
+			(libsource
+				(lib "MakerNano32")
+				(part "USB_C_Receptacle_USB2.0_16P")
+				(description "USB 2.0-only 16P Type-C Receptacle connector")
+			)
+			(property
+				(name "MPN")
+				(value "USB4105-GF-A-060")
+			)
+			(property
+				(name "Manufacturer")
+				(value "GCT")
+			)
+			(property
+				(name "Mount")
+				(value "SMD")
+			)
+			(property
+				(name "Vendor")
+				(value "EKOM (e-komponent.com)")
+			)
+			(property
+				(name "VendorSKU")
+				(value "T31119")
+			)
+			(property
+				(name "VendorURL")
+				(value "https://www.e-komponent.com/usb4105-gf-a-060-gct-usb-type-c-konnektor")
+			)
+			(property
+				(name "Sheetname")
+				(value "MakerNano32")
+			)
+			(property
+				(name "Sheetfile")
+				(value "MakerNano32.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "usb universal serial bus type-C USB2.0")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "USB*C*Receptacle*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "fb77c5b0-f62d-5e20-8296-22eb2b4f3d9a")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "SH")
+						)
+						(pin
+							(num "A1")
+						)
+						(pin
+							(num "A12")
+						)
+						(pin
+							(num "B1")
+						)
+						(pin
+							(num "B12")
+						)
+						(pin
+							(num "A4")
+						)
+						(pin
+							(num "A9")
+						)
+						(pin
+							(num "B4")
+						)
+						(pin
+							(num "B9")
+						)
+						(pin
+							(num "A5")
+						)
+						(pin
+							(num "B5")
+						)
+						(pin
+							(num "A7")
+						)
+						(pin
+							(num "B7")
+						)
+						(pin
+							(num "A6")
+						)
+						(pin
+							(num "B6")
+						)
+						(pin
+							(num "A8")
+						)
+						(pin
+							(num "B8")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "J4")
+			(value "Li-Po 1S XH2.54")
+			(footprint "MakerNano32:XH2.54_SMD_1x02_Horizontal")
+			(datasheet "https://www.lcsc.com/datasheet/C7429671.pdf")
+			(description "2 pin, 90 derece SMD, XH tipi (gercek adim 2.50 mm), arka yuz")
+			(fields
+				(field
+					(name "MPN") "L-KLS1-2.50-02-RM-R")
+				(field
+					(name "Manufacturer") "KLS")
+				(field
+					(name "Mount") "SMD")
+				(field
+					(name "Vendor") "Ozdisan")
+				(field
+					(name "VendorSKU") "619213")
+				(field
+					(name "VendorURL") "https://www.ozdisan.com/p/pcb-konnektorler-310/kls-electronic-l-kls1-2-50-02-rm-r-619213")
+				(field
+					(name "Footprint") "MakerNano32:XH2.54_SMD_1x02_Horizontal")
+				(field
+					(name "Datasheet") "https://www.lcsc.com/datasheet/C7429671.pdf")
+				(field
+					(name "Description") "2 pin, 90 derece SMD, XH tipi (gercek adim 2.50 mm), arka yuz")
+			)
+			(libsource
+				(lib "MakerNano32")
+				(part "Conn_01x02")
+				(description "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)")
+			)
+			(property
+				(name "MPN")
+				(value "L-KLS1-2.50-02-RM-R")
+			)
+			(property
+				(name "Manufacturer")
+				(value "KLS")
+			)
+			(property
+				(name "Mount")
+				(value "SMD")
+			)
+			(property
+				(name "Vendor")
+				(value "Ozdisan")
+			)
+			(property
+				(name "VendorSKU")
+				(value "619213")
+			)
+			(property
+				(name "VendorURL")
+				(value "https://www.ozdisan.com/p/pcb-konnektorler-310/kls-electronic-l-kls1-2-50-02-rm-r-619213")
+			)
+			(property
+				(name "Sheetname")
+				(value "MakerNano32")
+			)
+			(property
+				(name "Sheetfile")
+				(value "MakerNano32.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "connector")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "*1x02*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "3b0c32e3-b969-5833-857b-11fbca166c9b")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "L1")
+			(value "2.2uH 2.8A")
+			(footprint "MakerNano32:L_Murata_DFE252012P")
+			(datasheet "https://pim.murata.com/asset/pim4/inductor/J(E)TE243A-9102_PDF_INDUCTOR")
+			(description "2.2 uH, Isat 2.8 A (maks deger) > U2 akim siniri 2.1 A; DCR 84 mohm maks")
+			(fields
+				(field
+					(name "MPN") "DFE252012PD-2R2M=P2")
+				(field
+					(name "Manufacturer") "Murata")
+				(field
+					(name "Mount") "SMD")
+				(field
+					(name "Vendor") "EKOM (e-komponent.com)")
+				(field
+					(name "VendorSKU") "T61641")
+				(field
+					(name "VendorURL") "https://www.e-komponent.com/dfe252012pd-2r2mp2-murata-electronics-wirewound-inductor")
+				(field
+					(name "Footprint") "MakerNano32:L_Murata_DFE252012P")
+				(field
+					(name "Datasheet") "https://pim.murata.com/asset/pim4/inductor/J(E)TE243A-9102_PDF_INDUCTOR")
+				(field
+					(name "Description") "2.2 uH, Isat 2.8 A (maks deger) > U2 akim siniri 2.1 A; DCR 84 mohm maks")
+			)
+			(libsource
+				(lib "MakerNano32")
+				(part "L")
+				(description "Inductor")
+			)
+			(property
+				(name "MPN")
+				(value "DFE252012PD-2R2M=P2")
+			)
+			(property
+				(name "Manufacturer")
+				(value "Murata")
+			)
+			(property
+				(name "Mount")
+				(value "SMD")
+			)
+			(property
+				(name "Vendor")
+				(value "EKOM (e-komponent.com)")
+			)
+			(property
+				(name "VendorSKU")
+				(value "T61641")
+			)
+			(property
+				(name "VendorURL")
+				(value "https://www.e-komponent.com/dfe252012pd-2r2mp2-murata-electronics-wirewound-inductor")
+			)
+			(property
+				(name "Sheetname")
+				(value "MakerNano32")
+			)
+			(property
+				(name "Sheetfile")
+				(value "MakerNano32.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "inductor choke coil reactor magnetic")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "Choke_* *Coil* Inductor_* L_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "bf51bf31-e173-5ebf-ad7d-1110576b3121")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "Q1")
+			(value "AO3401A")
+			(footprint "MakerNano32:SOT-23")
+			(datasheet "https://www.aosmd.com/sites/default/files/res/datasheets/AO3401A.pdf")
+			(description "Q1: ters pil korumasi; Q2: USB/5V yokken pili VSYS hattina baglar")
+			(fields
+				(field
+					(name "MPN") "AO3401A")
+				(field
+					(name "Manufacturer") "Alpha & Omega Semiconductor")
+				(field
+					(name "Mount") "SMD")
+				(field
+					(name "Vendor") "EKOM (e-komponent.com)")
+				(field
+					(name "VendorSKU") "T1944")
+				(field
+					(name "VendorURL") "https://www.e-komponent.com/ao3401a-alpha-omega-semiconductor-transistor-fet-mosfet-tekli")
+				(field
+					(name "Footprint") "MakerNano32:SOT-23")
+				(field
+					(name "Datasheet") "https://www.aosmd.com/sites/default/files/res/datasheets/AO3401A.pdf")
+				(field
+					(name "Description") "Q1: ters pil korumasi; Q2: USB/5V yokken pili VSYS hattina baglar")
+			)
+			(libsource
+				(lib "MakerNano32")
+				(part "Q_PMOS_GSD")
+				(description "P-MOSFET transistor, gate/source/drain")
+			)
+			(property
+				(name "MPN")
+				(value "AO3401A")
+			)
+			(property
+				(name "Manufacturer")
+				(value "Alpha & Omega Semiconductor")
+			)
+			(property
+				(name "Mount")
+				(value "SMD")
+			)
+			(property
+				(name "Vendor")
+				(value "EKOM (e-komponent.com)")
+			)
+			(property
+				(name "VendorSKU")
+				(value "T1944")
+			)
+			(property
+				(name "VendorURL")
+				(value "https://www.e-komponent.com/ao3401a-alpha-omega-semiconductor-transistor-fet-mosfet-tekli")
+			)
+			(property
+				(name "Sheetname")
+				(value "MakerNano32")
+			)
+			(property
+				(name "Sheetfile")
+				(value "MakerNano32.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "transistor PMOS P-MOS P-MOSFET")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "25b229d5-ff1f-5917-be30-8059e0d366a1")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "3")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "Q2")
+			(value "AO3401A")
+			(footprint "MakerNano32:SOT-23")
+			(datasheet "https://www.aosmd.com/sites/default/files/res/datasheets/AO3401A.pdf")
+			(description "Q1: ters pil korumasi; Q2: USB/5V yokken pili VSYS hattina baglar")
+			(fields
+				(field
+					(name "MPN") "AO3401A")
+				(field
+					(name "Manufacturer") "Alpha & Omega Semiconductor")
+				(field
+					(name "Mount") "SMD")
+				(field
+					(name "Vendor") "EKOM (e-komponent.com)")
+				(field
+					(name "VendorSKU") "T1944")
+				(field
+					(name "VendorURL") "https://www.e-komponent.com/ao3401a-alpha-omega-semiconductor-transistor-fet-mosfet-tekli")
+				(field
+					(name "Footprint") "MakerNano32:SOT-23")
+				(field
+					(name "Datasheet") "https://www.aosmd.com/sites/default/files/res/datasheets/AO3401A.pdf")
+				(field
+					(name "Description") "Q1: ters pil korumasi; Q2: USB/5V yokken pili VSYS hattina baglar")
+			)
+			(libsource
+				(lib "MakerNano32")
+				(part "Q_PMOS_GSD")
+				(description "P-MOSFET transistor, gate/source/drain")
+			)
+			(property
+				(name "MPN")
+				(value "AO3401A")
+			)
+			(property
+				(name "Manufacturer")
+				(value "Alpha & Omega Semiconductor")
+			)
+			(property
+				(name "Mount")
+				(value "SMD")
+			)
+			(property
+				(name "Vendor")
+				(value "EKOM (e-komponent.com)")
+			)
+			(property
+				(name "VendorSKU")
+				(value "T1944")
+			)
+			(property
+				(name "VendorURL")
+				(value "https://www.e-komponent.com/ao3401a-alpha-omega-semiconductor-transistor-fet-mosfet-tekli")
+			)
+			(property
+				(name "Sheetname")
+				(value "MakerNano32")
+			)
+			(property
+				(name "Sheetfile")
+				(value "MakerNano32.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "transistor PMOS P-MOS P-MOSFET")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "aa6977ca-4925-50d2-bb4a-54644b8acc5b")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "3")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R1")
+			(value "5.1k 1%")
+			(footprint "MakerNano32:R_0402_1005Metric")
+			(datasheet "https://www.e-komponent.com/51-kohms-1-0063w-1-16w-chip-resistor-moisture-resistant-thick-film")
+			(description "CC1/CC2 Rd")
+			(fields
+				(field
+					(name "MPN") "RC0402FR-075K1L")
+				(field
+					(name "Manufacturer") "Yageo")
+				(field
+					(name "Mount") "SMD")
+				(field
+					(name "Vendor") "EKOM (e-komponent.com)")
+				(field
+					(name "VendorSKU") "T17448")
+				(field
+					(name "VendorURL") "https://www.e-komponent.com/51-kohms-1-0063w-1-16w-chip-resistor-moisture-resistant-thick-film")
+				(field
+					(name "Footprint") "MakerNano32:R_0402_1005Metric")
+				(field
+					(name "Datasheet") "https://www.e-komponent.com/51-kohms-1-0063w-1-16w-chip-resistor-moisture-resistant-thick-film")
+				(field
+					(name "Description") "CC1/CC2 Rd")
+			)
+			(libsource
+				(lib "MakerNano32")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "MPN")
+				(value "RC0402FR-075K1L")
+			)
+			(property
+				(name "Manufacturer")
+				(value "Yageo")
+			)
+			(property
+				(name "Mount")
+				(value "SMD")
+			)
+			(property
+				(name "Vendor")
+				(value "EKOM (e-komponent.com)")
+			)
+			(property
+				(name "VendorSKU")
+				(value "T17448")
+			)
+			(property
+				(name "VendorURL")
+				(value "https://www.e-komponent.com/51-kohms-1-0063w-1-16w-chip-resistor-moisture-resistant-thick-film")
+			)
+			(property
+				(name "Sheetname")
+				(value "MakerNano32")
+			)
+			(property
+				(name "Sheetfile")
+				(value "MakerNano32.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "6cce3e28-490d-564d-a5c9-0dcedf2c91c1")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R2")
+			(value "5.1k 1%")
+			(footprint "MakerNano32:R_0402_1005Metric")
+			(datasheet "https://www.e-komponent.com/51-kohms-1-0063w-1-16w-chip-resistor-moisture-resistant-thick-film")
+			(description "CC1/CC2 Rd")
+			(fields
+				(field
+					(name "MPN") "RC0402FR-075K1L")
+				(field
+					(name "Manufacturer") "Yageo")
+				(field
+					(name "Mount") "SMD")
+				(field
+					(name "Vendor") "EKOM (e-komponent.com)")
+				(field
+					(name "VendorSKU") "T17448")
+				(field
+					(name "VendorURL") "https://www.e-komponent.com/51-kohms-1-0063w-1-16w-chip-resistor-moisture-resistant-thick-film")
+				(field
+					(name "Footprint") "MakerNano32:R_0402_1005Metric")
+				(field
+					(name "Datasheet") "https://www.e-komponent.com/51-kohms-1-0063w-1-16w-chip-resistor-moisture-resistant-thick-film")
+				(field
+					(name "Description") "CC1/CC2 Rd")
+			)
+			(libsource
+				(lib "MakerNano32")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "MPN")
+				(value "RC0402FR-075K1L")
+			)
+			(property
+				(name "Manufacturer")
+				(value "Yageo")
+			)
+			(property
+				(name "Mount")
+				(value "SMD")
+			)
+			(property
+				(name "Vendor")
+				(value "EKOM (e-komponent.com)")
+			)
+			(property
+				(name "VendorSKU")
+				(value "T17448")
+			)
+			(property
+				(name "VendorURL")
+				(value "https://www.e-komponent.com/51-kohms-1-0063w-1-16w-chip-resistor-moisture-resistant-thick-film")
+			)
+			(property
+				(name "Sheetname")
+				(value "MakerNano32")
+			)
+			(property
+				(name "Sheetfile")
+				(value "MakerNano32.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "de4ec9ba-c9c7-5fe4-a77d-ac13a8293688")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R3")
+			(value "22R 1%")
+			(footprint "MakerNano32:R_0402_1005Metric")
+			(datasheet "https://www.e-komponent.com/22-ohms-1-0063w-1-16w-chip-resistor-moisture-resistant-thick-film")
+			(description "USB seri direnc")
+			(fields
+				(field
+					(name "MPN") "RC0402FR-0722RL")
+				(field
+					(name "Manufacturer") "Yageo")
+				(field
+					(name "Mount") "SMD")
+				(field
+					(name "Vendor") "EKOM (e-komponent.com)")
+				(field
+					(name "VendorSKU") "T17445")
+				(field
+					(name "VendorURL") "https://www.e-komponent.com/22-ohms-1-0063w-1-16w-chip-resistor-moisture-resistant-thick-film")
+				(field
+					(name "Footprint") "MakerNano32:R_0402_1005Metric")
+				(field
+					(name "Datasheet") "https://www.e-komponent.com/22-ohms-1-0063w-1-16w-chip-resistor-moisture-resistant-thick-film")
+				(field
+					(name "Description") "USB seri direnc")
+			)
+			(libsource
+				(lib "MakerNano32")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "MPN")
+				(value "RC0402FR-0722RL")
+			)
+			(property
+				(name "Manufacturer")
+				(value "Yageo")
+			)
+			(property
+				(name "Mount")
+				(value "SMD")
+			)
+			(property
+				(name "Vendor")
+				(value "EKOM (e-komponent.com)")
+			)
+			(property
+				(name "VendorSKU")
+				(value "T17445")
+			)
+			(property
+				(name "VendorURL")
+				(value "https://www.e-komponent.com/22-ohms-1-0063w-1-16w-chip-resistor-moisture-resistant-thick-film")
+			)
+			(property
+				(name "Sheetname")
+				(value "MakerNano32")
+			)
+			(property
+				(name "Sheetfile")
+				(value "MakerNano32.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "cafaf20d-6abc-5778-a634-5ed448f15af3")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R4")
+			(value "22R 1%")
+			(footprint "MakerNano32:R_0402_1005Metric")
+			(datasheet "https://www.e-komponent.com/22-ohms-1-0063w-1-16w-chip-resistor-moisture-resistant-thick-film")
+			(description "USB seri direnc")
+			(fields
+				(field
+					(name "MPN") "RC0402FR-0722RL")
+				(field
+					(name "Manufacturer") "Yageo")
+				(field
+					(name "Mount") "SMD")
+				(field
+					(name "Vendor") "EKOM (e-komponent.com)")
+				(field
+					(name "VendorSKU") "T17445")
+				(field
+					(name "VendorURL") "https://www.e-komponent.com/22-ohms-1-0063w-1-16w-chip-resistor-moisture-resistant-thick-film")
+				(field
+					(name "Footprint") "MakerNano32:R_0402_1005Metric")
+				(field
+					(name "Datasheet") "https://www.e-komponent.com/22-ohms-1-0063w-1-16w-chip-resistor-moisture-resistant-thick-film")
+				(field
+					(name "Description") "USB seri direnc")
+			)
+			(libsource
+				(lib "MakerNano32")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "MPN")
+				(value "RC0402FR-0722RL")
+			)
+			(property
+				(name "Manufacturer")
+				(value "Yageo")
+			)
+			(property
+				(name "Mount")
+				(value "SMD")
+			)
+			(property
+				(name "Vendor")
+				(value "EKOM (e-komponent.com)")
+			)
+			(property
+				(name "VendorSKU")
+				(value "T17445")
+			)
+			(property
+				(name "VendorURL")
+				(value "https://www.e-komponent.com/22-ohms-1-0063w-1-16w-chip-resistor-moisture-resistant-thick-film")
+			)
+			(property
+				(name "Sheetname")
+				(value "MakerNano32")
+			)
+			(property
+				(name "Sheetfile")
+				(value "MakerNano32.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "5a03d770-7a90-50d5-959a-9e3b09687ab6")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R5")
+			(value "10k 1%")
+			(footprint "MakerNano32:R_0402_1005Metric")
+			(datasheet "https://www.e-komponent.com/chip-resistor-moisture-resistant-thick-film-rc0402fr-0710kl")
+			(description "EN ve GPIO0 cekme; R11: Q2 gecidini asagi ceker")
+			(fields
+				(field
+					(name "MPN") "RC0402FR-0710KL")
+				(field
+					(name "Manufacturer") "Yageo")
+				(field
+					(name "Mount") "SMD")
+				(field
+					(name "Vendor") "EKOM (e-komponent.com)")
+				(field
+					(name "VendorSKU") "T12915")
+				(field
+					(name "VendorURL") "https://www.e-komponent.com/chip-resistor-moisture-resistant-thick-film-rc0402fr-0710kl")
+				(field
+					(name "Footprint") "MakerNano32:R_0402_1005Metric")
+				(field
+					(name "Datasheet") "https://www.e-komponent.com/chip-resistor-moisture-resistant-thick-film-rc0402fr-0710kl")
+				(field
+					(name "Description") "EN ve GPIO0 cekme; R11: Q2 gecidini asagi ceker")
+			)
+			(libsource
+				(lib "MakerNano32")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "MPN")
+				(value "RC0402FR-0710KL")
+			)
+			(property
+				(name "Manufacturer")
+				(value "Yageo")
+			)
+			(property
+				(name "Mount")
+				(value "SMD")
+			)
+			(property
+				(name "Vendor")
+				(value "EKOM (e-komponent.com)")
+			)
+			(property
+				(name "VendorSKU")
+				(value "T12915")
+			)
+			(property
+				(name "VendorURL")
+				(value "https://www.e-komponent.com/chip-resistor-moisture-resistant-thick-film-rc0402fr-0710kl")
+			)
+			(property
+				(name "Sheetname")
+				(value "MakerNano32")
+			)
+			(property
+				(name "Sheetfile")
+				(value "MakerNano32.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "a18b4884-20f8-5653-b6f5-3e77805cb0e4")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R6")
+			(value "10k 1%")
+			(footprint "MakerNano32:R_0402_1005Metric")
+			(datasheet "https://www.e-komponent.com/chip-resistor-moisture-resistant-thick-film-rc0402fr-0710kl")
+			(description "EN ve GPIO0 cekme; R11: Q2 gecidini asagi ceker")
+			(fields
+				(field
+					(name "MPN") "RC0402FR-0710KL")
+				(field
+					(name "Manufacturer") "Yageo")
+				(field
+					(name "Mount") "SMD")
+				(field
+					(name "Vendor") "EKOM (e-komponent.com)")
+				(field
+					(name "VendorSKU") "T12915")
+				(field
+					(name "VendorURL") "https://www.e-komponent.com/chip-resistor-moisture-resistant-thick-film-rc0402fr-0710kl")
+				(field
+					(name "Footprint") "MakerNano32:R_0402_1005Metric")
+				(field
+					(name "Datasheet") "https://www.e-komponent.com/chip-resistor-moisture-resistant-thick-film-rc0402fr-0710kl")
+				(field
+					(name "Description") "EN ve GPIO0 cekme; R11: Q2 gecidini asagi ceker")
+			)
+			(libsource
+				(lib "MakerNano32")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "MPN")
+				(value "RC0402FR-0710KL")
+			)
+			(property
+				(name "Manufacturer")
+				(value "Yageo")
+			)
+			(property
+				(name "Mount")
+				(value "SMD")
+			)
+			(property
+				(name "Vendor")
+				(value "EKOM (e-komponent.com)")
+			)
+			(property
+				(name "VendorSKU")
+				(value "T12915")
+			)
+			(property
+				(name "VendorURL")
+				(value "https://www.e-komponent.com/chip-resistor-moisture-resistant-thick-film-rc0402fr-0710kl")
+			)
+			(property
+				(name "Sheetname")
+				(value "MakerNano32")
+			)
+			(property
+				(name "Sheetfile")
+				(value "MakerNano32.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "371b33b8-e6ec-5e16-be43-882e739d3524")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R7")
+			(value "1k 1%")
+			(footprint "MakerNano32:R_0402_1005Metric")
+			(datasheet "https://www.e-komponent.com/chip-resistor-0402-moisture-resistant-thick-film")
+			(description "LED akimi; R13: RGB veri hatti seri direnci")
+			(fields
+				(field
+					(name "MPN") "RC0402FR-071KL")
+				(field
+					(name "Manufacturer") "Yageo")
+				(field
+					(name "Mount") "SMD")
+				(field
+					(name "Vendor") "EKOM (e-komponent.com)")
+				(field
+					(name "VendorSKU") "T12671")
+				(field
+					(name "VendorURL") "https://www.e-komponent.com/chip-resistor-0402-moisture-resistant-thick-film")
+				(field
+					(name "Footprint") "MakerNano32:R_0402_1005Metric")
+				(field
+					(name "Datasheet") "https://www.e-komponent.com/chip-resistor-0402-moisture-resistant-thick-film")
+				(field
+					(name "Description") "LED akimi; R13: RGB veri hatti seri direnci")
+			)
+			(libsource
+				(lib "MakerNano32")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "MPN")
+				(value "RC0402FR-071KL")
+			)
+			(property
+				(name "Manufacturer")
+				(value "Yageo")
+			)
+			(property
+				(name "Mount")
+				(value "SMD")
+			)
+			(property
+				(name "Vendor")
+				(value "EKOM (e-komponent.com)")
+			)
+			(property
+				(name "VendorSKU")
+				(value "T12671")
+			)
+			(property
+				(name "VendorURL")
+				(value "https://www.e-komponent.com/chip-resistor-0402-moisture-resistant-thick-film")
+			)
+			(property
+				(name "Sheetname")
+				(value "MakerNano32")
+			)
+			(property
+				(name "Sheetfile")
+				(value "MakerNano32.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "bfe0e35a-cee8-58c5-8b62-f8df9fbe9e6b")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R8")
+			(value "1k 1%")
+			(footprint "MakerNano32:R_0402_1005Metric")
+			(datasheet "https://www.e-komponent.com/chip-resistor-0402-moisture-resistant-thick-film")
+			(description "LED akimi; R13: RGB veri hatti seri direnci")
+			(fields
+				(field
+					(name "MPN") "RC0402FR-071KL")
+				(field
+					(name "Manufacturer") "Yageo")
+				(field
+					(name "Mount") "SMD")
+				(field
+					(name "Vendor") "EKOM (e-komponent.com)")
+				(field
+					(name "VendorSKU") "T12671")
+				(field
+					(name "VendorURL") "https://www.e-komponent.com/chip-resistor-0402-moisture-resistant-thick-film")
+				(field
+					(name "Footprint") "MakerNano32:R_0402_1005Metric")
+				(field
+					(name "Datasheet") "https://www.e-komponent.com/chip-resistor-0402-moisture-resistant-thick-film")
+				(field
+					(name "Description") "LED akimi; R13: RGB veri hatti seri direnci")
+			)
+			(libsource
+				(lib "MakerNano32")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "MPN")
+				(value "RC0402FR-071KL")
+			)
+			(property
+				(name "Manufacturer")
+				(value "Yageo")
+			)
+			(property
+				(name "Mount")
+				(value "SMD")
+			)
+			(property
+				(name "Vendor")
+				(value "EKOM (e-komponent.com)")
+			)
+			(property
+				(name "VendorSKU")
+				(value "T12671")
+			)
+			(property
+				(name "VendorURL")
+				(value "https://www.e-komponent.com/chip-resistor-0402-moisture-resistant-thick-film")
+			)
+			(property
+				(name "Sheetname")
+				(value "MakerNano32")
+			)
+			(property
+				(name "Sheetfile")
+				(value "MakerNano32.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "4bf88032-e9f8-5e7d-b51d-9a63afe78da2")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R9")
+			(value "2.2k 1%")
+			(footprint "MakerNano32:R_0402_1005Metric")
+			(datasheet "https://www.e-komponent.com/1-16w-chip-resistor-0402-1005-metric-moisture-resistant-thick-film-12917")
+			(description "VBUS bosaltma: D4 kacagi")
+			(fields
+				(field
+					(name "MPN") "RC0402FR-072K2L")
+				(field
+					(name "Manufacturer") "Yageo")
+				(field
+					(name "Mount") "SMD")
+				(field
+					(name "Vendor") "EKOM (e-komponent.com)")
+				(field
+					(name "VendorSKU") "T12917")
+				(field
+					(name "VendorURL") "https://www.e-komponent.com/1-16w-chip-resistor-0402-1005-metric-moisture-resistant-thick-film-12917")
+				(field
+					(name "Footprint") "MakerNano32:R_0402_1005Metric")
+				(field
+					(name "Datasheet") "https://www.e-komponent.com/1-16w-chip-resistor-0402-1005-metric-moisture-resistant-thick-film-12917")
+				(field
+					(name "Description") "VBUS bosaltma: D4 kacagi")
+			)
+			(libsource
+				(lib "MakerNano32")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "MPN")
+				(value "RC0402FR-072K2L")
+			)
+			(property
+				(name "Manufacturer")
+				(value "Yageo")
+			)
+			(property
+				(name "Mount")
+				(value "SMD")
+			)
+			(property
+				(name "Vendor")
+				(value "EKOM (e-komponent.com)")
+			)
+			(property
+				(name "VendorSKU")
+				(value "T12917")
+			)
+			(property
+				(name "VendorURL")
+				(value "https://www.e-komponent.com/1-16w-chip-resistor-0402-1005-metric-moisture-resistant-thick-film-12917")
+			)
+			(property
+				(name "Sheetname")
+				(value "MakerNano32")
+			)
+			(property
+				(name "Sheetfile")
+				(value "MakerNano32.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "fb1a9d93-db23-5e3c-93d8-3ec7ed352f18")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R10")
+			(value "100k 1%")
+			(footprint "MakerNano32:R_0402_1005Metric")
+			(datasheet "https://www.e-komponent.com/1-16w-chip-resistor-0402-1005-metric-moisture-resistant-thick-film-12914")
+			(description "U2 MODE: 1 MHz, otomatik PFM/PWM")
+			(fields
+				(field
+					(name "MPN") "RC0402FR-07100KL")
+				(field
+					(name "Manufacturer") "Yageo")
+				(field
+					(name "Mount") "SMD")
+				(field
+					(name "Vendor") "EKOM (e-komponent.com)")
+				(field
+					(name "VendorSKU") "T12914")
+				(field
+					(name "VendorURL") "https://www.e-komponent.com/1-16w-chip-resistor-0402-1005-metric-moisture-resistant-thick-film-12914")
+				(field
+					(name "Footprint") "MakerNano32:R_0402_1005Metric")
+				(field
+					(name "Datasheet") "https://www.e-komponent.com/1-16w-chip-resistor-0402-1005-metric-moisture-resistant-thick-film-12914")
+				(field
+					(name "Description") "U2 MODE: 1 MHz, otomatik PFM/PWM")
+			)
+			(libsource
+				(lib "MakerNano32")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "MPN")
+				(value "RC0402FR-07100KL")
+			)
+			(property
+				(name "Manufacturer")
+				(value "Yageo")
+			)
+			(property
+				(name "Mount")
+				(value "SMD")
+			)
+			(property
+				(name "Vendor")
+				(value "EKOM (e-komponent.com)")
+			)
+			(property
+				(name "VendorSKU")
+				(value "T12914")
+			)
+			(property
+				(name "VendorURL")
+				(value "https://www.e-komponent.com/1-16w-chip-resistor-0402-1005-metric-moisture-resistant-thick-film-12914")
+			)
+			(property
+				(name "Sheetname")
+				(value "MakerNano32")
+			)
+			(property
+				(name "Sheetfile")
+				(value "MakerNano32.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "67b87b90-aa22-584d-bfef-81e504a03106")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R11")
+			(value "10k 1%")
+			(footprint "MakerNano32:R_0402_1005Metric")
+			(datasheet "https://www.e-komponent.com/chip-resistor-moisture-resistant-thick-film-rc0402fr-0710kl")
+			(description "EN ve GPIO0 cekme; R11: Q2 gecidini asagi ceker")
+			(fields
+				(field
+					(name "MPN") "RC0402FR-0710KL")
+				(field
+					(name "Manufacturer") "Yageo")
+				(field
+					(name "Mount") "SMD")
+				(field
+					(name "Vendor") "EKOM (e-komponent.com)")
+				(field
+					(name "VendorSKU") "T12915")
+				(field
+					(name "VendorURL") "https://www.e-komponent.com/chip-resistor-moisture-resistant-thick-film-rc0402fr-0710kl")
+				(field
+					(name "Footprint") "MakerNano32:R_0402_1005Metric")
+				(field
+					(name "Datasheet") "https://www.e-komponent.com/chip-resistor-moisture-resistant-thick-film-rc0402fr-0710kl")
+				(field
+					(name "Description") "EN ve GPIO0 cekme; R11: Q2 gecidini asagi ceker")
+			)
+			(libsource
+				(lib "MakerNano32")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "MPN")
+				(value "RC0402FR-0710KL")
+			)
+			(property
+				(name "Manufacturer")
+				(value "Yageo")
+			)
+			(property
+				(name "Mount")
+				(value "SMD")
+			)
+			(property
+				(name "Vendor")
+				(value "EKOM (e-komponent.com)")
+			)
+			(property
+				(name "VendorSKU")
+				(value "T12915")
+			)
+			(property
+				(name "VendorURL")
+				(value "https://www.e-komponent.com/chip-resistor-moisture-resistant-thick-film-rc0402fr-0710kl")
+			)
+			(property
+				(name "Sheetname")
+				(value "MakerNano32")
+			)
+			(property
+				(name "Sheetfile")
+				(value "MakerNano32.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "ed700869-5b0e-5f21-85df-69b1b91cc583")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R12")
+			(value "3.9k 1%")
+			(footprint "MakerNano32:R_0402_1005Metric")
+			(datasheet "https://www.e-komponent.com/39-kohms-chip-resistor-rc0402fr-073k9l")
+			(description "U3 sarj akimi 308 mA")
+			(fields
+				(field
+					(name "MPN") "RC0402FR-073K9L")
+				(field
+					(name "Manufacturer") "Yageo")
+				(field
+					(name "Mount") "SMD")
+				(field
+					(name "Vendor") "EKOM (e-komponent.com)")
+				(field
+					(name "VendorSKU") "T32998")
+				(field
+					(name "VendorURL") "https://www.e-komponent.com/39-kohms-chip-resistor-rc0402fr-073k9l")
+				(field
+					(name "Footprint") "MakerNano32:R_0402_1005Metric")
+				(field
+					(name "Datasheet") "https://www.e-komponent.com/39-kohms-chip-resistor-rc0402fr-073k9l")
+				(field
+					(name "Description") "U3 sarj akimi 308 mA")
+			)
+			(libsource
+				(lib "MakerNano32")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "MPN")
+				(value "RC0402FR-073K9L")
+			)
+			(property
+				(name "Manufacturer")
+				(value "Yageo")
+			)
+			(property
+				(name "Mount")
+				(value "SMD")
+			)
+			(property
+				(name "Vendor")
+				(value "EKOM (e-komponent.com)")
+			)
+			(property
+				(name "VendorSKU")
+				(value "T32998")
+			)
+			(property
+				(name "VendorURL")
+				(value "https://www.e-komponent.com/39-kohms-chip-resistor-rc0402fr-073k9l")
+			)
+			(property
+				(name "Sheetname")
+				(value "MakerNano32")
+			)
+			(property
+				(name "Sheetfile")
+				(value "MakerNano32.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "ced16c53-5584-5b02-9c82-31ea9afd8efa")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R13")
+			(value "1k 1%")
+			(footprint "MakerNano32:R_0402_1005Metric")
+			(datasheet "https://www.e-komponent.com/chip-resistor-0402-moisture-resistant-thick-film")
+			(description "LED akimi; R13: RGB veri hatti seri direnci")
+			(fields
+				(field
+					(name "MPN") "RC0402FR-071KL")
+				(field
+					(name "Manufacturer") "Yageo")
+				(field
+					(name "Mount") "SMD")
+				(field
+					(name "Vendor") "EKOM (e-komponent.com)")
+				(field
+					(name "VendorSKU") "T12671")
+				(field
+					(name "VendorURL") "https://www.e-komponent.com/chip-resistor-0402-moisture-resistant-thick-film")
+				(field
+					(name "Footprint") "MakerNano32:R_0402_1005Metric")
+				(field
+					(name "Datasheet") "https://www.e-komponent.com/chip-resistor-0402-moisture-resistant-thick-film")
+				(field
+					(name "Description") "LED akimi; R13: RGB veri hatti seri direnci")
+			)
+			(libsource
+				(lib "MakerNano32")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "MPN")
+				(value "RC0402FR-071KL")
+			)
+			(property
+				(name "Manufacturer")
+				(value "Yageo")
+			)
+			(property
+				(name "Mount")
+				(value "SMD")
+			)
+			(property
+				(name "Vendor")
+				(value "EKOM (e-komponent.com)")
+			)
+			(property
+				(name "VendorSKU")
+				(value "T12671")
+			)
+			(property
+				(name "VendorURL")
+				(value "https://www.e-komponent.com/chip-resistor-0402-moisture-resistant-thick-film")
+			)
+			(property
+				(name "Sheetname")
+				(value "MakerNano32")
+			)
+			(property
+				(name "Sheetfile")
+				(value "MakerNano32.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "5c5fc8f9-1898-5498-9893-cb23cceaa552")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R14")
+			(value "1k 1%")
+			(footprint "MakerNano32:R_0402_1005Metric")
+			(datasheet "https://www.e-komponent.com/chip-resistor-0402-moisture-resistant-thick-film")
+			(description "LED akimi; R13: RGB veri hatti seri direnci")
+			(fields
+				(field
+					(name "MPN") "RC0402FR-071KL")
+				(field
+					(name "Manufacturer") "Yageo")
+				(field
+					(name "Mount") "SMD")
+				(field
+					(name "Vendor") "EKOM (e-komponent.com)")
+				(field
+					(name "VendorSKU") "T12671")
+				(field
+					(name "VendorURL") "https://www.e-komponent.com/chip-resistor-0402-moisture-resistant-thick-film")
+				(field
+					(name "Footprint") "MakerNano32:R_0402_1005Metric")
+				(field
+					(name "Datasheet") "https://www.e-komponent.com/chip-resistor-0402-moisture-resistant-thick-film")
+				(field
+					(name "Description") "LED akimi; R13: RGB veri hatti seri direnci")
+			)
+			(libsource
+				(lib "MakerNano32")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "MPN")
+				(value "RC0402FR-071KL")
+			)
+			(property
+				(name "Manufacturer")
+				(value "Yageo")
+			)
+			(property
+				(name "Mount")
+				(value "SMD")
+			)
+			(property
+				(name "Vendor")
+				(value "EKOM (e-komponent.com)")
+			)
+			(property
+				(name "VendorSKU")
+				(value "T12671")
+			)
+			(property
+				(name "VendorURL")
+				(value "https://www.e-komponent.com/chip-resistor-0402-moisture-resistant-thick-film")
+			)
+			(property
+				(name "Sheetname")
+				(value "MakerNano32")
+			)
+			(property
+				(name "Sheetfile")
+				(value "MakerNano32.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "cbabd07a-d52b-5fd8-96b2-a1e962c55667")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "SW1")
+			(value "RESET")
+			(footprint "MakerNano32:SW_SPST_B3U-1000P")
+			(datasheet "https://www.ozdisan.com/p/tact-sivicler-485/omron-b3u-1000p-517704")
+			(description "Dusuk profil (1.6 mm) buton")
+			(fields
+				(field
+					(name "MPN") "B3U-1000P")
+				(field
+					(name "Manufacturer") "Omron")
+				(field
+					(name "Mount") "SMD")
+				(field
+					(name "Vendor") "Ozdisan")
+				(field
+					(name "VendorSKU") "517704")
+				(field
+					(name "VendorURL") "https://www.ozdisan.com/p/tact-sivicler-485/omron-b3u-1000p-517704")
+				(field
+					(name "Footprint") "MakerNano32:SW_SPST_B3U-1000P")
+				(field
+					(name "Datasheet") "https://www.ozdisan.com/p/tact-sivicler-485/omron-b3u-1000p-517704")
+				(field
+					(name "Description") "Dusuk profil (1.6 mm) buton")
+			)
+			(libsource
+				(lib "MakerNano32")
+				(part "SW_Push")
+				(description "Push button switch, generic, two pins")
+			)
+			(property
+				(name "MPN")
+				(value "B3U-1000P")
+			)
+			(property
+				(name "Manufacturer")
+				(value "Omron")
+			)
+			(property
+				(name "Mount")
+				(value "SMD")
+			)
+			(property
+				(name "Vendor")
+				(value "Ozdisan")
+			)
+			(property
+				(name "VendorSKU")
+				(value "517704")
+			)
+			(property
+				(name "VendorURL")
+				(value "https://www.ozdisan.com/p/tact-sivicler-485/omron-b3u-1000p-517704")
+			)
+			(property
+				(name "Sheetname")
+				(value "MakerNano32")
+			)
+			(property
+				(name "Sheetfile")
+				(value "MakerNano32.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "switch normally-open pushbutton push-button")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "fdf6cb3b-9cfc-53ab-8f25-fc407ae01896")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "SW2")
+			(value "BOOT")
+			(footprint "MakerNano32:SW_SPST_B3U-1000P")
+			(datasheet "https://www.ozdisan.com/p/tact-sivicler-485/omron-b3u-1000p-517704")
+			(description "Dusuk profil (1.6 mm) buton")
+			(fields
+				(field
+					(name "MPN") "B3U-1000P")
+				(field
+					(name "Manufacturer") "Omron")
+				(field
+					(name "Mount") "SMD")
+				(field
+					(name "Vendor") "Ozdisan")
+				(field
+					(name "VendorSKU") "517704")
+				(field
+					(name "VendorURL") "https://www.ozdisan.com/p/tact-sivicler-485/omron-b3u-1000p-517704")
+				(field
+					(name "Footprint") "MakerNano32:SW_SPST_B3U-1000P")
+				(field
+					(name "Datasheet") "https://www.ozdisan.com/p/tact-sivicler-485/omron-b3u-1000p-517704")
+				(field
+					(name "Description") "Dusuk profil (1.6 mm) buton")
+			)
+			(libsource
+				(lib "MakerNano32")
+				(part "SW_Push")
+				(description "Push button switch, generic, two pins")
+			)
+			(property
+				(name "MPN")
+				(value "B3U-1000P")
+			)
+			(property
+				(name "Manufacturer")
+				(value "Omron")
+			)
+			(property
+				(name "Mount")
+				(value "SMD")
+			)
+			(property
+				(name "Vendor")
+				(value "Ozdisan")
+			)
+			(property
+				(name "VendorSKU")
+				(value "517704")
+			)
+			(property
+				(name "VendorURL")
+				(value "https://www.ozdisan.com/p/tact-sivicler-485/omron-b3u-1000p-517704")
+			)
+			(property
+				(name "Sheetname")
+				(value "MakerNano32")
+			)
+			(property
+				(name "Sheetfile")
+				(value "MakerNano32.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "switch normally-open pushbutton push-button")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "0a695eaa-72d8-5172-92f6-635df1b8c7ad")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "U1")
+			(value "ESP32-S3-WROOM-1-N16")
+			(footprint "MakerNano32:ESP32-S3-WROOM-1")
+			(datasheet "https://documentation.espressif.com/esp32-s3-wroom-1_wroom-1u_datasheet_en.pdf")
+			(description "16 MB Quad flash, PSRAM yok; GPIO35/36/37 serbest; 31 GPIO")
+			(fields
+				(field
+					(name "MPN") "ESP32-S3-WROOM-1-N16")
+				(field
+					(name "Manufacturer") "Espressif Systems")
+				(field
+					(name "Mount") "SMD")
+				(field
+					(name "Vendor") "EKOM (e-komponent.com)")
+				(field
+					(name "VendorSKU") "T30262")
+				(field
+					(name "VendorURL") "https://www.e-komponent.com/esp32-s3-wroom-1-n16-rf-transceiver")
+				(field
+					(name "Footprint") "MakerNano32:ESP32-S3-WROOM-1")
+				(field
+					(name "Datasheet") "https://documentation.espressif.com/esp32-s3-wroom-1_wroom-1u_datasheet_en.pdf")
+				(field
+					(name "Description") "16 MB Quad flash, PSRAM yok; GPIO35/36/37 serbest; 31 GPIO")
+			)
+			(libsource
+				(lib "MakerNano32")
+				(part "ESP32-S3-WROOM-1")
+				(description "RF Module, ESP32-S3 SoC, Wi-Fi 802.11b/g/n, Bluetooth, BLE, 32-bit, 3.3V, onboard antenna, SMD")
+			)
+			(property
+				(name "MPN")
+				(value "ESP32-S3-WROOM-1-N16")
+			)
+			(property
+				(name "Manufacturer")
+				(value "Espressif Systems")
+			)
+			(property
+				(name "Mount")
+				(value "SMD")
+			)
+			(property
+				(name "Vendor")
+				(value "EKOM (e-komponent.com)")
+			)
+			(property
+				(name "VendorSKU")
+				(value "T30262")
+			)
+			(property
+				(name "VendorURL")
+				(value "https://www.e-komponent.com/esp32-s3-wroom-1-n16-rf-transceiver")
+			)
+			(property
+				(name "Sheetname")
+				(value "MakerNano32")
+			)
+			(property
+				(name "Sheetfile")
+				(value "MakerNano32.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "RF Radio BT ESP ESP32-S3 Espressif onboard PCB antenna")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "ESP32?S3?WROOM?1*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "60a7952b-9f1f-5aa6-ab4b-15537bfb2822")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "3")
+						)
+						(pin
+							(num "27")
+						)
+						(pin
+							(num "39")
+						)
+						(pin
+							(num "38")
+						)
+						(pin
+							(num "15")
+						)
+						(pin
+							(num "4")
+						)
+						(pin
+							(num "5")
+						)
+						(pin
+							(num "6")
+						)
+						(pin
+							(num "7")
+						)
+						(pin
+							(num "12")
+						)
+						(pin
+							(num "17")
+						)
+						(pin
+							(num "18")
+						)
+						(pin
+							(num "19")
+						)
+						(pin
+							(num "20")
+						)
+						(pin
+							(num "21")
+						)
+						(pin
+							(num "22")
+						)
+						(pin
+							(num "8")
+						)
+						(pin
+							(num "9")
+						)
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "41")
+						)
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "40")
+						)
+						(pin
+							(num "37")
+						)
+						(pin
+							(num "36")
+						)
+						(pin
+							(num "10")
+						)
+						(pin
+							(num "11")
+						)
+						(pin
+							(num "13")
+						)
+						(pin
+							(num "14")
+						)
+						(pin
+							(num "23")
+						)
+						(pin
+							(num "28")
+						)
+						(pin
+							(num "29")
+						)
+						(pin
+							(num "30")
+						)
+						(pin
+							(num "31")
+						)
+						(pin
+							(num "32")
+						)
+						(pin
+							(num "33")
+						)
+						(pin
+							(num "34")
+						)
+						(pin
+							(num "35")
+						)
+						(pin
+							(num "26")
+						)
+						(pin
+							(num "16")
+						)
+						(pin
+							(num "24")
+						)
+						(pin
+							(num "25")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "U2")
+			(value "TPS629210DRLR")
+			(footprint "MakerNano32:SOT-583-8")
+			(datasheet "https://www.ti.com/lit/ds/symlink/tps629210.pdf")
+			(description "3-17 V giris (mutlak 18 V), 1 A, %100 gorev; VSET acik = 3.3 V")
+			(fields
+				(field
+					(name "MPN") "TPS629210DRLR")
+				(field
+					(name "Manufacturer") "Texas Instruments")
+				(field
+					(name "Mount") "SMD")
+				(field
+					(name "Vendor") "EKOM (e-komponent.com)")
+				(field
+					(name "VendorSKU") "T61645")
+				(field
+					(name "VendorURL") "https://www.e-komponent.com/tps629210drlr-texas-instruments-buck-switching-regulator-ic")
+				(field
+					(name "Footprint") "MakerNano32:SOT-583-8")
+				(field
+					(name "Datasheet") "https://www.ti.com/lit/ds/symlink/tps629210.pdf")
+				(field
+					(name "Description") "3-17 V giris (mutlak 18 V), 1 A, %100 gorev; VSET acik = 3.3 V")
+			)
+			(libsource
+				(lib "MakerNano32")
+				(part "TPS629210DRL")
+				(description "3-17 V, 1 A senkron buck, SOT-583 (TI SLVSGE0B s.3)")
+			)
+			(property
+				(name "MPN")
+				(value "TPS629210DRLR")
+			)
+			(property
+				(name "Manufacturer")
+				(value "Texas Instruments")
+			)
+			(property
+				(name "Mount")
+				(value "SMD")
+			)
+			(property
+				(name "Vendor")
+				(value "EKOM (e-komponent.com)")
+			)
+			(property
+				(name "VendorSKU")
+				(value "T61645")
+			)
+			(property
+				(name "VendorURL")
+				(value "https://www.e-komponent.com/tps629210drlr-texas-instruments-buck-switching-regulator-ic")
+			)
+			(property
+				(name "Sheetname")
+				(value "MakerNano32")
+			)
+			(property
+				(name "Sheetfile")
+				(value "MakerNano32.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "4dcd28ca-af31-5760-8900-59957ea7e3f1")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "6")
+						)
+						(pin
+							(num "7")
+						)
+						(pin
+							(num "8")
+						)
+						(pin
+							(num "5")
+						)
+						(pin
+							(num "4")
+						)
+						(pin
+							(num "3")
+						)
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "1")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "U3")
+			(value "TP4056-42-ESOP8")
+			(footprint "MakerNano32:SOIC-8-1EP_3.9x4.9mm_P1.27mm_EP2.41x3.3mm")
+			(datasheet "https://dlnmh9ip6v2uc.cloudfront.net/datasheets/Prototyping/TP4056.pdf")
+			(description "SOP-8 Li-Po sarj: 4.2 V, 1200/R12 = 308 mA")
+			(fields
+				(field
+					(name "MPN") "TP4056-42-ESOP8")
+				(field
+					(name "Manufacturer") "Top Power")
+				(field
+					(name "Mount") "SMD")
+				(field
+					(name "Vendor") "Ozdisan")
+				(field
+					(name "VendorSKU") "1086530")
+				(field
+					(name "VendorURL") "https://www.ozdisan.com/p/batarya-yonetimi-entegreleri-272/top-power-tp4056-42-esop8-1086530")
+				(field
+					(name "Footprint") "MakerNano32:SOIC-8-1EP_3.9x4.9mm_P1.27mm_EP2.41x3.3mm")
+				(field
+					(name "Datasheet") "https://dlnmh9ip6v2uc.cloudfront.net/datasheets/Prototyping/TP4056.pdf")
+				(field
+					(name "Description") "SOP-8 Li-Po sarj: 4.2 V, 1200/R12 = 308 mA")
+			)
+			(libsource
+				(lib "MakerNano32")
+				(part "TP4056-42-ESOP8")
+				(description "1A Standalone Linear Li-ion/LiPo single-cell battery charger, 4.2V ±1% charge voltage, VCC = 4.0..8.0V, SOIC-8 (SOP-8)")
+			)
+			(property
+				(name "MPN")
+				(value "TP4056-42-ESOP8")
+			)
+			(property
+				(name "Manufacturer")
+				(value "Top Power")
+			)
+			(property
+				(name "Mount")
+				(value "SMD")
+			)
+			(property
+				(name "Vendor")
+				(value "Ozdisan")
+			)
+			(property
+				(name "VendorSKU")
+				(value "1086530")
+			)
+			(property
+				(name "VendorURL")
+				(value "https://www.ozdisan.com/p/batarya-yonetimi-entegreleri-272/top-power-tp4056-42-esop8-1086530")
+			)
+			(property
+				(name "Sheetname")
+				(value "MakerNano32")
+			)
+			(property
+				(name "Sheetfile")
+				(value "MakerNano32.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "lithium-ion lithium-polymer Li-Poly")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "*SO*3.9x4.*P1.27mm*EP2.4*x3.3*mm*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "02e1bcec-5fcd-5953-834d-5b4b976a6c57")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "8")
+						)
+						(pin
+							(num "7")
+						)
+						(pin
+							(num "6")
+						)
+						(pin
+							(num "9")
+						)
+						(pin
+							(num "4")
+						)
+						(pin
+							(num "3")
+						)
+						(pin
+							(num "5")
+						)
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+	)
+	(groups)
+	(variants)
+	(libparts
+		(libpart
+			(lib "MakerNano32")
+			(part "C")
+			(description "Unpolarized capacitor")
+			(footprints
+				(fp "C_*")
+			)
+			(fields
+				(field
+					(name "Reference") "C")
+				(field
+					(name "Value") "C")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Unpolarized capacitor")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "MakerNano32")
+			(part "Conn_01x02")
+			(description "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)")
+			(footprints
+				(fp "*1x02*")
+			)
+			(fields
+				(field
+					(name "Reference") "J")
+				(field
+					(name "Value") "Conn_01x02")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "Pin_1")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "Pin_2")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "MakerNano32")
+			(part "D_Schottky")
+			(description "Schottky diode")
+			(footprints
+				(fp "TO-???*")
+				(fp "*_Diode_*")
+				(fp "*SingleDiode*")
+				(fp "D_*")
+			)
+			(fields
+				(field
+					(name "Reference") "D")
+				(field
+					(name "Value") "D_Schottky")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Schottky diode")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "K")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "A")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "MakerNano32")
+			(part "D_Zener")
+			(description "Zener diode")
+			(footprints
+				(fp "TO-???*")
+				(fp "*_Diode_*")
+				(fp "*SingleDiode*")
+				(fp "D_*")
+			)
+			(fields
+				(field
+					(name "Reference") "D")
+				(field
+					(name "Value") "D_Zener")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Zener diode")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "K")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "A")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "MakerNano32")
+			(part "ESP32-S3-WROOM-1")
+			(description "RF Module, ESP32-S3 SoC, Wi-Fi 802.11b/g/n, Bluetooth, BLE, 32-bit, 3.3V, onboard antenna, SMD")
+			(docs "https://www.espressif.com/sites/default/files/documentation/esp32-s3-wroom-1_wroom-1u_datasheet_en.pdf")
+			(footprints
+				(fp "ESP32?S3?WROOM?1*")
+			)
+			(fields
+				(field
+					(name "Reference") "U")
+				(field
+					(name "Value") "ESP32-S3-WROOM-1")
+				(field
+					(name "Footprint") "MakerNano32:ESP32-S3-WROOM-1")
+				(field
+					(name "Datasheet") "https://www.espressif.com/sites/default/files/documentation/esp32-s3-wroom-1_wroom-1u_datasheet_en.pdf")
+				(field
+					(name "Description") "RF Module, ESP32-S3 SoC, Wi-Fi 802.11b/g/n, Bluetooth, BLE, 32-bit, 3.3V, onboard antenna, SMD")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "GND")
+					(type "power_in")
+				)
+				(pin
+					(num "2")
+					(name "3V3")
+					(type "power_in")
+				)
+				(pin
+					(num "3")
+					(name "EN")
+					(type "input")
+				)
+				(pin
+					(num "4")
+					(name "IO4")
+					(type "bidirectional")
+				)
+				(pin
+					(num "5")
+					(name "IO5")
+					(type "bidirectional")
+				)
+				(pin
+					(num "6")
+					(name "IO6")
+					(type "bidirectional")
+				)
+				(pin
+					(num "7")
+					(name "IO7")
+					(type "bidirectional")
+				)
+				(pin
+					(num "8")
+					(name "IO15")
+					(type "bidirectional")
+				)
+				(pin
+					(num "9")
+					(name "IO16")
+					(type "bidirectional")
+				)
+				(pin
+					(num "10")
+					(name "IO17")
+					(type "bidirectional")
+				)
+				(pin
+					(num "11")
+					(name "IO18")
+					(type "bidirectional")
+				)
+				(pin
+					(num "12")
+					(name "IO8")
+					(type "bidirectional")
+				)
+				(pin
+					(num "13")
+					(name "USB_D-")
+					(type "bidirectional")
+				)
+				(pin
+					(num "14")
+					(name "USB_D+")
+					(type "bidirectional")
+				)
+				(pin
+					(num "15")
+					(name "IO3")
+					(type "bidirectional")
+				)
+				(pin
+					(num "16")
+					(name "IO46")
+					(type "bidirectional")
+				)
+				(pin
+					(num "17")
+					(name "IO9")
+					(type "bidirectional")
+				)
+				(pin
+					(num "18")
+					(name "IO10")
+					(type "bidirectional")
+				)
+				(pin
+					(num "19")
+					(name "IO11")
+					(type "bidirectional")
+				)
+				(pin
+					(num "20")
+					(name "IO12")
+					(type "bidirectional")
+				)
+				(pin
+					(num "21")
+					(name "IO13")
+					(type "bidirectional")
+				)
+				(pin
+					(num "22")
+					(name "IO14")
+					(type "bidirectional")
+				)
+				(pin
+					(num "23")
+					(name "IO21")
+					(type "bidirectional")
+				)
+				(pin
+					(num "24")
+					(name "IO47")
+					(type "bidirectional")
+				)
+				(pin
+					(num "25")
+					(name "IO48")
+					(type "bidirectional")
+				)
+				(pin
+					(num "26")
+					(name "IO45")
+					(type "bidirectional")
+				)
+				(pin
+					(num "27")
+					(name "IO0")
+					(type "bidirectional")
+				)
+				(pin
+					(num "28")
+					(name "IO35")
+					(type "bidirectional")
+				)
+				(pin
+					(num "29")
+					(name "IO36")
+					(type "bidirectional")
+				)
+				(pin
+					(num "30")
+					(name "IO37")
+					(type "bidirectional")
+				)
+				(pin
+					(num "31")
+					(name "IO38")
+					(type "bidirectional")
+				)
+				(pin
+					(num "32")
+					(name "IO39")
+					(type "bidirectional")
+				)
+				(pin
+					(num "33")
+					(name "IO40")
+					(type "bidirectional")
+				)
+				(pin
+					(num "34")
+					(name "IO41")
+					(type "bidirectional")
+				)
+				(pin
+					(num "35")
+					(name "IO42")
+					(type "bidirectional")
+				)
+				(pin
+					(num "36")
+					(name "RXD0")
+					(type "bidirectional")
+				)
+				(pin
+					(num "37")
+					(name "TXD0")
+					(type "bidirectional")
+				)
+				(pin
+					(num "38")
+					(name "IO2")
+					(type "bidirectional")
+				)
+				(pin
+					(num "39")
+					(name "IO1")
+					(type "bidirectional")
+				)
+				(pin
+					(num "40")
+					(name "GND")
+					(type "passive")
+				)
+				(pin
+					(num "41")
+					(name "GND")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "MakerNano32")
+			(part "HDR_J1")
+			(description "MakerNano32 J1: 1x18 baslik + kenar yarim delikleri")
+			(fields
+				(field
+					(name "Reference") "J")
+				(field
+					(name "Value") "HDR_J1")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "MakerNano32 J1: 1x18 baslik + kenar yarim delikleri")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "3V3")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "EN")
+					(type "passive")
+				)
+				(pin
+					(num "3")
+					(name "GPIO4")
+					(type "passive")
+				)
+				(pin
+					(num "4")
+					(name "GPIO5")
+					(type "passive")
+				)
+				(pin
+					(num "5")
+					(name "GPIO6")
+					(type "passive")
+				)
+				(pin
+					(num "6")
+					(name "GPIO7")
+					(type "passive")
+				)
+				(pin
+					(num "7")
+					(name "GPIO15")
+					(type "passive")
+				)
+				(pin
+					(num "8")
+					(name "GPIO16")
+					(type "passive")
+				)
+				(pin
+					(num "9")
+					(name "GPIO17")
+					(type "passive")
+				)
+				(pin
+					(num "10")
+					(name "GPIO18")
+					(type "passive")
+				)
+				(pin
+					(num "11")
+					(name "GPIO8")
+					(type "passive")
+				)
+				(pin
+					(num "12")
+					(name "GPIO3")
+					(type "passive")
+				)
+				(pin
+					(num "13")
+					(name "GPIO46")
+					(type "passive")
+				)
+				(pin
+					(num "14")
+					(name "GPIO9")
+					(type "passive")
+				)
+				(pin
+					(num "15")
+					(name "GPIO10")
+					(type "passive")
+				)
+				(pin
+					(num "16")
+					(name "GPIO11")
+					(type "passive")
+				)
+				(pin
+					(num "17")
+					(name "GPIO12")
+					(type "passive")
+				)
+				(pin
+					(num "18")
+					(name "GND")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "MakerNano32")
+			(part "HDR_J2")
+			(description "MakerNano32 J2: 1x18 baslik + kenar yarim delikleri")
+			(fields
+				(field
+					(name "Reference") "J")
+				(field
+					(name "Value") "HDR_J2")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "MakerNano32 J2: 1x18 baslik + kenar yarim delikleri")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "5V")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "GND")
+					(type "passive")
+				)
+				(pin
+					(num "3")
+					(name "GPIO43")
+					(type "passive")
+				)
+				(pin
+					(num "4")
+					(name "GPIO44")
+					(type "passive")
+				)
+				(pin
+					(num "5")
+					(name "GPIO1")
+					(type "passive")
+				)
+				(pin
+					(num "6")
+					(name "GPIO2")
+					(type "passive")
+				)
+				(pin
+					(num "7")
+					(name "GPIO42")
+					(type "passive")
+				)
+				(pin
+					(num "8")
+					(name "GPIO41")
+					(type "passive")
+				)
+				(pin
+					(num "9")
+					(name "GPIO40")
+					(type "passive")
+				)
+				(pin
+					(num "10")
+					(name "GPIO39")
+					(type "passive")
+				)
+				(pin
+					(num "11")
+					(name "GPIO38")
+					(type "passive")
+				)
+				(pin
+					(num "12")
+					(name "GPIO37")
+					(type "passive")
+				)
+				(pin
+					(num "13")
+					(name "GPIO36")
+					(type "passive")
+				)
+				(pin
+					(num "14")
+					(name "GPIO35")
+					(type "passive")
+				)
+				(pin
+					(num "15")
+					(name "GPIO0")
+					(type "passive")
+				)
+				(pin
+					(num "16")
+					(name "GPIO45")
+					(type "passive")
+				)
+				(pin
+					(num "17")
+					(name "GPIO48")
+					(type "passive")
+				)
+				(pin
+					(num "18")
+					(name "GPIO47")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "MakerNano32")
+			(part "L")
+			(description "Inductor")
+			(footprints
+				(fp "Choke_*")
+				(fp "*Coil*")
+				(fp "Inductor_*")
+				(fp "L_*")
+			)
+			(fields
+				(field
+					(name "Reference") "L")
+				(field
+					(name "Value") "L")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Inductor")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "1")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "2")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "MakerNano32")
+			(part "LED")
+			(description "Light emitting diode")
+			(footprints
+				(fp "LED*")
+				(fp "LED_SMD:*")
+				(fp "LED_THT:*")
+			)
+			(fields
+				(field
+					(name "Reference") "D")
+				(field
+					(name "Value") "LED")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Light emitting diode")
+				(field
+					(name "Sim.Pins") "1=K 2=A")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "K")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "A")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "MakerNano32")
+			(part "Polyfuse")
+			(description "Resettable fuse, polymeric positive temperature coefficient")
+			(footprints
+				(fp "*polyfuse*")
+				(fp "*PTC*")
+				(fp "*Fuse*")
+			)
+			(fields
+				(field
+					(name "Reference") "F")
+				(field
+					(name "Value") "Polyfuse")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Resettable fuse, polymeric positive temperature coefficient")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "MakerNano32")
+			(part "Q_PMOS_GSD")
+			(description "P-MOSFET transistor, gate/source/drain")
+			(fields
+				(field
+					(name "Reference") "Q")
+				(field
+					(name "Value") "Q_PMOS_GSD")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "P-MOSFET transistor, gate/source/drain")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "G")
+					(type "input")
+				)
+				(pin
+					(num "2")
+					(name "S")
+					(type "passive")
+				)
+				(pin
+					(num "3")
+					(name "D")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "MakerNano32")
+			(part "R")
+			(description "Resistor")
+			(footprints
+				(fp "R_*")
+			)
+			(fields
+				(field
+					(name "Reference") "R")
+				(field
+					(name "Value") "R")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Resistor")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "MakerNano32")
+			(part "SW_Push")
+			(description "Push button switch, generic, two pins")
+			(fields
+				(field
+					(name "Reference") "SW")
+				(field
+					(name "Value") "SW_Push")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Push button switch, generic, two pins")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "1")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "2")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "MakerNano32")
+			(part "TP4056-42-ESOP8")
+			(description "1A Standalone Linear Li-ion/LiPo single-cell battery charger, 4.2V ±1% charge voltage, VCC = 4.0..8.0V, SOIC-8 (SOP-8)")
+			(docs "https://www.lcsc.com/datasheet/lcsc_datasheet_2410121619_TOPPOWER-Nanjing-Extension-Microelectronics-TP4056-42-ESOP8_C16581.pdf")
+			(footprints
+				(fp "*SO*3.9x4.*P1.27mm*EP2.4*x3.3*mm*")
+			)
+			(fields
+				(field
+					(name "Reference") "U")
+				(field
+					(name "Value") "TP4056-42-ESOP8")
+				(field
+					(name "Footprint") "MakerNano32:SOIC-8-1EP_3.9x4.9mm_P1.27mm_EP2.41x3.3mm_ThermalVias")
+				(field
+					(name "Datasheet") "https://www.lcsc.com/datasheet/lcsc_datasheet_2410121619_TOPPOWER-Nanjing-Extension-Microelectronics-TP4056-42-ESOP8_C16581.pdf")
+				(field
+					(name "Description") "1A Standalone Linear Li-ion/LiPo single-cell battery charger, 4.2V ±1% charge voltage, VCC = 4.0..8.0V, SOIC-8 (SOP-8)")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "TEMP")
+					(type "input")
+				)
+				(pin
+					(num "2")
+					(name "PROG")
+					(type "passive")
+				)
+				(pin
+					(num "3")
+					(name "GND")
+					(type "power_in")
+				)
+				(pin
+					(num "4")
+					(name "V_{CC}")
+					(type "power_in")
+				)
+				(pin
+					(num "5")
+					(name "BAT")
+					(type "power_out")
+				)
+				(pin
+					(num "6")
+					(name "~{STDBY}")
+					(type "open_collector")
+				)
+				(pin
+					(num "7")
+					(name "~{CHRG}")
+					(type "open_collector")
+				)
+				(pin
+					(num "8")
+					(name "CE")
+					(type "input")
+				)
+				(pin
+					(num "9")
+					(name "EPAD")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "MakerNano32")
+			(part "TPS629210DRL")
+			(description "3-17 V, 1 A senkron buck, SOT-583 (TI SLVSGE0B s.3)")
+			(fields
+				(field
+					(name "Reference") "U")
+				(field
+					(name "Value") "TPS629210DRL")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "3-17 V, 1 A senkron buck, SOT-583 (TI SLVSGE0B s.3)")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "FB/VSET")
+					(type "input")
+				)
+				(pin
+					(num "2")
+					(name "PG")
+					(type "open_collector")
+				)
+				(pin
+					(num "3")
+					(name "VOS")
+					(type "input")
+				)
+				(pin
+					(num "4")
+					(name "SW")
+					(type "output")
+				)
+				(pin
+					(num "5")
+					(name "GND")
+					(type "power_in")
+				)
+				(pin
+					(num "6")
+					(name "VIN")
+					(type "power_in")
+				)
+				(pin
+					(num "7")
+					(name "EN")
+					(type "input")
+				)
+				(pin
+					(num "8")
+					(name "MODE/S-CONF")
+					(type "input")
+				)
+			)
+		)
+		(libpart
+			(lib "MakerNano32")
+			(part "USBLC6-2SC6")
+			(description "Very low capacitance ESD protection diode, 2 data-line, SOT-23-6")
+			(docs "https://www.st.com/resource/en/datasheet/usblc6-2.pdf")
+			(footprints
+				(fp "SOT?23*")
+			)
+			(fields
+				(field
+					(name "Reference") "U")
+				(field
+					(name "Value") "USBLC6-2SC6")
+				(field
+					(name "Footprint") "MakerNano32:SOT-23-6")
+				(field
+					(name "Datasheet") "https://www.st.com/resource/en/datasheet/usblc6-2.pdf")
+				(field
+					(name "Description") "Very low capacitance ESD protection diode, 2 data-line, SOT-23-6")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "I/O1")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "GND")
+					(type "passive")
+				)
+				(pin
+					(num "3")
+					(name "I/O2")
+					(type "passive")
+				)
+				(pin
+					(num "4")
+					(name "I/O2")
+					(type "passive")
+				)
+				(pin
+					(num "5")
+					(name "VBUS")
+					(type "passive")
+				)
+				(pin
+					(num "6")
+					(name "I/O1")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "MakerNano32")
+			(part "USB_C_Receptacle_USB2.0_16P")
+			(description "USB 2.0-only 16P Type-C Receptacle connector")
+			(docs "https://www.usb.org/sites/default/files/documents/usb_type-c.zip")
+			(footprints
+				(fp "USB*C*Receptacle*")
+			)
+			(fields
+				(field
+					(name "Reference") "J")
+				(field
+					(name "Value") "USB_C_Receptacle_USB2.0_16P")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet") "https://www.usb.org/sites/default/files/documents/usb_type-c.zip")
+				(field
+					(name "Description") "USB 2.0-only 16P Type-C Receptacle connector")
+			)
+			(pins
+				(pin
+					(num "A1")
+					(name "GND")
+					(type "passive")
+				)
+				(pin
+					(num "A4")
+					(name "VBUS")
+					(type "passive")
+				)
+				(pin
+					(num "A5")
+					(name "CC1")
+					(type "bidirectional")
+				)
+				(pin
+					(num "A6")
+					(name "D+")
+					(type "bidirectional")
+				)
+				(pin
+					(num "A7")
+					(name "D-")
+					(type "bidirectional")
+				)
+				(pin
+					(num "A8")
+					(name "SBU1")
+					(type "bidirectional")
+				)
+				(pin
+					(num "A9")
+					(name "VBUS")
+					(type "passive")
+				)
+				(pin
+					(num "A12")
+					(name "GND")
+					(type "passive")
+				)
+				(pin
+					(num "B1")
+					(name "GND")
+					(type "passive")
+				)
+				(pin
+					(num "B4")
+					(name "VBUS")
+					(type "passive")
+				)
+				(pin
+					(num "B5")
+					(name "CC2")
+					(type "bidirectional")
+				)
+				(pin
+					(num "B6")
+					(name "D+")
+					(type "bidirectional")
+				)
+				(pin
+					(num "B7")
+					(name "D-")
+					(type "bidirectional")
+				)
+				(pin
+					(num "B8")
+					(name "SBU2")
+					(type "bidirectional")
+				)
+				(pin
+					(num "B9")
+					(name "VBUS")
+					(type "passive")
+				)
+				(pin
+					(num "B12")
+					(name "GND")
+					(type "passive")
+				)
+				(pin
+					(num "SH")
+					(name "SHIELD")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "MakerNano32")
+			(part "WS2812B")
+			(description "RGB LED with integrated controller")
+			(docs "https://cdn-shop.adafruit.com/datasheets/WS2812B.pdf")
+			(footprints
+				(fp "LED*WS2812*PLCC*5.0x5.0mm*P3.2mm*")
+			)
+			(fields
+				(field
+					(name "Reference") "D")
+				(field
+					(name "Value") "WS2812B")
+				(field
+					(name "Footprint") "MakerNano32:LED_WS2812B_PLCC4_5.0x5.0mm_P3.2mm")
+				(field
+					(name "Datasheet") "https://cdn-shop.adafruit.com/datasheets/WS2812B.pdf")
+				(field
+					(name "Description") "RGB LED with integrated controller")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "VDD")
+					(type "power_in")
+				)
+				(pin
+					(num "2")
+					(name "DOUT")
+					(type "output")
+				)
+				(pin
+					(num "3")
+					(name "VSS")
+					(type "power_in")
+				)
+				(pin
+					(num "4")
+					(name "DIN")
+					(type "input")
+				)
+			)
+		)
+	)
+	(libraries
+		(library
+			(logical "MakerNano32")
+			(uri "${KIPRJMOD}/Libraries/Symbols/MakerNano32.kicad_sym")
+		)
+	)
+	(nets
+		(net
+			(code "1")
+			(name "+3V3")
+			(class "Power")
+			(node
+				(ref "C2")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "C3")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "C4")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "J1")
+				(pin "1")
+				(pinfunction "3V3_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "L1")
+				(pin "2")
+				(pinfunction "2_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R5")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R6")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R7")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U1")
+				(pin "2")
+				(pinfunction "3V3_2")
+				(pintype "power_in")
+			)
+			(node
+				(ref "U2")
+				(pin "3")
+				(pinfunction "VOS_3")
+				(pintype "input")
+			)
+		)
+		(net
+			(code "2")
+			(name "/BAT_IN")
+			(class "Default")
+			(node
+				(ref "J4")
+				(pin "1")
+				(pinfunction "Pin_1_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "Q1")
+				(pin "3")
+				(pinfunction "D_3")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "3")
+			(name "/CC1")
+			(class "Default")
+			(node
+				(ref "J3")
+				(pin "A5")
+				(pinfunction "CC1_A5")
+				(pintype "bidirectional")
+			)
+			(node
+				(ref "R1")
+				(pin "1")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "4")
+			(name "/CC2")
+			(class "Default")
+			(node
+				(ref "J3")
+				(pin "B5")
+				(pinfunction "CC2_B5")
+				(pintype "bidirectional")
+			)
+			(node
+				(ref "R2")
+				(pin "1")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "5")
+			(name "/CHG")
+			(class "Default")
+			(node
+				(ref "D6")
+				(pin "1")
+				(pinfunction "K_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U3")
+				(pin "7")
+				(pinfunction "~{CHRG}_7")
+				(pintype "open_collector")
+			)
+		)
+		(net
+			(code "6")
+			(name "/EN")
+			(class "Default")
+			(node
+				(ref "C5")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "J1")
+				(pin "2")
+				(pinfunction "EN_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R5")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "SW1")
+				(pin "2")
+				(pinfunction "2_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "U1")
+				(pin "3")
+				(pinfunction "EN_3")
+				(pintype "input")
+			)
+		)
+		(net
+			(code "7")
+			(name "/GPIO0")
+			(class "Default")
+			(node
+				(ref "J2")
+				(pin "15")
+				(pinfunction "GPIO0_15")
+				(pintype "passive")
+			)
+			(node
+				(ref "R6")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "SW2")
+				(pin "2")
+				(pinfunction "2_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "U1")
+				(pin "27")
+				(pinfunction "IO0_27")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "8")
+			(name "/GPIO1")
+			(class "Default")
+			(node
+				(ref "J2")
+				(pin "5")
+				(pinfunction "GPIO1_5")
+				(pintype "passive")
+			)
+			(node
+				(ref "U1")
+				(pin "39")
+				(pinfunction "IO1_39")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "9")
+			(name "/GPIO2")
+			(class "Default")
+			(node
+				(ref "J2")
+				(pin "6")
+				(pinfunction "GPIO2_6")
+				(pintype "passive")
+			)
+			(node
+				(ref "U1")
+				(pin "38")
+				(pinfunction "IO2_38")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "10")
+			(name "/GPIO3")
+			(class "Default")
+			(node
+				(ref "J1")
+				(pin "12")
+				(pinfunction "GPIO3_12")
+				(pintype "passive")
+			)
+			(node
+				(ref "U1")
+				(pin "15")
+				(pinfunction "IO3_15")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "11")
+			(name "/GPIO4")
+			(class "Default")
+			(node
+				(ref "J1")
+				(pin "3")
+				(pinfunction "GPIO4_3")
+				(pintype "passive")
+			)
+			(node
+				(ref "R8")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U1")
+				(pin "4")
+				(pinfunction "IO4_4")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "12")
+			(name "/GPIO5")
+			(class "Default")
+			(node
+				(ref "J1")
+				(pin "4")
+				(pinfunction "GPIO5_4")
+				(pintype "passive")
+			)
+			(node
+				(ref "U1")
+				(pin "5")
+				(pinfunction "IO5_5")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "13")
+			(name "/GPIO6")
+			(class "Default")
+			(node
+				(ref "J1")
+				(pin "5")
+				(pinfunction "GPIO6_5")
+				(pintype "passive")
+			)
+			(node
+				(ref "U1")
+				(pin "6")
+				(pinfunction "IO6_6")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "14")
+			(name "/GPIO7")
+			(class "Default")
+			(node
+				(ref "J1")
+				(pin "6")
+				(pinfunction "GPIO7_6")
+				(pintype "passive")
+			)
+			(node
+				(ref "U1")
+				(pin "7")
+				(pinfunction "IO7_7")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "15")
+			(name "/GPIO8")
+			(class "Default")
+			(node
+				(ref "J1")
+				(pin "11")
+				(pinfunction "GPIO8_11")
+				(pintype "passive")
+			)
+			(node
+				(ref "U1")
+				(pin "12")
+				(pinfunction "IO8_12")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "16")
+			(name "/GPIO9")
+			(class "Default")
+			(node
+				(ref "J1")
+				(pin "14")
+				(pinfunction "GPIO9_14")
+				(pintype "passive")
+			)
+			(node
+				(ref "U1")
+				(pin "17")
+				(pinfunction "IO9_17")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "17")
+			(name "/GPIO10")
+			(class "Default")
+			(node
+				(ref "J1")
+				(pin "15")
+				(pinfunction "GPIO10_15")
+				(pintype "passive")
+			)
+			(node
+				(ref "U1")
+				(pin "18")
+				(pinfunction "IO10_18")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "18")
+			(name "/GPIO11")
+			(class "Default")
+			(node
+				(ref "J1")
+				(pin "16")
+				(pinfunction "GPIO11_16")
+				(pintype "passive")
+			)
+			(node
+				(ref "U1")
+				(pin "19")
+				(pinfunction "IO11_19")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "19")
+			(name "/GPIO12")
+			(class "Default")
+			(node
+				(ref "J1")
+				(pin "17")
+				(pinfunction "GPIO12_17")
+				(pintype "passive")
+			)
+			(node
+				(ref "U1")
+				(pin "20")
+				(pinfunction "IO12_20")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "20")
+			(name "/GPIO15")
+			(class "Default")
+			(node
+				(ref "J1")
+				(pin "7")
+				(pinfunction "GPIO15_7")
+				(pintype "passive")
+			)
+			(node
+				(ref "U1")
+				(pin "8")
+				(pinfunction "IO15_8")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "21")
+			(name "/GPIO16")
+			(class "Default")
+			(node
+				(ref "J1")
+				(pin "8")
+				(pinfunction "GPIO16_8")
+				(pintype "passive")
+			)
+			(node
+				(ref "U1")
+				(pin "9")
+				(pinfunction "IO16_9")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "22")
+			(name "/GPIO17")
+			(class "Default")
+			(node
+				(ref "J1")
+				(pin "9")
+				(pinfunction "GPIO17_9")
+				(pintype "passive")
+			)
+			(node
+				(ref "U1")
+				(pin "10")
+				(pinfunction "IO17_10")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "23")
+			(name "/GPIO18")
+			(class "Default")
+			(node
+				(ref "J1")
+				(pin "10")
+				(pinfunction "GPIO18_10")
+				(pintype "passive")
+			)
+			(node
+				(ref "U1")
+				(pin "11")
+				(pinfunction "IO18_11")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "24")
+			(name "/GPIO21")
+			(class "Default")
+			(node
+				(ref "R13")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U1")
+				(pin "23")
+				(pinfunction "IO21_23")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "25")
+			(name "/GPIO35")
+			(class "Default")
+			(node
+				(ref "J2")
+				(pin "14")
+				(pinfunction "GPIO35_14")
+				(pintype "passive")
+			)
+			(node
+				(ref "U1")
+				(pin "28")
+				(pinfunction "IO35_28")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "26")
+			(name "/GPIO36")
+			(class "Default")
+			(node
+				(ref "J2")
+				(pin "13")
+				(pinfunction "GPIO36_13")
+				(pintype "passive")
+			)
+			(node
+				(ref "U1")
+				(pin "29")
+				(pinfunction "IO36_29")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "27")
+			(name "/GPIO37")
+			(class "Default")
+			(node
+				(ref "J2")
+				(pin "12")
+				(pinfunction "GPIO37_12")
+				(pintype "passive")
+			)
+			(node
+				(ref "U1")
+				(pin "30")
+				(pinfunction "IO37_30")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "28")
+			(name "/GPIO38")
+			(class "Default")
+			(node
+				(ref "J2")
+				(pin "11")
+				(pinfunction "GPIO38_11")
+				(pintype "passive")
+			)
+			(node
+				(ref "U1")
+				(pin "31")
+				(pinfunction "IO38_31")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "29")
+			(name "/GPIO39")
+			(class "Default")
+			(node
+				(ref "J2")
+				(pin "10")
+				(pinfunction "GPIO39_10")
+				(pintype "passive")
+			)
+			(node
+				(ref "U1")
+				(pin "32")
+				(pinfunction "IO39_32")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "30")
+			(name "/GPIO40")
+			(class "Default")
+			(node
+				(ref "J2")
+				(pin "9")
+				(pinfunction "GPIO40_9")
+				(pintype "passive")
+			)
+			(node
+				(ref "U1")
+				(pin "33")
+				(pinfunction "IO40_33")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "31")
+			(name "/GPIO41")
+			(class "Default")
+			(node
+				(ref "J2")
+				(pin "8")
+				(pinfunction "GPIO41_8")
+				(pintype "passive")
+			)
+			(node
+				(ref "U1")
+				(pin "34")
+				(pinfunction "IO41_34")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "32")
+			(name "/GPIO42")
+			(class "Default")
+			(node
+				(ref "J2")
+				(pin "7")
+				(pinfunction "GPIO42_7")
+				(pintype "passive")
+			)
+			(node
+				(ref "U1")
+				(pin "35")
+				(pinfunction "IO42_35")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "33")
+			(name "/GPIO43")
+			(class "Default")
+			(node
+				(ref "J2")
+				(pin "3")
+				(pinfunction "GPIO43_3")
+				(pintype "passive")
+			)
+			(node
+				(ref "U1")
+				(pin "37")
+				(pinfunction "TXD0_37")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "34")
+			(name "/GPIO44")
+			(class "Default")
+			(node
+				(ref "J2")
+				(pin "4")
+				(pinfunction "GPIO44_4")
+				(pintype "passive")
+			)
+			(node
+				(ref "U1")
+				(pin "36")
+				(pinfunction "RXD0_36")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "35")
+			(name "/GPIO45")
+			(class "Default")
+			(node
+				(ref "J2")
+				(pin "16")
+				(pinfunction "GPIO45_16")
+				(pintype "passive")
+			)
+			(node
+				(ref "U1")
+				(pin "26")
+				(pinfunction "IO45_26")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "36")
+			(name "/GPIO46")
+			(class "Default")
+			(node
+				(ref "J1")
+				(pin "13")
+				(pinfunction "GPIO46_13")
+				(pintype "passive")
+			)
+			(node
+				(ref "U1")
+				(pin "16")
+				(pinfunction "IO46_16")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "37")
+			(name "/GPIO47")
+			(class "Default")
+			(node
+				(ref "J2")
+				(pin "18")
+				(pinfunction "GPIO47_18")
+				(pintype "passive")
+			)
+			(node
+				(ref "U1")
+				(pin "24")
+				(pinfunction "IO47_24")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "38")
+			(name "/GPIO48")
+			(class "Default")
+			(node
+				(ref "J2")
+				(pin "17")
+				(pinfunction "GPIO48_17")
+				(pintype "passive")
+			)
+			(node
+				(ref "U1")
+				(pin "25")
+				(pinfunction "IO48_25")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "39")
+			(name "/LED_CHG_A")
+			(class "Default")
+			(node
+				(ref "D6")
+				(pin "2")
+				(pinfunction "A_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R14")
+				(pin "2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "40")
+			(name "/LED_PWR_A")
+			(class "Default")
+			(node
+				(ref "D2")
+				(pin "2")
+				(pinfunction "A_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R7")
+				(pin "2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "41")
+			(name "/LED_USR_A")
+			(class "Default")
+			(node
+				(ref "D3")
+				(pin "2")
+				(pinfunction "A_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R8")
+				(pin "2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "42")
+			(name "/MODE")
+			(class "Default")
+			(node
+				(ref "R10")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U2")
+				(pin "8")
+				(pinfunction "MODE/S-CONF_8")
+				(pintype "input")
+			)
+		)
+		(net
+			(code "43")
+			(name "/PROG")
+			(class "Default")
+			(node
+				(ref "R12")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U3")
+				(pin "2")
+				(pinfunction "PROG_2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "44")
+			(name "/RGB_DIN")
+			(class "Default")
+			(node
+				(ref "D8")
+				(pin "4")
+				(pinfunction "DIN_4")
+				(pintype "input")
+			)
+			(node
+				(ref "R13")
+				(pin "2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "45")
+			(name "/SW")
+			(class "Power")
+			(node
+				(ref "L1")
+				(pin "1")
+				(pinfunction "1_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U2")
+				(pin "4")
+				(pinfunction "SW_4")
+				(pintype "output")
+			)
+		)
+		(net
+			(code "46")
+			(name "/USB_CONN_N")
+			(class "USB")
+			(node
+				(ref "D1")
+				(pin "1")
+				(pinfunction "I/O1_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "D1")
+				(pin "6")
+				(pinfunction "I/O1_6")
+				(pintype "passive")
+			)
+			(node
+				(ref "J3")
+				(pin "A7")
+				(pinfunction "D-_A7")
+				(pintype "bidirectional")
+			)
+			(node
+				(ref "J3")
+				(pin "B7")
+				(pinfunction "D-_B7")
+				(pintype "bidirectional")
+			)
+			(node
+				(ref "R3")
+				(pin "1")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "47")
+			(name "/USB_CONN_P")
+			(class "USB")
+			(node
+				(ref "D1")
+				(pin "3")
+				(pinfunction "I/O2_3")
+				(pintype "passive")
+			)
+			(node
+				(ref "D1")
+				(pin "4")
+				(pinfunction "I/O2_4")
+				(pintype "passive")
+			)
+			(node
+				(ref "J3")
+				(pin "A6")
+				(pinfunction "D+_A6")
+				(pintype "bidirectional")
+			)
+			(node
+				(ref "J3")
+				(pin "B6")
+				(pinfunction "D+_B6")
+				(pintype "bidirectional")
+			)
+			(node
+				(ref "R4")
+				(pin "1")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "48")
+			(name "/USB_D_N")
+			(class "USB")
+			(node
+				(ref "R3")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "U1")
+				(pin "13")
+				(pinfunction "USB_D-_13")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "49")
+			(name "/USB_D_P")
+			(class "USB")
+			(node
+				(ref "R4")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "U1")
+				(pin "14")
+				(pinfunction "USB_D+_14")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "50")
+			(name "/USB_VBUS")
+			(class "Power")
+			(node
+				(ref "C6")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "D5")
+				(pin "1")
+				(pinfunction "K_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "F1")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "J3")
+				(pin "A4")
+				(pinfunction "VBUS_A4")
+				(pintype "passive")
+			)
+			(node
+				(ref "J3")
+				(pin "A9")
+				(pinfunction "VBUS_A9")
+				(pintype "passive")
+			)
+			(node
+				(ref "J3")
+				(pin "B4")
+				(pinfunction "VBUS_B4")
+				(pintype "passive")
+			)
+			(node
+				(ref "J3")
+				(pin "B9")
+				(pinfunction "VBUS_B9")
+				(pintype "passive")
+			)
+			(node
+				(ref "R9")
+				(pin "1")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "51")
+			(name "/VBAT")
+			(class "Default")
+			(node
+				(ref "C9")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "Q1")
+				(pin "2")
+				(pinfunction "S_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "Q2")
+				(pin "3")
+				(pinfunction "D_3")
+				(pintype "passive")
+			)
+			(node
+				(ref "U3")
+				(pin "5")
+				(pinfunction "BAT_5")
+				(pintype "power_out")
+			)
+		)
+		(net
+			(code "52")
+			(name "/VBUS_F")
+			(class "Power")
+			(node
+				(ref "C8")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "D4")
+				(pin "2")
+				(pinfunction "A_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "F1")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "U3")
+				(pin "4")
+				(pinfunction "V_{CC}_4")
+				(pintype "power_in")
+			)
+		)
+		(net
+			(code "53")
+			(name "/VSYS")
+			(class "Default")
+			(node
+				(ref "C1")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "C11")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "C7")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "D7")
+				(pin "1")
+				(pinfunction "K_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "D8")
+				(pin "1")
+				(pinfunction "VDD_1")
+				(pintype "power_in")
+			)
+			(node
+				(ref "Q2")
+				(pin "2")
+				(pinfunction "S_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "U2")
+				(pin "6")
+				(pinfunction "VIN_6")
+				(pintype "power_in")
+			)
+			(node
+				(ref "U2")
+				(pin "7")
+				(pinfunction "EN_7")
+				(pintype "input")
+			)
+		)
+		(net
+			(code "54")
+			(name "GND")
+			(class "Power")
+			(node
+				(ref "C1")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C10")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C11")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C2")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C3")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C4")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C5")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C6")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C7")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C8")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C9")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "D1")
+				(pin "2")
+				(pinfunction "GND_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "D2")
+				(pin "1")
+				(pinfunction "K_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "D3")
+				(pin "1")
+				(pinfunction "K_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "D5")
+				(pin "2")
+				(pinfunction "A_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "D8")
+				(pin "3")
+				(pinfunction "VSS_3")
+				(pintype "power_in")
+			)
+			(node
+				(ref "J1")
+				(pin "18")
+				(pinfunction "GND_18")
+				(pintype "passive")
+			)
+			(node
+				(ref "J2")
+				(pin "2")
+				(pinfunction "GND_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "J3")
+				(pin "A1")
+				(pinfunction "GND_A1")
+				(pintype "passive")
+			)
+			(node
+				(ref "J3")
+				(pin "A12")
+				(pinfunction "GND_A12")
+				(pintype "passive")
+			)
+			(node
+				(ref "J3")
+				(pin "B1")
+				(pinfunction "GND_B1")
+				(pintype "passive")
+			)
+			(node
+				(ref "J3")
+				(pin "B12")
+				(pinfunction "GND_B12")
+				(pintype "passive")
+			)
+			(node
+				(ref "J3")
+				(pin "SH")
+				(pinfunction "SHIELD_SH")
+				(pintype "passive")
+			)
+			(node
+				(ref "J4")
+				(pin "2")
+				(pinfunction "Pin_2_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "Q1")
+				(pin "1")
+				(pinfunction "G_1")
+				(pintype "input")
+			)
+			(node
+				(ref "R1")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R10")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R11")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R12")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R2")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R9")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "SW1")
+				(pin "1")
+				(pinfunction "1_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "SW2")
+				(pin "1")
+				(pinfunction "1_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U1")
+				(pin "1")
+				(pinfunction "GND_1")
+				(pintype "power_in")
+			)
+			(node
+				(ref "U1")
+				(pin "40")
+				(pinfunction "GND_40")
+				(pintype "passive")
+			)
+			(node
+				(ref "U1")
+				(pin "41")
+				(pinfunction "GND_41")
+				(pintype "passive")
+			)
+			(node
+				(ref "U2")
+				(pin "5")
+				(pinfunction "GND_5")
+				(pintype "power_in")
+			)
+			(node
+				(ref "U3")
+				(pin "1")
+				(pinfunction "TEMP_1")
+				(pintype "input")
+			)
+			(node
+				(ref "U3")
+				(pin "3")
+				(pinfunction "GND_3")
+				(pintype "power_in")
+			)
+			(node
+				(ref "U3")
+				(pin "9")
+				(pinfunction "EPAD_9")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "55")
+			(name "SYS_5V")
+			(class "Power")
+			(node
+				(ref "C10")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "D1")
+				(pin "5")
+				(pinfunction "VBUS_5")
+				(pintype "passive")
+			)
+			(node
+				(ref "D4")
+				(pin "1")
+				(pinfunction "K_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "D7")
+				(pin "2")
+				(pinfunction "A_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "J2")
+				(pin "1")
+				(pinfunction "5V_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "Q2")
+				(pin "1")
+				(pinfunction "G_1")
+				(pintype "input")
+			)
+			(node
+				(ref "R11")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R14")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U3")
+				(pin "8")
+				(pinfunction "CE_8")
+				(pintype "input")
+			)
+		)
+		(net
+			(code "56")
+			(name "unconnected-(D8-DOUT-Pad2)")
+			(class "Default")
+			(node
+				(ref "D8")
+				(pin "2")
+				(pinfunction "DOUT_2")
+				(pintype "output+no_connect")
+			)
+		)
+		(net
+			(code "57")
+			(name "unconnected-(J3-SBU1-PadA8)")
+			(class "Default")
+			(node
+				(ref "J3")
+				(pin "A8")
+				(pinfunction "SBU1_A8")
+				(pintype "bidirectional+no_connect")
+			)
+		)
+		(net
+			(code "58")
+			(name "unconnected-(J3-SBU2-PadB8)")
+			(class "Default")
+			(node
+				(ref "J3")
+				(pin "B8")
+				(pinfunction "SBU2_B8")
+				(pintype "bidirectional+no_connect")
+			)
+		)
+		(net
+			(code "59")
+			(name "unconnected-(U1-IO13-Pad21)")
+			(class "Default")
+			(node
+				(ref "U1")
+				(pin "21")
+				(pinfunction "IO13_21")
+				(pintype "bidirectional+no_connect")
+			)
+		)
+		(net
+			(code "60")
+			(name "unconnected-(U1-IO14-Pad22)")
+			(class "Default")
+			(node
+				(ref "U1")
+				(pin "22")
+				(pinfunction "IO14_22")
+				(pintype "bidirectional+no_connect")
+			)
+		)
+		(net
+			(code "61")
+			(name "unconnected-(U2-FB{slash}VSET-Pad1)")
+			(class "Default")
+			(node
+				(ref "U2")
+				(pin "1")
+				(pinfunction "FB/VSET_1")
+				(pintype "input+no_connect")
+			)
+		)
+		(net
+			(code "62")
+			(name "unconnected-(U2-PG-Pad2)")
+			(class "Default")
+			(node
+				(ref "U2")
+				(pin "2")
+				(pinfunction "PG_2")
+				(pintype "open_collector+no_connect")
+			)
+		)
+		(net
+			(code "63")
+			(name "unconnected-(U3-~{STDBY}-Pad6)")
+			(class "Default")
+			(node
+				(ref "U3")
+				(pin "6")
+				(pinfunction "~{STDBY}_6")
+				(pintype "open_collector+no_connect")
+			)
+		)
+	)
+)

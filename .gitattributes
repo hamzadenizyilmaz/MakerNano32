@@ -1,0 +1,19 @@
+* text=auto
+
+# Üretim ve denetim dosyaları bayt bayt korunur (checks.json içindeki SHA-256 değişmesin)
+PCB/** -text
+
+*.png binary
+*.jpg binary
+*.pdf binary
+*.zip binary
+*.gif binary
+*.mp4 binary
+
+# Uzun üretilmiş dosyalar fark görünümünü doldurmasın
+*.step -diff
+*.dxf -diff
+*.gbr -diff
+PCB/Documentation/** linguist-documentation
+PCB/Manufacturing/** linguist-generated
+PCB/Validation/** linguist-generated

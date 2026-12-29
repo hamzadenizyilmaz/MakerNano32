@@ -1,0 +1,33 @@
+name: Hata bildirimi
+description: Şema, PCB, üretim dosyası, test yazılımı veya belgedeki hata
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: Yangın, aşırı ısınma veya pil hasarı riski varsa bu formu kullanmayın. SECURITY.md dosyasındaki yolu izleyin.
+  - type: dropdown
+    id: bolum
+    attributes:
+      label: Bölüm
+      options: [Şema, PCB, Üretim dosyaları, Taşıyıcı kart, Test yazılımı, Pin haritası veya belge]
+    validations:
+      required: true
+  - type: input
+    id: surum
+    attributes:
+      label: Kart sürümü
+      placeholder: rev1.2
+    validations:
+      required: true
+  - type: textarea
+    id: hata
+    attributes:
+      label: Hata nedir?
+      description: İlgili parça, pin veya hattı yazın. Örneğin U2, GPIO4 veya VSYS.
+    validations:
+      required: true
+  - type: textarea
+    id: beklenen
+    attributes:
+      label: Doğrusu ne olmalı?
+      description: Varsa veri sayfası veya ölçüm ekleyin.

@@ -1,0 +1,4 @@
+# python.exe -X utf8 check_netlist.py MakerNano32.net
+# 2026-12-29T14:26:44 cikis 0
+temas 36 farkli GPIO 31 NETLIST DOGRU
+

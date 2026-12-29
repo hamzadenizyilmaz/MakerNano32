@@ -1,0 +1,458 @@
+{
+ "project": "MakerNano32",
+ "revision": "rev1.2",
+ "parts": [
+  {
+   "refs": [
+    "U1"
+   ],
+   "value": "ESP32-S3-WROOM-1-N16",
+   "mfr": "Espressif Systems",
+   "mpn": "ESP32-S3-WROOM-1-N16",
+   "fp": "ESP32-S3-WROOM-1",
+   "mount": "SMD",
+   "ds": "https://documentation.espressif.com/esp32-s3-wroom-1_wroom-1u_datasheet_en.pdf",
+   "why": "16 MB Quad flash, PSRAM yok; GPIO35/36/37 serbest; 31 GPIO",
+   "vendor": "EKOM (e-komponent.com)",
+   "sku": "T30262",
+   "url": "https://www.e-komponent.com/esp32-s3-wroom-1-n16-rf-transceiver"
+  },
+  {
+   "refs": [
+    "D1"
+   ],
+   "value": "USBLC6-2SC6",
+   "mfr": "STMicroelectronics",
+   "mpn": "USBLC6-2SC6",
+   "fp": "SOT-23-6",
+   "mount": "SMD",
+   "ds": "https://www.st.com/resource/en/datasheet/usblc6-2.pdf",
+   "why": "USB D+/D- ve VBUS ESD; 3.5 pF/hat",
+   "vendor": "EKOM (e-komponent.com)",
+   "sku": "T52865",
+   "url": "https://www.e-komponent.com/ipp-tvs-diode-surface-mount-usblc6-2sc6"
+  },
+  {
+   "refs": [
+    "D2"
+   ],
+   "value": "PWR yesil",
+   "mfr": "Lite-On",
+   "mpn": "LTST-C190KGKT",
+   "fp": "LED_0603_1608Metric",
+   "mount": "SMD",
+   "ds": "https://www.ozdisan.com/p/sinyal-ledler-tek-renkli-361/liteon-ltst-c190kgkt-358986",
+   "why": "3V3 guc gostergesi",
+   "vendor": "Ozdisan",
+   "sku": "358986",
+   "url": "https://www.ozdisan.com/p/sinyal-ledler-tek-renkli-361/liteon-ltst-c190kgkt-358986"
+  },
+  {
+   "refs": [
+    "D3"
+   ],
+   "value": "USR kirmizi",
+   "mfr": "Lite-On",
+   "mpn": "LTST-C190KRKT",
+   "fp": "LED_0603_1608Metric",
+   "mount": "SMD",
+   "ds": "https://www.ozdisan.com/p/sinyal-ledler-tek-renkli-361/liteon-ltst-c190krkt-456428",
+   "why": "GPIO4 kullanici LED",
+   "vendor": "Ozdisan",
+   "sku": "456428",
+   "url": "https://www.ozdisan.com/p/sinyal-ledler-tek-renkli-361/liteon-ltst-c190krkt-456428"
+  },
+  {
+   "refs": [
+    "F1"
+   ],
+   "value": "PTC 1.1A",
+   "mfr": "Thinking Electronic",
+   "mpn": "KMC3S110RY",
+   "fp": "Fuse_1206_3216Metric",
+   "mount": "SMD",
+   "ds": "https://cdn.ozdisan.com/public/product/assets/KMC_THINKING.pdf",
+   "why": "USB giris asiri akim; 1.1 A tutma 23 C",
+   "vendor": "Ozdisan",
+   "sku": "645193",
+   "url": "https://www.ozdisan.com/p/ptc-sigortalar-845/thinking-kmc3s110ry-645193"
+  },
+  {
+   "refs": [
+    "SW1",
+    "SW2"
+   ],
+   "value": "RESET / BOOT",
+   "mfr": "Omron",
+   "mpn": "B3U-1000P",
+   "fp": "SW_SPST_B3U-1000P",
+   "mount": "SMD",
+   "ds": "https://www.ozdisan.com/p/tact-sivicler-485/omron-b3u-1000p-517704",
+   "why": "Dusuk profil (1.6 mm) buton",
+   "vendor": "Ozdisan",
+   "sku": "517704",
+   "url": "https://www.ozdisan.com/p/tact-sivicler-485/omron-b3u-1000p-517704"
+  },
+  {
+   "refs": [
+    "J1",
+    "J2"
+   ],
+   "value": "1x18 PTH + yarim delik",
+   "mfr": "Connfly",
+   "mpn": "DS1021-1X40SF11-B",
+   "fp": "MakerNano32_Edge_1x18_J1",
+   "mount": "THT",
+   "ds": "https://cdn.ozdisan.com/public/product/assets/DS1021-revizyon.pdf",
+   "why": "2x 1x18 baslik; tek 1x40 seritten kesilir",
+   "vendor": "Ozdisan",
+   "sku": "346538",
+   "url": "https://www.ozdisan.com/p/pin-headerlar-293/connfly-ds1021-1x40sf11-b-346538"
+  },
+  {
+   "refs": [
+    "D4",
+    "D7"
+   ],
+   "value": "DFLS240L",
+   "mfr": "Diodes Incorporated",
+   "mpn": "DFLS240L-7",
+   "fp": "D_PowerDI-123",
+   "mount": "SMD",
+   "ds": "https://www.diodes.com/assets/Datasheets/DFLS240L.pdf",
+   "why": "D4: 5V pininden USB yonune akimi keser; D7: SYS_5V -> VSYS",
+   "vendor": "Ozdisan",
+   "sku": "434954",
+   "url": "https://www.ozdisan.com/p/schottky-diyotlar-385/diodes-dfls240l-7-434954"
+  },
+  {
+   "refs": [
+    "U2"
+   ],
+   "value": "TPS629210DRLR",
+   "mfr": "Texas Instruments",
+   "mpn": "TPS629210DRLR",
+   "fp": "SOT-583-8",
+   "mount": "SMD",
+   "ds": "https://www.ti.com/lit/ds/symlink/tps629210.pdf",
+   "why": "3-17 V giris (mutlak 18 V), 1 A, %100 gorev; VSET acik = 3.3 V",
+   "vendor": "EKOM (e-komponent.com)",
+   "sku": "T61645",
+   "url": "https://www.e-komponent.com/tps629210drlr-texas-instruments-buck-switching-regulator-ic"
+  },
+  {
+   "refs": [
+    "L1"
+   ],
+   "value": "2.2uH 2.8A",
+   "mfr": "Murata",
+   "mpn": "DFE252012PD-2R2M=P2",
+   "fp": "L_Murata_DFE252012P",
+   "mount": "SMD",
+   "ds": "https://pim.murata.com/asset/pim4/inductor/J(E)TE243A-9102_PDF_INDUCTOR",
+   "why": "2.2 uH, Isat 2.8 A (maks deger) > U2 akim siniri 2.1 A; DCR 84 mohm maks",
+   "vendor": "EKOM (e-komponent.com)",
+   "sku": "T61641",
+   "url": "https://www.e-komponent.com/dfe252012pd-2r2mp2-murata-electronics-wirewound-inductor"
+  },
+  {
+   "refs": [
+    "J3"
+   ],
+   "value": "USB-C 2.0",
+   "mfr": "GCT",
+   "mpn": "USB4105-GF-A-060",
+   "fp": "USB_C_Receptacle_GCT_USB4105-xx-A_16P_TopMnt_Horizontal",
+   "mount": "SMD",
+   "ds": "https://gct.co/files/drawings/usb4105.pdf",
+   "why": "Tek USB-C; 0.60 mm ayak 1.0 mm PCB altindan cikmaz",
+   "vendor": "EKOM (e-komponent.com)",
+   "sku": "T31119",
+   "url": "https://www.e-komponent.com/usb4105-gf-a-060-gct-usb-type-c-konnektor"
+  },
+  {
+   "refs": [
+    "D5"
+   ],
+   "value": "TSD05",
+   "mfr": "Texas Instruments",
+   "mpn": "TSD05DYFR",
+   "fp": "D_SOD-323_TI_DYF",
+   "mount": "SMD",
+   "ds": "https://www.ti.com/lit/ds/symlink/tsd05.pdf",
+   "why": "VBUS TVS: VRWM 5.5 V, VBR min 6 V, 11.5 V @24 A",
+   "vendor": "EKOM (e-komponent.com)",
+   "sku": "T46088",
+   "url": "https://www.e-komponent.com/ipp-tvs-diode-tsd05dyfr"
+  },
+  {
+   "refs": [
+    "Q1",
+    "Q2"
+   ],
+   "value": "AO3401A",
+   "mfr": "Alpha & Omega Semiconductor",
+   "mpn": "AO3401A",
+   "fp": "SOT-23",
+   "mount": "SMD",
+   "ds": "https://www.aosmd.com/sites/default/files/res/datasheets/AO3401A.pdf",
+   "why": "Q1: ters pil korumasi; Q2: USB/5V yokken pili VSYS hattina baglar",
+   "vendor": "EKOM (e-komponent.com)",
+   "sku": "T1944",
+   "url": "https://www.e-komponent.com/ao3401a-alpha-omega-semiconductor-transistor-fet-mosfet-tekli"
+  },
+  {
+   "refs": [
+    "C1"
+   ],
+   "value": "10uF 25V",
+   "mfr": "Samsung",
+   "mpn": "CL21A106KAYNNNE",
+   "fp": "C_0805_2012Metric",
+   "mount": "SMD",
+   "ds": "https://product.samsungsem.com/mlcc/CL21A106KAYNNN.do",
+   "why": "U2 girisi (VSYS)",
+   "vendor": "Ozdisan",
+   "sku": "453566",
+   "url": "https://www.ozdisan.com/p/smt-smd-ve-mlcc-kapasitorler-184/samsung-cl21a106kaynnne-453566"
+  },
+  {
+   "refs": [
+    "C2",
+    "C3"
+   ],
+   "value": "22uF",
+   "mfr": "Samsung",
+   "mpn": "CL21A226MQQNNNE",
+   "fp": "C_0805_2012Metric",
+   "mount": "SMD",
+   "ds": "https://product.samsungsem.com/mlcc/CL21A226MQQNNN.do",
+   "why": "U2 cikis / 3V3 bulk",
+   "vendor": "Ozdisan",
+   "sku": "399392",
+   "url": "https://www.ozdisan.com/p/smt-smd-ve-mlcc-kapasitorler-184/samsung-cl21a226mqqnnne-399392"
+  },
+  {
+   "refs": [
+    "C4",
+    "C8",
+    "C9"
+   ],
+   "value": "10uF 10V",
+   "mfr": "Samsung",
+   "mpn": "CL05A106MP5NUNC",
+   "fp": "C_0402_1005Metric",
+   "mount": "SMD",
+   "ds": "https://www.ozdisan.com/p/smt-smd-ve-mlcc-kapasitorler-184/samsung-cl05a106mp5nunc-457532",
+   "why": "C4: modul 3V3 padi; C8: U3 VCC; C9: VBAT",
+   "vendor": "Ozdisan",
+   "sku": "457532",
+   "url": "https://www.ozdisan.com/p/smt-smd-ve-mlcc-kapasitorler-184/samsung-cl05a106mp5nunc-457532"
+  },
+  {
+   "refs": [
+    "D6"
+   ],
+   "value": "CHG sari",
+   "mfr": "Lite-On",
+   "mpn": "LTST-C190KSKT",
+   "fp": "LED_0603_1608Metric",
+   "mount": "SMD",
+   "ds": "https://www.e-komponent.com/ltst-c190kskt-lite-on-led-gosterge-ayrik",
+   "why": "Sarj gostergesi",
+   "vendor": "EKOM (e-komponent.com)",
+   "sku": "T23093",
+   "url": "https://www.e-komponent.com/ltst-c190kskt-lite-on-led-gosterge-ayrik"
+  },
+  {
+   "refs": [
+    "U3"
+   ],
+   "value": "TP4056-42-ESOP8",
+   "mfr": "Top Power",
+   "mpn": "TP4056-42-ESOP8",
+   "fp": "SOIC-8-1EP_3.9x4.9mm_P1.27mm_EP2.41x3.3mm",
+   "mount": "SMD",
+   "ds": "https://dlnmh9ip6v2uc.cloudfront.net/datasheets/Prototyping/TP4056.pdf",
+   "why": "SOP-8 Li-Po sarj: 4.2 V, 1200/R12 = 308 mA",
+   "vendor": "Ozdisan",
+   "sku": "1086530",
+   "url": "https://www.ozdisan.com/p/batarya-yonetimi-entegreleri-272/top-power-tp4056-42-esop8-1086530"
+  },
+  {
+   "refs": [
+    "D8"
+   ],
+   "value": "RGB 5050 (WS2812B)",
+   "mfr": "Inolux",
+   "mpn": "IN-PI55TATPRPGPB",
+   "fp": "LED_WS2812B_PLCC4_5.0x5.0mm_P3.2mm",
+   "mount": "SMD",
+   "ds": "https://www.inolux-corp.com/datasheet/SMDLED/Addressable%20LED/IN-PI55TAT(X)R(X)G(X)B_v1.1.pdf",
+   "why": "WS2812B ile ayni bacak ve protokol; GPIO21",
+   "vendor": "EKOM (e-komponent.com)",
+   "sku": "T24699",
+   "url": "https://www.e-komponent.com/in-pi55tatprpgpb-inolux-adreslenebilir-led"
+  },
+  {
+   "refs": [
+    "J4"
+   ],
+   "value": "Li-Po 1S XH2.54",
+   "mfr": "KLS",
+   "mpn": "L-KLS1-2.50-02-RM-R",
+   "fp": "XH2.54_SMD_1x02_Horizontal",
+   "mount": "SMD",
+   "ds": "https://www.lcsc.com/datasheet/C7429671.pdf",
+   "why": "2 pin, 90 derece SMD, XH tipi (gercek adim 2.50 mm), arka yuz",
+   "vendor": "Ozdisan",
+   "sku": "619213",
+   "url": "https://www.ozdisan.com/p/pcb-konnektorler-310/kls-electronic-l-kls1-2-50-02-rm-r-619213"
+  },
+  {
+   "refs": [
+    "R1",
+    "R2"
+   ],
+   "value": "5.1k 1%",
+   "mfr": "Yageo",
+   "mpn": "RC0402FR-075K1L",
+   "fp": "R_0402_1005Metric",
+   "mount": "SMD",
+   "ds": "https://www.e-komponent.com/51-kohms-1-0063w-1-16w-chip-resistor-moisture-resistant-thick-film",
+   "why": "CC1/CC2 Rd",
+   "vendor": "EKOM (e-komponent.com)",
+   "sku": "T17448",
+   "url": "https://www.e-komponent.com/51-kohms-1-0063w-1-16w-chip-resistor-moisture-resistant-thick-film"
+  },
+  {
+   "refs": [
+    "R3",
+    "R4"
+   ],
+   "value": "22R 1%",
+   "mfr": "Yageo",
+   "mpn": "RC0402FR-0722RL",
+   "fp": "R_0402_1005Metric",
+   "mount": "SMD",
+   "ds": "https://www.e-komponent.com/22-ohms-1-0063w-1-16w-chip-resistor-moisture-resistant-thick-film",
+   "why": "USB seri direnc",
+   "vendor": "EKOM (e-komponent.com)",
+   "sku": "T17445",
+   "url": "https://www.e-komponent.com/22-ohms-1-0063w-1-16w-chip-resistor-moisture-resistant-thick-film"
+  },
+  {
+   "refs": [
+    "R5",
+    "R6",
+    "R11"
+   ],
+   "value": "10k 1%",
+   "mfr": "Yageo",
+   "mpn": "RC0402FR-0710KL",
+   "fp": "R_0402_1005Metric",
+   "mount": "SMD",
+   "ds": "https://www.e-komponent.com/chip-resistor-moisture-resistant-thick-film-rc0402fr-0710kl",
+   "why": "EN ve GPIO0 cekme; R11: Q2 gecidini asagi ceker",
+   "vendor": "EKOM (e-komponent.com)",
+   "sku": "T12915",
+   "url": "https://www.e-komponent.com/chip-resistor-moisture-resistant-thick-film-rc0402fr-0710kl"
+  },
+  {
+   "refs": [
+    "R7",
+    "R8",
+    "R13",
+    "R14"
+   ],
+   "value": "1k 1%",
+   "mfr": "Yageo",
+   "mpn": "RC0402FR-071KL",
+   "fp": "R_0402_1005Metric",
+   "mount": "SMD",
+   "ds": "https://www.e-komponent.com/chip-resistor-0402-moisture-resistant-thick-film",
+   "why": "LED akimi; R13: RGB veri hatti seri direnci",
+   "vendor": "EKOM (e-komponent.com)",
+   "sku": "T12671",
+   "url": "https://www.e-komponent.com/chip-resistor-0402-moisture-resistant-thick-film"
+  },
+  {
+   "refs": [
+    "R9"
+   ],
+   "value": "2.2k 1%",
+   "mfr": "Yageo",
+   "mpn": "RC0402FR-072K2L",
+   "fp": "R_0402_1005Metric",
+   "mount": "SMD",
+   "ds": "https://www.e-komponent.com/1-16w-chip-resistor-0402-1005-metric-moisture-resistant-thick-film-12917",
+   "why": "VBUS bosaltma: D4 kacagi",
+   "vendor": "EKOM (e-komponent.com)",
+   "sku": "T12917",
+   "url": "https://www.e-komponent.com/1-16w-chip-resistor-0402-1005-metric-moisture-resistant-thick-film-12917"
+  },
+  {
+   "refs": [
+    "R10"
+   ],
+   "value": "100k 1%",
+   "mfr": "Yageo",
+   "mpn": "RC0402FR-07100KL",
+   "fp": "R_0402_1005Metric",
+   "mount": "SMD",
+   "ds": "https://www.e-komponent.com/1-16w-chip-resistor-0402-1005-metric-moisture-resistant-thick-film-12914",
+   "why": "U2 MODE: 1 MHz, otomatik PFM/PWM",
+   "vendor": "EKOM (e-komponent.com)",
+   "sku": "T12914",
+   "url": "https://www.e-komponent.com/1-16w-chip-resistor-0402-1005-metric-moisture-resistant-thick-film-12914"
+  },
+  {
+   "refs": [
+    "R12"
+   ],
+   "value": "3.9k 1%",
+   "mfr": "Yageo",
+   "mpn": "RC0402FR-073K9L",
+   "fp": "R_0402_1005Metric",
+   "mount": "SMD",
+   "ds": "https://www.e-komponent.com/39-kohms-chip-resistor-rc0402fr-073k9l",
+   "why": "U3 sarj akimi 308 mA",
+   "vendor": "EKOM (e-komponent.com)",
+   "sku": "T32998",
+   "url": "https://www.e-komponent.com/39-kohms-chip-resistor-rc0402fr-073k9l"
+  },
+  {
+   "refs": [
+    "C6",
+    "C7",
+    "C11"
+   ],
+   "value": "100nF 50V",
+   "mfr": "Samsung",
+   "mpn": "CL05B104KB54PNC",
+   "fp": "C_0402_1005Metric",
+   "mount": "SMD",
+   "ds": "https://www.e-komponent.com/ceramic-capacitors-14375",
+   "why": "C6: VBUS; C7: U2 VIN; C11: RGB",
+   "vendor": "EKOM (e-komponent.com)",
+   "sku": "T14375",
+   "url": "https://www.e-komponent.com/ceramic-capacitors-14375"
+  },
+  {
+   "refs": [
+    "C5",
+    "C10"
+   ],
+   "value": "1uF 25V",
+   "mfr": "Murata",
+   "mpn": "GRM155R61E105KA12D",
+   "fp": "C_0402_1005Metric",
+   "mount": "SMD",
+   "ds": "https://www.e-komponent.com/ceramic-capacitors-16800",
+   "why": "C5: EN gecikmesi 10k x 1uF; C10: SYS_5V",
+   "vendor": "EKOM (e-komponent.com)",
+   "sku": "T16800",
+   "url": "https://www.e-komponent.com/ceramic-capacitors-16800"
+  }
+ ]
+}

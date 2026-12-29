@@ -1,0 +1,10 @@
+(version 1)
+# GCT USB4105 cizimi (rev B4): A1/B12 ve A12/B1 padleri ile 0.65 mm konum deligi arasi, ureticinin kendi
+# land pattern'inde 0.194 mm. Yalniz J3'un kendi ic geometrisi icin 0.19 mm; diger her yerde 0.20 mm gecerli.
+(rule "J3_uretici_land_pattern"
+  (condition "A.memberOfFootprint('J3') && B.memberOfFootprint('J3')")
+  (constraint hole_clearance (min 0.19mm)))
+# 90 ohm USB cifti yan GND 0.20 mm ile hesaplandi; genel GND dolgu boslugu 0.15 mm.
+(rule "USB_GND_0.20"
+  (condition "A.NetClass == 'USB' && B.Type == 'Zone' && B.NetName == 'GND'")
+  (constraint clearance (min 0.2mm)))

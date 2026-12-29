@@ -1,0 +1,38 @@
+{
+ "F": {
+  "cakisma": 0,
+  "bosluk_ihlali": 0,
+  "pad_ihlali": 0,
+  "en_yakin_mm": 0.22,
+  "en_yakin": [
+   "kart:cizgi",
+   "+3V3@-7.60,27.62"
+  ],
+  "yazi": 42,
+  "ince_cizgi": 0,
+  "etiket": "36/36",
+  "gerber_cakisma": 0,
+  "gerber_bosluk_ihlali": 0,
+  "gerber_maske_ihlali": 0,
+  "gerber_en_yakin_mm": 0.22,
+  "gerber_gecis": 144
+ },
+ "B": {
+  "cakisma": 0,
+  "bosluk_ihlali": 0,
+  "pad_ihlali": 0,
+  "en_yakin_mm": 0.244,
+  "en_yakin": [
+   "rev1.2",
+   "GND@2.50,17.50"
+  ],
+  "yazi": 44,
+  "ince_cizgi": 0,
+  "etiket": "36/36",
+  "gerber_cakisma": 0,
+  "gerber_bosluk_ihlali": 0,
+  "gerber_maske_ihlali": 0,
+  "gerber_en_yakin_mm": 0.256,
+  "gerber_gecis": 144
+ }
+}

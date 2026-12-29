@@ -1,0 +1,32 @@
+# python.exe -X utf8 check_gerber.py
+# 2026-12-29T14:28:49 cikis 0
+GECTI  kart dis olcusu 28.540 x 50.800 mm
+GECTI  dis hat tek ve kapali
+GECTI  PTH 220 (yuva 4), NPTH 2
+GECTI  kenar ekseninde kaplamali yarim delik 36 adet, cap [0.6]
+GECTI  header tam deligi 36
+GECTI  her yarim delik kendi tam deligiyle ayni Y ekseninde
+GECTI  yarim delikler arasi kenar-kenar >= 0.60 mm
+GECTI  yarim delik kenari - kart kosesi 1.28 mm (>= 1.0)
+GECTI  yarim delik pad bakiri - kart kosesi 1.03 mm (>= 1.0)
+GECTI  tam delik - yarim delik duvar araligi >= 0.50 mm
+GECTI  en kucuk delik 0.3 mm
+GECTI  F_Cu: 63 net, en kucuk net araligi 0.150 mm (/USB_CONN_N / /USB_CONN_P)
+GECTI  F_Cu: bakir-kenar 0.305 mm
+GECTI  F_Cu: halka < 0.095 mm olan PTH sayisi 0
+GECTI  F_Cu: NPTH-bakir en az 0.195 mm
+GECTI  In1_Cu: 41 net, en kucuk net araligi 0.200 mm (+3V3 / GND)
+GECTI  In1_Cu: bakir-kenar 0.305 mm
+GECTI  In1_Cu: NPTH-bakir en az 0.200 mm
+GECTI  In1 GND alan orani 0.83
+GECTI  USB cifti altinda In1 GND bosluksuz (acikta 0.000 mm2)
+GECTI  In2_Cu: 41 net, en kucuk net araligi 0.155 mm (GND / /GPIO21)
+GECTI  In2_Cu: bakir-kenar 0.305 mm
+GECTI  In2_Cu: NPTH-bakir en az 0.200 mm
+GECTI  B_Cu: 42 net, en kucuk net araligi 0.150 mm (+3V3 / N/C)
+GECTI  B_Cu: bakir-kenar 0.305 mm
+GECTI  B_Cu: halka < 0.095 mm olan PTH sayisi 0
+GECTI  B_Cu: NPTH-bakir en az 0.200 mm
+GECTI  B.Paste yalniz J4: 4 aciklik
+BILGI  F.Mask en ince kopru 0.195 mm; pasta aciklik sayisi 175
+SONUC GECTI

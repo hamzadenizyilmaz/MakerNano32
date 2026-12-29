@@ -1,0 +1,26 @@
+{
+ "genislik": 26.0,
+ "uzunluk": 48.0,
+ "kalinlik": 1.0,
+ "alan": 1247.8,
+ "courtyard_alani": 871.5,
+ "kullanilmayan": 376.3,
+ "kullanilmayan_yuzde": 30.2,
+ "header_sira_araligi": 22.86,
+ "usb_merkez_kacikligi": 0.0,
+ "komponent": 30,
+ "smd": 28,
+ "pasif": 19,
+ "via": 90,
+ "via_gnd": 41,
+ "iz_mm": 804.8,
+ "usb_iz": {
+  "/USB_CONN_N": 27.15,
+  "/USB_CONN_P": 27.44,
+  "/USB_VBUS": 10.47,
+  "/USB_D_P": 4.56,
+  "/USB_D_N": 6.74
+ },
+ "serigrafi_yazi": 45,
+ "serigrafi_on": 4
+}

@@ -1,0 +1,4 @@
+(sym_lib_table
+  (version 7)
+  (lib (name "MakerNano32_Carrier")(type "KiCad")(uri "${KIPRJMOD}/../Symbol/MakerNano32_Carrier.kicad_sym")(options "")(descr ""))
+)

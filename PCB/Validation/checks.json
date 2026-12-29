@@ -1,0 +1,343 @@
+{
+ "proje": "MakerNano32",
+ "revizyon": "rev1.2",
+ "kicad": "10.0.8",
+ "zaman": "2026-12-29T14:31:25+03:00",
+ "pcb_sha256": "1de835111a42d9b01481dcc378984d6c96a162dea476aa2aa9e02532d7f5a80f",
+ "ozet": "45/46 GECTI",
+ "fiziksel_test": "YAPILMADI",
+ "kontroller": [
+  {
+   "madde": "ERC ihlali / yok sayilan kural",
+   "beklenen": "0 / 0",
+   "elde": "0 / 0",
+   "durum": "GECTI",
+   "kanit": "ERC/erc.json"
+  },
+  {
+   "madde": "DRC ihlali (hata+uyari)",
+   "beklenen": 0,
+   "elde": 0,
+   "durum": "GECTI",
+   "kanit": "DRC/drc.json"
+  },
+  {
+   "madde": "Baglanmamis",
+   "beklenen": 0,
+   "elde": 0,
+   "durum": "GECTI",
+   "kanit": "DRC/drc.json"
+  },
+  {
+   "madde": "Sema-PCB farki",
+   "beklenen": 0,
+   "elde": 0,
+   "durum": "GECTI",
+   "kanit": "DRC/drc.json"
+  },
+  {
+   "madde": "Yok sayilan DRC kurali",
+   "beklenen": 0,
+   "elde": 0,
+   "durum": "GECTI",
+   "kanit": "DRC/drc.json"
+  },
+  {
+   "madde": "Netlist = bagimsiz datasheet tablosu",
+   "beklenen": "fark yok",
+   "elde": "temas 36 farkli GPIO 31 NETLIST DOGRU",
+   "durum": "GECTI",
+   "kanit": "Electrical/netlist.txt"
+  },
+  {
+   "madde": "Bakir: farkli_netler_arasi_temas",
+   "beklenen": 0,
+   "elde": 0,
+   "durum": "GECTI",
+   "kanit": "Electrical/audit.json"
+  },
+  {
+   "madde": "Bakir: fiziksel_kopuk_net",
+   "beklenen": 0,
+   "elde": 0,
+   "durum": "GECTI",
+   "kanit": "Electrical/audit.json"
+  },
+  {
+   "madde": "Bakir: padsiz_dolgu_adasi",
+   "beklenen": 0,
+   "elde": 0,
+   "durum": "GECTI",
+   "kanit": "Electrical/audit.json"
+  },
+  {
+   "madde": "Bakir: GND_pad_bagli",
+   "beklenen": "70/70",
+   "elde": "70/70",
+   "durum": "GECTI",
+   "kanit": "Electrical/audit.json"
+  },
+  {
+   "madde": "Bakir: tam_yarim_WROOM_eslesme",
+   "beklenen": "36/36",
+   "elde": "36/36",
+   "durum": "GECTI",
+   "kanit": "Electrical/audit.json"
+  },
+  {
+   "madde": "Bakir: farkli_GPIO",
+   "beklenen": 31,
+   "elde": 31,
+   "durum": "GECTI",
+   "kanit": "Electrical/audit.json"
+  },
+  {
+   "madde": "Bakir: USB_D-_pad13",
+   "beklenen": true,
+   "elde": true,
+   "durum": "GECTI",
+   "kanit": "Electrical/audit.json"
+  },
+  {
+   "madde": "Bakir: USB_D+_pad14",
+   "beklenen": true,
+   "elde": true,
+   "durum": "GECTI",
+   "kanit": "Electrical/audit.json"
+  },
+  {
+   "madde": "Bakir: net_adi_sozlesmesi",
+   "beklenen": 0,
+   "elde": 0,
+   "durum": "GECTI",
+   "kanit": "Electrical/audit.json"
+  },
+  {
+   "madde": "Bakir: U1_pad21_22_bilincli_NC",
+   "beklenen": 0,
+   "elde": 0,
+   "durum": "GECTI",
+   "kanit": "Electrical/audit.json"
+  },
+  {
+   "madde": "Bakir: U1_pad_1_41_tam",
+   "beklenen": true,
+   "elde": true,
+   "durum": "GECTI",
+   "kanit": "Electrical/audit.json"
+  },
+  {
+   "madde": "Bakir: CC1_CC2_ayri",
+   "beklenen": true,
+   "elde": true,
+   "durum": "GECTI",
+   "kanit": "Electrical/audit.json"
+  },
+  {
+   "madde": "Bakir: baslikta_farkli_bakir_agi",
+   "beklenen": 35,
+   "elde": 35,
+   "durum": "GECTI",
+   "kanit": "Electrical/audit.json"
+  },
+  {
+   "madde": "Bakir: pil_yolu_J4_Q1_Q2_U3",
+   "beklenen": true,
+   "elde": true,
+   "durum": "GECTI",
+   "kanit": "Electrical/audit.json"
+  },
+  {
+   "madde": "Bakir: guc_yolu_D7_Q2_U2_RGB",
+   "beklenen": true,
+   "elde": true,
+   "durum": "GECTI",
+   "kanit": "Electrical/audit.json"
+  },
+  {
+   "madde": "Bakir: RGB_GPIO21",
+   "beklenen": true,
+   "elde": true,
+   "durum": "GECTI",
+   "kanit": "Electrical/audit.json"
+  },
+  {
+   "madde": "Bakir: pil_kutup_yazisi",
+   "beklenen": [
+    true,
+    true
+   ],
+   "elde": [
+    true,
+    true
+   ],
+   "durum": "GECTI",
+   "kanit": "Electrical/audit.json"
+  },
+  {
+   "madde": "Bakir: bakirsiz_en_buyuk_alan_mm2_F.Cu",
+   "beklenen": "<=1.5",
+   "elde": 0.29,
+   "durum": "GECTI",
+   "kanit": "Electrical/audit.json"
+  },
+  {
+   "madde": "Bakir: bakirsiz_en_buyuk_alan_mm2_B.Cu",
+   "beklenen": "<=1.5",
+   "elde": 0.11,
+   "durum": "GECTI",
+   "kanit": "Electrical/audit.json"
+  },
+  {
+   "madde": "Bakir: gerekcesiz_sinyal_gecisi",
+   "beklenen": 0,
+   "elde": 0,
+   "durum": "GECTI",
+   "kanit": "Electrical/audit.json"
+  },
+  {
+   "madde": "Bakir: USB_hat_gecisi",
+   "beklenen": 0,
+   "elde": 0,
+   "durum": "GECTI",
+   "kanit": "Electrical/audit.json"
+  },
+  {
+   "madde": "Bakir: acik_iz_ucu",
+   "beklenen": 0,
+   "elde": 0,
+   "durum": "GECTI",
+   "kanit": "Electrical/audit.json"
+  },
+  {
+   "madde": "Bakir: USB_altinda_GND_boslugu_mm2",
+   "beklenen": "<=0.05",
+   "elde": 0.0,
+   "durum": "GECTI",
+   "kanit": "Electrical/audit.json"
+  },
+  {
+   "madde": "Bakir: USB_katmani",
+   "beklenen": [
+    "F.Cu"
+   ],
+   "elde": [
+    "F.Cu"
+   ],
+   "durum": "GECTI",
+   "kanit": "Electrical/audit.json"
+  },
+  {
+   "madde": "Serigrafi denetleyicisi oz sinavi",
+   "beklenen": "11 GECTI",
+   "elde": "11 GECTI",
+   "durum": "GECTI",
+   "kanit": "-"
+  },
+  {
+   "madde": "F: yazi-gecis cakismasi (kaynak+Gerber)",
+   "beklenen": 0,
+   "elde": 0,
+   "durum": "GECTI",
+   "kanit": "Mechanical/SILKSCREEN_VIAS.csv"
+  },
+  {
+   "madde": "F: 0.12 mm altinda yazi cizgisi",
+   "beklenen": 0,
+   "elde": 0,
+   "durum": "GECTI",
+   "kanit": "Mechanical/SILKSCREEN_VIAS.csv"
+  },
+  {
+   "madde": "F: 0.20 mm gecis / 0.15 mm pad boslugu ihlali",
+   "beklenen": 0,
+   "elde": 0,
+   "durum": "GECTI",
+   "kanit": "Mechanical/SILKSCREEN_VIAS.csv"
+  },
+  {
+   "madde": "F: pin etiketi kurali",
+   "beklenen": "36/36",
+   "elde": "36/36",
+   "durum": "GECTI",
+   "kanit": "Mechanical/SILKSCREEN_VIAS.csv"
+  },
+  {
+   "madde": "B: yazi-gecis cakismasi (kaynak+Gerber)",
+   "beklenen": 0,
+   "elde": 0,
+   "durum": "GECTI",
+   "kanit": "Mechanical/SILKSCREEN_VIAS.csv"
+  },
+  {
+   "madde": "B: 0.12 mm altinda yazi cizgisi",
+   "beklenen": 0,
+   "elde": 0,
+   "durum": "GECTI",
+   "kanit": "Mechanical/SILKSCREEN_VIAS.csv"
+  },
+  {
+   "madde": "B: 0.20 mm gecis / 0.15 mm pad boslugu ihlali",
+   "beklenen": 0,
+   "elde": 0,
+   "durum": "GECTI",
+   "kanit": "Mechanical/SILKSCREEN_VIAS.csv"
+  },
+  {
+   "madde": "B: pin etiketi kurali",
+   "beklenen": "36/36",
+   "elde": "36/36",
+   "durum": "GECTI",
+   "kanit": "Mechanical/SILKSCREEN_VIAS.csv"
+  },
+  {
+   "madde": "Bagimsiz Gerber/delik denetimi",
+   "beklenen": "SONUC GECTI",
+   "elde": "SONUC GECTI",
+   "durum": "GECTI",
+   "kanit": "Mechanical/gerber_audit.txt"
+  },
+  {
+   "madde": "Footprint - uretici olculeri",
+   "beklenen": "0 fark",
+   "elde": "81 olcu, 0 fark",
+   "durum": "GECTI",
+   "kanit": "Mechanical/FOOTPRINT_CHECK.csv"
+  },
+  {
+   "madde": "Yazilim pin seti = 31 GPIO",
+   "beklenen": "AYNI",
+   "elde": "firmware pin seti 31 site 31 AYNI",
+   "durum": "GECTI",
+   "kanit": "-"
+  },
+  {
+   "madde": "BOM = CPL, stok yeterli",
+   "beklenen": "fark yok",
+   "elde": "CPL 44 BOM SMD 44 fark set()",
+   "durum": "KALDI",
+   "kanit": "Manufacturing/BOM"
+  },
+  {
+   "madde": "Tasiyici footprint uyumu",
+   "beklenen": "36/36",
+   "elde": "36/36",
+   "durum": "GECTI",
+   "kanit": "Mechanical/CARRIER_PIN_MATCH_36.csv"
+  },
+  {
+   "madde": "Bilerek bozulan kopyalar yakalandi",
+   "beklenen": "9/9",
+   "elde": "9/9",
+   "durum": "GECTI",
+   "kanit": "Electrical/negative_tests.txt"
+  },
+  {
+   "madde": "Kontroller PCB dosyasini degistirmedi",
+   "beklenen": "ayni SHA-256",
+   "elde": "1de835111a42",
+   "durum": "GECTI",
+   "kanit": "-"
+  }
+ ]
+}

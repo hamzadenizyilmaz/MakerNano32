@@ -1,0 +1,4 @@
+(fp_lib_table
+  (version 7)
+  (lib (name "MakerNano32")(type "KiCad")(uri "${KIPRJMOD}/Libraries/Footprints/MakerNano32.pretty")(options "")(descr "MakerNano32 yerel footprintler"))
+)

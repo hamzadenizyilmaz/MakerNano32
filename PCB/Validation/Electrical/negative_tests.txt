@@ -1,0 +1,11 @@
+# python.exe -X utf8 test_negative.py MakerNano32.kicad_pcb n
+# 2026-12-29T14:31:24 cikis 0
+GECTI pil kutup yazisi ters -> KALDI pil_kutup_yazisi [False, False] 
+GECTI D+/D- net adi ters -> KALDI net_adi_sozlesmesi 4 ['U1.13=/USB_D_P', 'U1.14=/USB_D_N', 'R3.2=/USB_D_P', 'R4.2=/USB_D_N']
+GECTI U1 pad 13/14 ters -> KALDI USB_D-_pad13 False  | KALDI USB_D+_pad14 False  | KALDI net_adi_sozlesmesi 2 ['U1.13=/USB_D_P', 'U1.14=/USB_D_N']
+GECTI iki header pini yer degistirmis -> KALDI farkli_netler_arasi_temas 12 [('F.Cu', '/GPIO6', '/GPIO5'), ('F.Cu', '/GPIO6', '/GPIO5'), ('F.Cu', '/GPIO6', '/GPIO5'), ('F.Cu', '/GPIO5', '/GPIO6'), ('F.Cu', '/GPI
+GECTI kopmus yarim delik -> KALDI fiziksel_kopuk_net 1 {'/GPIO41': 2} | KALDI tam_yarim_WROOM_eslesme 35/36 ['J2.8'] | KALDI baslikta_farkli_bakir_agi 36 
+GECTI pad 41 adasi izole -> KALDI fiziksel_kopuk_net 1 {'GND': 2} | KALDI GND_pad_bagli 67/68  | KALDI tam_yarim_WROOM_eslesme 34/36 ['J2.2', 'J1.18']
+GECTI yanlis GPIO etiketi ->   "etiket": "36/36" |   "etiket": "35/36" | SILK_VIA_OVERLAP_B = 0
+GECTI GND baglantisi silinmis -> KALDI fiziksel_kopuk_net 1 {'GND': 3} | KALDI GND_pad_bagli 68/70  | KALDI tam_yarim_WROOM_eslesme 35/36 ['J1.18']
+GECTI yazi ustu gecis ->   "etiket": "36/36" |   "etiket": "36/36" | SILK_VIA_OVERLAP_B = 1

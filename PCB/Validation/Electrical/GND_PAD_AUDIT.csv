@@ -1,0 +1,71 @@
+﻿Ref;Pad;Alt pad;X mm;Y mm;Katman;Temas turu;Bolge baglantisi;Bagli bilesen;L2 GND gecisine merkez uzakligi mm;Kritik baglanti kesiti mm;Sonuc
+R2;2;1;2.6;40.71;F.Cu;SMD;Solid/Full;ana GND;0.65;2.12;GECTI
+R12;2;1;5.45;46.79;F.Cu;SMD;Solid/Full;ana GND;1.81;2.12;GECTI
+D5;2;1;-7.6;44.25;F.Cu;SMD;Solid/Full;ana GND;0.75;2.79;GECTI
+C8;2;1;5.45;48.92;F.Cu;SMD;Solid/Full;ana GND;1.34;2.11;GECTI
+Q1;1;1;4.8375;32.15;F.Cu;SMD;Solid/Full;ana GND;0.6;3.88;GECTI
+C11;2;1;-8.12;33.9;F.Cu;SMD;Solid/Full;ana GND;0.65;2.11;GECTI
+J1;18;1;-14.27;44.78;tum katmanlar;yarim delik;iz;ana GND;1.57;1.44;GECTI
+J1;18;2;-12.7;44.78;tum katmanlar;PTH;dolgu+iz;ana GND;0;1.22;GECTI
+D2;1;1;5.9;35.9625;F.Cu;SMD;Solid/Full;ana GND;3.38;3.27;GECTI
+C10;2;1;-11.35;47.68;F.Cu;SMD;Solid/Full;ana GND;1.26;2.11;GECTI
+R10;2;1;-2.79;28.5;F.Cu;SMD;Solid/Full;ana GND;3.4;2.06;GECTI
+R1;2;1;-2.6;40.71;F.Cu;SMD;Solid/Full;ana GND;0.71;2.12;GECTI
+SW2;1;1;8.0;23.5;F.Cu;SMD;Solid/Full;ana GND;1.8;5.19;GECTI
+C2;2;1;-7.9;24.35;F.Cu;SMD;Solid/Full;ana GND;2.93;4.46;GECTI
+U3;1;1;7.175;46.245;F.Cu;SMD;Solid/Full;ana GND;2.52;4.84;GECTI
+U3;3;1;7.175;48.785;F.Cu;SMD;Solid/Full;ana GND;1.98;4.84;GECTI
+U3;9;1;9.05;48.15;tum katmanlar;PTH;Solid/Full;ana GND;0;1.56;GECTI
+U3;9;2;9.65;46.7;tum katmanlar;PTH;Solid/Full;ana GND;0;1.56;GECTI
+U3;9;3;9.65;48.15;tum katmanlar;PTH;Solid/Full;ana GND;0;1.56;GECTI
+U3;9;4;9.65;48.15;F.Cu;SMD;Solid/Full;ana GND;0.0;10.13;GECTI
+U3;9;5;9.65;49.6;tum katmanlar;PTH;Solid/Full;ana GND;0;1.4;GECTI
+U3;9;6;10.25;48.15;tum katmanlar;PTH;Solid/Full;ana GND;0;1.56;GECTI
+D1;2;1;0.0;40.4375;F.Cu;SMD;Solid/Full;ana GND;1.16;3.59;GECTI
+C4;2;1;-11.13;2.87;F.Cu;SMD;Solid/Full;ana GND;0.62;2.11;GECTI
+SW1;1;1;3.7;23.5;F.Cu;SMD;Solid/Full;ana GND;1.6;5.19;GECTI
+C1;2;1;-1.35;31.85;F.Cu;SMD;Solid/Full;ana GND;1.07;4.46;GECTI
+U1;1;1;-8.75;1.24;F.Cu;SMD;Solid/Full;ana GND;1.3;4.79;GECTI
+U1;40;1;8.75;1.24;F.Cu;SMD;Solid/Full;ana GND;1.3;4.79;GECTI
+U1;41;1;-2.9;7.56;F.Cu;SMD;Solid/Full;ana GND;0.7;3.59;GECTI
+U1;41;2;-2.9;8.26;tum katmanlar;PTH;Solid/Full;ana GND;0;1.88;GECTI
+U1;41;3;-2.9;8.96;F.Cu;SMD;Solid/Full;ana GND;0.7;3.59;GECTI
+U1;41;4;-2.9;9.66;tum katmanlar;PTH;Solid/Full;ana GND;0;1.88;GECTI
+U1;41;5;-2.9;10.36;F.Cu;SMD;Solid/Full;ana GND;0.7;3.59;GECTI
+U1;41;6;-2.2;7.56;tum katmanlar;PTH;Solid/Full;ana GND;0;1.88;GECTI
+U1;41;7;-2.2;8.96;tum katmanlar;PTH;Solid/Full;ana GND;0;1.88;GECTI
+U1;41;8;-2.2;10.36;tum katmanlar;PTH;Solid/Full;ana GND;0;1.88;GECTI
+U1;41;9;-1.5;7.56;F.Cu;SMD;Solid/Full;ana GND;0.7;3.59;GECTI
+U1;41;10;-1.5;8.26;tum katmanlar;PTH;Solid/Full;ana GND;0;1.88;GECTI
+U1;41;11;-1.5;8.96;F.Cu;SMD;Solid/Full;ana GND;0.7;3.59;GECTI
+U1;41;12;-1.5;9.66;tum katmanlar;PTH;Solid/Full;ana GND;0;1.88;GECTI
+U1;41;13;-1.5;10.36;F.Cu;SMD;Solid/Full;ana GND;0.7;3.59;GECTI
+U1;41;14;-0.8;7.56;tum katmanlar;PTH;Solid/Full;ana GND;0;1.88;GECTI
+U1;41;15;-0.8;8.96;tum katmanlar;PTH;Solid/Full;ana GND;0;1.88;GECTI
+U1;41;16;-0.8;10.36;tum katmanlar;PTH;Solid/Full;ana GND;0;1.88;GECTI
+U1;41;17;-0.1;7.56;F.Cu;SMD;Solid/Full;ana GND;0.7;3.59;GECTI
+U1;41;18;-0.1;8.26;tum katmanlar;PTH;Solid/Full;ana GND;0;1.88;GECTI
+U1;41;19;-0.1;8.96;F.Cu;SMD;Solid/Full;ana GND;0.7;3.59;GECTI
+U1;41;20;-0.1;9.66;tum katmanlar;PTH;Solid/Full;ana GND;0;1.88;GECTI
+U1;41;21;-0.1;10.36;F.Cu;SMD;Solid/Full;ana GND;0.7;3.59;GECTI
+U2;5;1;-4.01;31.15;F.Cu;SMD;Solid/Full;ana GND;0.8;1.73;GECTI
+R9;2;1;-3.9;40.39;F.Cu;SMD;Solid/Full;ana GND;0.82;2.12;GECTI
+J3;A1;1;-3.2;43.445;F.Cu;SMD;Solid/Full;ana GND;1.26;2.46;GECTI
+J3;A12;1;3.2;43.445;F.Cu;SMD;Solid/Full;ana GND;0.92;3.16;GECTI
+J3;B1;1;3.2;43.445;F.Cu;SMD;Solid/Full;ana GND;0.92;3.16;GECTI
+J3;B12;1;-3.2;43.445;F.Cu;SMD;Solid/Full;ana GND;1.26;2.46;GECTI
+J3;SH;1;-4.32;44.02;tum katmanlar;PTH;Solid/Full;ana GND;0;5.33;GECTI
+J3;SH;2;-4.32;48.2;tum katmanlar;PTH;Solid/Full;ana GND;0;4.73;GECTI
+J3;SH;3;4.32;44.02;tum katmanlar;PTH;Solid/Full;ana GND;0;5.33;GECTI
+J3;SH;4;4.32;48.2;tum katmanlar;PTH;Solid/Full;ana GND;0;4.73;GECTI
+D8;3;1;-3.9;38.85;F.Cu;SMD;Solid/Full;ana GND;0.8;4.64;GECTI
+C7;2;1;-2.85;30.98;F.Cu;SMD;Solid/Full;ana GND;0.92;1.68;GECTI
+C3;2;1;-4.9;24.35;F.Cu;SMD;Solid/Full;ana GND;5.76;4.46;GECTI
+C5;2;1;5.18;28.2;F.Cu;SMD;Solid/Full;ana GND;3.77;2.11;GECTI
+C9;2;1;5.57;33.2;F.Cu;SMD;Solid/Full;ana GND;0.85;1.97;GECTI
+R11;2;1;-12.45;47.71;F.Cu;SMD;Solid/Full;ana GND;0.59;2.12;GECTI
+C6;2;1;-4.9;40.42;F.Cu;SMD;Solid/Full;ana GND;1.81;2.11;GECTI
+J2;2;1;12.7;4.14;tum katmanlar;PTH;Solid/Full;ana GND;0;1.62;GECTI
+J2;2;2;14.27;4.14;tum katmanlar;yarim delik;iz;ana GND;1.57;1.44;GECTI
+D3;1;1;3.3;35.9625;F.Cu;SMD;Solid/Full;ana GND;3.57;3.27;GECTI
+J4;2;1;-1.25;33.65;B.Cu;SMD;Solid/Full;ana GND;0.81;11.59;GECTI

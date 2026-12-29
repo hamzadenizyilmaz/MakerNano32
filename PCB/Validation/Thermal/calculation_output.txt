@@ -1,0 +1,55 @@
+1) USB, pilsiz, en kotu bilesenler (PTC 0.20 ohm, D4 ve D7 VF maks, VOUT alt sinir). Modul alt siniri 3.0 V [DS]
+VBUS   I3V3   SYS_5V  VSYS   3V3@modul  I_USB   durum
+5.00    355mA   4.52V   4.10V  3.250V     301mA  3.3 V regule
+5.00    500mA   4.48V   4.05V  3.247V     435mA  3.3 V regule
+5.00    750mA   4.41V   3.97V  3.242V     683mA  3.3 V regule (USB 500 mA ustu)
+4.75    355mA   4.26V   3.84V  3.250V     321mA  3.3 V regule
+4.75    500mA   4.22V   3.79V  3.247V     465mA  3.3 V regule
+4.75    750mA   4.15V   3.70V  3.242V     733mA  3.3 V regule (USB 500 mA ustu)
+4.40    355mA   3.90V   3.48V  3.250V     355mA  3.3 V regule
+4.40    500mA   3.86V   3.43V  3.187V     500mA  regule degil, modul icin uygun
+4.40    750mA   3.79V   3.35V  2.991V     750mA  YETERSIZ (USB 500 mA ustu)
+4.00    355mA   3.50V   3.08V  2.906V     355mA  YETERSIZ
+4.00    500mA   3.46V   3.03V  2.787V     500mA  YETERSIZ
+4.00    750mA   3.39V   2.95V  2.591V     750mA  YETERSIZ (USB 500 mA ustu)
+2) Harici 5 V pini
+   5.50 V, 500 mA: VSYS 5.08 V, 3V3 3.247 V (3.3 V regule)
+   5.00 V, 500 mA: VSYS 4.57 V, 3V3 3.247 V (3.3 V regule)
+   4.75 V, 500 mA: VSYS 4.32 V, 3V3 3.247 V (3.3 V regule)
+   4.50 V, 500 mA: VSYS 4.07 V, 3V3 3.247 V (3.3 V regule)
+3) Sarj (TP4056): 1200/3.9k = 308 mA; pil < 2.9 V iken ~40 mA; bitis ~31 mA; 4.137-4.263 V [DS]. 1000 mAh ~3.6 saat, 2000 mAh ~7.3 saat (%12 pay [V]). Guvenlik zamanlayicisi YOK
+   VBUS 5.00 V: U3 VCC 4.91 V (calisma alt siniri 4.0 V); U3 D4 oncesinden beslenir
+   VBUS 4.75 V: U3 VCC 4.66 V (calisma alt siniri 4.0 V); U3 D4 oncesinden beslenir
+   VBUS 4.50 V: U3 VCC 4.41 V (calisma alt siniri 4.0 V); U3 D4 oncesinden beslenir
+   USB toplami: sarj 308 mA + kart. 355 mA RF tepesinde 614 mA: 500 mA portu asabilir
+4) Pilden calisma (Q1 + Q2 170 mohm maks)
+VBAT   I3V3   VSYS   3V3@modul  I_pil  durum
+4.2    100mA   4.18V  3.255V      83mA  3.3 V regule
+4.2    355mA   4.14V  3.250V     298mA  3.3 V regule
+4.2    500mA   4.12V  3.247V     427mA  3.3 V regule
+3.7    100mA   3.68V  3.255V      94mA  3.3 V regule
+3.7    355mA   3.64V  3.250V     339mA  3.3 V regule
+3.7    500mA   3.61V  3.247V     489mA  3.3 V regule
+3.5    100mA   3.48V  3.255V      99mA  3.3 V regule
+3.5    355mA   3.43V  3.250V     359mA  3.3 V regule
+3.5    500mA   3.40V  3.166V     500mA  regule degil, modul icin uygun
+3.4    100mA   3.38V  3.255V     102mA  3.3 V regule
+3.4    355mA   3.33V  3.163V     355mA  regule degil, modul icin uygun
+3.4    500mA   3.30V  3.066V     500mA  regule degil, modul icin uygun
+3.3    100mA   3.28V  3.233V     100mA  3.3 V regule
+3.3    355mA   3.23V  3.063V     355mA  regule degil, modul icin uygun
+3.3    500mA   3.20V  2.966V     500mA  YETERSIZ
+   U2 kapanma esigi 2.6-2.82 V [DS]: pil korumasinin yerini TUTMAZ; koruma devreli pil kullanin
+5) Q2 gecidi: USB varken VGS = SYS_5V - VSYS = +VF(D7) -> kapali; USB yokken R11 10k gecidi 0 V yapar. D7 kacagi 180 uA @85C [DS grafik] x 10k = 1.8 V -> VGS = -(3.4-1.8) = -1.6 V, yine iletimde (esik en cok -1.3 V [DS])
+6) Isi, Ta 40 C
+   U3 sarj, pil 3.0 V: 0.58 W -> Tj ~75 C (60 C/W ESOP-8, 4 katman [V])
+   U3 sarj, pil 3.7 V: 0.37 W -> Tj ~62 C (60 C/W ESOP-8, 4 katman [V])
+   U2 VSYS 4.1 V, 500 mA: 0.110 W -> Tj 53 C (120 C/W JEDEC)
+   U2 VSYS 3.7 V, 500 mA: 0.112 W -> Tj 53 C (120 C/W JEDEC)
+   D7 500 mA cikista: 0.18 W
+7) Ters pil: Q1 govde diyodu ters, USB yokken akim yok. USB varken U3 BAT bacagi Q1 esiginde (<= 1.3 V) kalir, on sarj akimi ~40 mA pilden gecmeye devam eder; Q1 kaybi ~0.2 W. HEMEN cikarilmali
+8) Bobin dalgalanmasi 0.29 A t-t; cikis dalgalanmasi 1.4 mV; 350 mA basamakta ~65 mV cokme [V]
+9) USB tarafi kapasite: C6 0.1 + C8 10 uF (0402, 5 V ongerilimde etkin ~3-4 uF [V]) + diyot arkasi 1 + 10 uF nominal: etkin toplam ~10 uF, USB sinirinda
+10) RGB: tam beyaz ~3 x 12 mA; VIH 3.4 V @VDD 5.0 V (0.68 x VDD) [DS]. VSYS 4.1 V -> 2.8 V, 4.6 V (harici 5 V) -> 3.1 V; GPIO21 ~3.3 V. VDD < 3.5 V [DS alt sinir] iken RGB garanti degil
+11) R9 2.2k: D4 kacagi 180 uA @85C -> bos VBUS 0.40 V (< 0.8 V). Pilde bosta: PWR LED 1.3 mA + RGB ~1 mA [DS] + U2, U3 (< 6 uA)
+12) IPC-2221, +10 C: VBUS boyun 0.65 mm -> 1.8 A, SYS_5V / 3V3 B.Cu serit 1.9 mm -> 3.8 A, VSYS L3 1.2 mm -> 0.7 A, VSYS F.Cu 0.65 mm -> 1.8 A, VBAT L3 2.0 mm -> 1.1 A, VBUS_F L3 0.8 mm -> 0.6 A
